@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта происшествий — Екатеринбург</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root{
+    --bg:#0e1116; --panel:#151a21; --panel2:#1b2129; --line:#232a33;
+    --text:#e8ecf1; --muted:#8b96a3; --accent:#4f8cff;
+    --fire:#ff5a4e; --crash:#ff9f2e; --crime:#a76bff; --utility:#3fa7ff; --alert:#ffd23e;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; display:flex; background:var(--bg); color:var(--text);
+    font:14px/1.45 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  }
+  ::-webkit-scrollbar{width:10px}
+  ::-webkit-scrollbar-thumb{background:#2a323d;border-radius:5px;border:2px solid var(--panel)}
+  ::-webkit-scrollbar-track{background:transparent}
+
+  /* ── Боковая панель ── */
+  #side{
+    width:360px; min-width:300px; display:flex; flex-direction:column;
+    background:var(--panel); border-right:1px solid var(--line);
+  }
+  header{padding:18px 18px 14px; border-bottom:1px solid var(--line)}
+  .brand{display:flex; align-items:center; gap:10px}
+  .brand .logo{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#4f8cff,#7a5cff); font-size:17px;
+  }
+  h1{font-size:16px;margin:0;letter-spacing:.2px}
+  .sub{font-size:12px;color:var(--muted);margin-top:2px}
+
+  .controls{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+  .row{display:flex;gap:8px;align-items:center}
+  .seg{display:flex;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:3px;flex:1}
+  .seg button{
+    flex:1;background:transparent;border:0;color:var(--muted);font-size:12.5px;
+    padding:6px 4px;border-radius:7px;cursor:pointer;transition:.15s;
+  }
+  .seg button:hover{color:var(--text)}
+  .seg button.on{background:var(--accent);color:#fff}
+  #search{
+    width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--text);
+    border-radius:10px;padding:8px 12px;font-size:13px;outline:none;
+  }
+  #search:focus{border-color:var(--accent)}
+  #search::placeholder{color:#5c6773}
+  #district{
+    width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--text);
+    border-radius:10px;padding:7px 10px;font-size:13px;outline:none;cursor:pointer;
+  }
+  #refresh{
+    background:var(--panel2);border:1px solid var(--line);color:var(--muted);
+    border-radius:10px;width:36px;height:34px;cursor:pointer;font-size:15px;transition:.15s;
+  }
+  #refresh:hover{color:var(--text);border-color:#33404d}
+  #refresh.spin{animation:spin 1s linear infinite;color:var(--accent)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;
+    border:1px solid var(--line);background:var(--panel2);color:var(--muted);
+    font-size:12.5px;cursor:pointer;user-select:none;transition:.15s;
+  }
+  .chip input{display:none}
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:currentColor}
+  .chip .n{font-size:11px;opacity:.7}
+  .chip.on{color:var(--text);border-color:#33404d;background:#202834}
+  .chip[data-cat="пожар"] .dot{background:var(--fire)}
+  .chip[data-cat="дтп"] .dot{background:var(--crash)}
+  .chip[data-cat="криминал"] .dot{background:var(--crime)}
+  .chip[data-cat="аварии"] .dot{background:var(--utility)}
+  .chip[data-cat="тревога"] .dot{background:var(--alert)}
+  .chip:not(.on){opacity:.55}
+
+  #scroll{flex:1;overflow-y:auto;padding:6px 10px 10px}
+  .item{
+    display:block;width:100%;text-align:left;background:transparent;border:0;
+    border-left:3px solid transparent;border-radius:10px;padding:10px 12px;margin:4px 0;
+    cursor:pointer;color:var(--text);transition:.12s;
+  }
+  .item:hover{background:var(--panel2)}
+  .item .t{font-size:13.5px;line-height:1.4}
+  .item .m{font-size:11.5px;color:var(--muted);margin-top:4px;display:flex;gap:8px;flex-wrap:wrap}
+  .tag{padding:1px 7px;border-radius:999px;font-size:10.5px;border:1px solid var(--line)}
+  .item[data-cat="пожар"]{border-left-color:var(--fire)}
+  .item[data-cat="дтп"]{border-left-color:var(--crash)}
+  .item[data-cat="криминал"]{border-left-color:var(--crime)}
+  .item[data-cat="аварии"]{border-left-color:var(--utility)}
+  .item[data-cat="тревога"]{border-left-color:var(--alert)}
+  .empty{color:var(--muted);text-align:center;padding:30px 10px;font-size:13px}
+
+  /* ── Слот под рекламу (300×250, стандарт IAB Medium Rectangle) ──
+     Замените содержимое .ad-box на код рекламной сети (Яндекс.Директ, AdSense и т.п.) */
+  #ad-slot{padding:12px 18px 16px;border-top:1px solid var(--line)}
+  .ad-box{
+    width:100%;max-width:300px;height:250px;margin:0 auto;border-radius:12px;
+    border:1px dashed #33404d;display:grid;place-items:center;text-align:center;
+    color:var(--muted);font-size:12px;background:
+      repeating-linear-gradient(45deg,#161c24 0 12px,#141a21 12px 24px);
+  }
+  .ad-box b{display:block;font-size:13px;color:#aab4c0;margin-bottom:4px}
+
+  /* ── Карта ── */
+  #map{flex:1;background:#0b0e12}
+  .leaflet-popup-content-wrapper{
+    background:var(--panel);color:var(--text);border:1px solid var(--line);
+    border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.5);
+  }
+  .leaflet-popup-tip{background:var(--panel);border:1px solid var(--line)}
+  .leaflet-popup-content{margin:12px 14px;font-size:13px;max-width:280px}
+  .popup .tag{display:inline-block;margin-bottom:6px}
+  .popup b{display:block;font-size:14px;margin-bottom:4px}
+  .popup .txt{color:var(--muted);font-size:12.5px}
+  .popup .meta{color:#66707c;font-size:11.5px;margin-top:6px}
+  .popup a{color:var(--accent);text-decoration:none}
+  .popup a:hover{text-decoration:underline}
+  .leaflet-control-zoom a{background:var(--panel)!important;color:var(--text)!important;border-color:var(--line)!important}
+  .leaflet-control-attribution{background:rgba(14,17,22,.7)!important;color:#66707c!important}
+
+  @media (max-width:720px){
+    body{flex-direction:column}
+    #side{width:100%;max-height:55vh;border-right:0;border-bottom:1px solid var(--line)}
+  }
+</style>
+</head>
+<body>
+<div id="side">
+  <header>
+    <div class="brand">
+      <div class="logo">📍</div>
+      <div>
+        <h1>Происшествия — Екатеринбург</h1>
+        <div class="sub" id="meta">загрузка…</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="row">
+      <div class="seg">
+        <button data-h="24">24 часа</button>
+        <button data-h="168" class="on">7 дней</button>
+        <button data-h="0">Всё</button>
+      </div>
+      <button id="refresh" title="Обновить данные">⟳</button>
+    </div>
+    <input id="search" type="search" placeholder="Поиск: улица, район, слово…">
+    <select id="district">
+      <option value="">Все районы</option>
+      <option value="Академический">Академический</option>
+      <option value="Верх-Исетский">Верх-Исетский</option>
+      <option value="Железнодорожный">Железнодорожный</option>
+      <option value="Кировский">Кировский</option>
+      <option value="Ленинский">Ленинский</option>
+      <option value="Октябрьский">Октябрьский</option>
+      <option value="Орджоникидзевский">Орджоникидзевский</option>
+      <option value="Чкаловский">Чкаловский</option>
+      <option value="__none__">Не в Екб / не определён</option>
+    </select>
+    <div class="chips" id="cats"></div>
+  </div>
+
+  <div id="scroll"><div class="item"></div></div>
+
+  <!-- ══ слот под рекламу: вставьте сюда код рекламного блока ══ -->
+  <div id="ad-slot">
+    <div class="ad-box">
+      <div><b>Реклама 300×250</b>сюда вставляется код<br>рекламной сети</div>
+    </div>
+  </div>
+</div>
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const COLORS = {пожар:"#ff5a4e", дтп:"#ff9f2e", криминал:"#a76bff", аварии:"#3fa7ff", тревога:"#ffd23e"};
+const NAMES = {пожар:"Пожары", дтп:"ДТП", криминал:"Криминал", аварии:"Аварии/ЖКХ", тревога:"Тревоги"};
+const map = L.map("map").setView([56.8389, 60.5975], 11);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+  {attribution:"© OpenStreetMap"}).addTo(map);
+
+let DATA = {events:[]}, activeCats = new Set(Object.keys(COLORS)), hours = 168;
+let query = "", district = "";
+const markers = [];
+
+function fmtDate(iso){
+  const d = new Date(iso);
+  return d.toLocaleDateString("ru-RU") + " " + d.toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"});
+}
+
+function render(){
+  markers.forEach(m => m && map.removeLayer(m));
+  markers.length = 0;
+  const cutoff = hours ? Date.now() - hours*3600e3 : 0;
+  const q = query.trim().toLowerCase();
+  const evs = DATA.events.filter(e =>
+    activeCats.has(e.cat) &&
+    new Date(e.date).getTime() >= cutoff &&
+    (!district || (district === "__none__" ? !e.district : e.district === district)) &&
+    (!q || (e.title + " " + (e.text||"") + " " + e.source).toLowerCase().includes(q)));
+
+  const dupCount = {};
+  for (const e of evs){
+    if (e.lat == null){ markers.push(null); continue; }  // без координат — только в списке
+    // несколько событий в одной точке — раздвигаем по little-спирали, чтобы не пересекались
+    const k = e.lat.toFixed(3) + "," + e.lng.toFixed(3);
+    const i = dupCount[k] = (dupCount[k] ?? -1) + 1;
+    let lat = e.lat, lng = e.lng;
+    if (i > 0){
+      const ring = Math.ceil(i / 2), ang = i * 1.15;
+      lat += ring * 0.002 * Math.cos(ang);
+      lng += ring * 0.002 * Math.sin(ang);
+    }
+    const m = L.circleMarker([lat, lng], {
+      radius: 8, color:"#0e1116", weight:2,
+      fillColor: COLORS[e.cat] || "#999", fillOpacity:.95
+    }).addTo(map);
+    m.bindPopup(`<div class="popup">
+      <span class="tag" style="color:${COLORS[e.cat]};border-color:${COLORS[e.cat]}55">${NAMES[e.cat]||e.cat}</span>
+      <b>${e.title}</b>
+      <div class="txt">${(e.text||"").slice(0,220)}</div>
+      <div class="meta">${fmtDate(e.date)} · ${e.source}</div>
+      <div style="margin-top:6px"><a href="${e.url}" target="_blank">Читать источник →</a></div>
+    </div>`);
+    markers.push(m);
+  }
+
+  // счётчики по категориям
+  const counts = {};
+  for (const e of DATA.events){
+    if (!hours || new Date(e.date).getTime() >= cutoff) counts[e.cat] = (counts[e.cat]||0) + 1;
+  }
+  document.querySelectorAll(".chip").forEach(ch => {
+    const n = ch.querySelector(".n");
+    if (n) n.textContent = counts[ch.dataset.cat] || 0;
+  });
+
+  document.getElementById("meta").textContent =
+    `${evs.length} на карте · обновлено ${fmtDate(DATA.updated)}`;
+
+  const list = document.getElementById("scroll");
+  list.innerHTML = "";
+  if (!evs.length){
+    list.innerHTML = '<div class="empty">Ничего не найдено — попробуйте расширить период</div>';
+    return;
+  }
+  evs.slice(0, 80).forEach((e, idx) => {
+    const d = document.createElement("button");
+    d.className = "item";
+    d.dataset.cat = e.cat;
+    d.innerHTML = `<div class="t">${e.title}</div>
+      <div class="m"><span class="tag" style="color:${COLORS[e.cat]};border-color:${COLORS[e.cat]}55">${NAMES[e.cat]||e.cat}</span>
+      <span>${fmtDate(e.date)}</span><span>${e.source}</span>${e.district?`<span>${e.district} р-н</span>`:""}</div>`;
+    d.onclick = () => {
+      markers.forEach(mm => mm && mm.setStyle({weight:2, color:"#0e1116"}));
+      const m = markers[idx];
+      if (m){
+        m.setStyle({weight:3, color:"#ffffff"});
+        map.setView(m.getLatLng(), 14);
+        m.openPopup();
+      }
+    };
+    list.appendChild(d);
+  });
+}
+
+const catsEl = document.getElementById("cats");
+for (const [cat, name] of Object.entries(NAMES)){
+  const label = document.createElement("label");
+  label.className = "chip on";
+  label.dataset.cat = cat;
+  label.innerHTML = `<input type="checkbox" checked data-cat="${cat}"><span class="dot"></span>${name}<span class="n"></span>`;
+  label.querySelector("input").onchange = ev => {
+    ev.target.checked ? activeCats.add(cat) : activeCats.delete(cat);
+    label.classList.toggle("on", ev.target.checked);
+    render();
+  };
+  catsEl.appendChild(label);
+}
+
+document.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".seg button").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  hours = +b.dataset.h;
+  render();
+});
+
+document.getElementById("search").oninput = ev => { query = ev.target.value; render(); };
+document.getElementById("district").onchange = ev => { district = ev.target.value; render(); };
+
+let needFit = true;
+function fitAll(){
+  const pts = DATA.events.filter(e => e.lat != null).map(e => [e.lat, e.lng]);
+  if (pts.length && needFit){ map.fitBounds(L.latLngBounds(pts).pad(0.15)); needFit = false; }
+}
+
+async function load(){
+  // на статик-хостинге данные лежат рядом (data.json от Actions),
+  // локально — отдаёт server.py через /api/events
+  let r = await fetch("data.json?t=" + Date.now());
+  if (!r.ok) r = await fetch("/api/events");
+  DATA = await r.json();
+  render();
+  fitAll();   // охватить все точки при первой загрузке
+}
+document.getElementById("refresh").onclick = async (ev) => {
+  const btn = ev.currentTarget;
+  needFit = true;   // после ручного обновления снова охватить все точки
+  btn.classList.add("spin");
+  try { await fetch("/refresh"); } catch (e) {}  // локальный сервер; на Pages — просто перечитаем data.json
+  await load();
+  btn.classList.remove("spin");
+};
+load();
+setInterval(load, 600000); // автообновление раз в 10 минут
+</script>
+</body>
+</html>
