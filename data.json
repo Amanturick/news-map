@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:30:46.979665+00:00",
+ "updated": "2026-12-31T22:32:38.613368+00:00",
  "count": 112,
  "events": [
   {
@@ -33,6 +33,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "После атаки БПЛА горит склад Wildberries в Екатеринбурге",
+   "text": "После атаки БПЛА горит склад Wildberries в Екатеринбурге    Вёрстка",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYkJZdnJMYlo5THZ2MF93Qkd4UW5oMEdULUtCQ1d3cXA4WEd4V0pKRmRQMmlES28wLXhxN05kMWlXZWZNN1ozb3hXdjB3NHpHS1NXb3RhYm4tQTdMbVhLS2pGT296SURuZUN6TjZmWnlFMkRBM0hzemt2Ukt2S1lhVFZGbnc2eW0zZjhUTFBR?oc=5",
+   "date": "2026-12-31T22:38:27+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -121,17 +132,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В Ярославской области в пожаре пострадал подросток",
-   "text": "В Ярославской области в пожаре пострадал подросток    76.ru",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMk41dlNnc3R4Z0JGYTM2bjdEdHlibVNqd29GWnRFSTFTRmw4SU1uTkdnM2lhekpFZ2M2SHA4azNucVZXOUtYYmNyTVA4eU5tYkVaQjc3ek5TTzhfeXhyX3FOLW1TMUJTSlE?oc=5",
-   "date": "2026-12-31T13:17:01+05:00",
-   "lat": 57.7737,
-   "lng": 62.0755,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -939,12 +939,12 @@
   },
   {
    "source": "Google:Аварии",
-   "title": "График отключений перед Новым годом в Каменске-Уральском: время, адреса",
-   "text": "График отключений перед Новым годом в Каменске-Уральском: время, адреса    КУ66",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdTRzbG5aZmhfMHp4QUVIQTViYk5ManVEMzd3bzI4VEZhZVQ1c25vc044N1UzVENyRkJHaEZKZFFCcG4tYWY3WEpFb1JfR3pGSE1tRU9OTDZPdFhKUkI1RnlBQzc3TGVUOGlqZ2RidG9RNXk5SGZ0SEJOYUU1QzdwdE16aHFjVkdtZFdJR2FOYm9OTUs5RUlB?oc=5",
-   "date": "2026-12-26T16:13:36+05:00",
-   "lat": 56.41,
-   "lng": 60.77,
+   "title": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления",
+   "text": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления    Правда УрФО",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYU5ScDNMdDVkRG9waXRsMTFCTjVFejJ5aUw3VXpnV0t4Tlg0bzM5LXhLblZNdEFDb2N5ZTVISmhja00xN2diYW51azlWTVllWlpXdEdDSHdoR3paWkZpbGRtSG44SEY4Rktncm9rSko1eG00b2hCV0ZZeHBLT3ZGWTladmV3N2hjdkFISC1fcWFRYkVuWmVPamhBWG5HN2dSRWg0?oc=5",
+   "date": "2026-12-26T17:32:29+05:00",
+   "lat": 56.985,
+   "lng": 59.945,
    "cat": "аварии",
    "district": null
   },
