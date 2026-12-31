@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T20:32:53.193870+00:00",
- "count": 110,
+ "updated": "2026-12-31T21:30:46.979665+00:00",
+ "count": 112,
  "events": [
   {
    "source": "URA.RU",
@@ -11,6 +11,17 @@
    "lat": 56.8034,
    "lng": 60.5021,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Полиция Екатеринбурга задержала похитителя семилетней девочки",
+   "text": "Полиция Екатеринбурга задержала похитителя семилетней девочки    evening-kazan",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzkwZTJjb0ptLWh4YmtxTXY0NUFfLUloZHRYVkNfUERidFlqWnppQXlRd0VJbEFGV0V0YW84WkltYl83Y3ZfNFNoNWRYbkI3MkhIdnd4cG82STZQcUdmRUFNMkk3VDliWEN5UlR5TlozRldyZGl4WkE0SFN6VWE1dEpSaTRiTWVIeEFlb3E0ako2U2NzRE1nSFJES21pSnQ3eEd1bzBMMWhmYUdtVXJDN25UZUdlUmNmbWfSAboBQVVfeXFMUG85MGUyY29KbS1oeGJrcU12NDVBXy1JaGR0WFZDX1BEYnRZalp6aUF5UXdFSWxBRldFdGFvOFpJbWJfN2N2XzRTaDVkWG5CNzJISHZ3eHBvNkk2UHFHZkVBTTJJN1Q5YlhDeVJUeU5aM0ZXcmRpeFpBNEhTelVhNXRKUmk0Yk1lSHhBZW9xNGpKNlNjc0RNZ0hSREttaUp0N3hHdW8wTDFoZmFHbVVyQzduVGVHZVJjZm1n?oc=5",
+   "date": "2027-01-01T00:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -99,6 +110,28 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Стало известно, кто погиб в ДТП на трассе под Екатеринбургом",
+   "text": "Стало известно, кто погиб в ДТП на трассе под Екатеринбургом    Е1.ру",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iRUdVQWszNG85S194RnJjRWE2azhCeU5lSzFzRUZLcWxzdVhKYWNYV1RXSDdTbF9TbGVpQUZHNll3NU9zd3FOd29jaWFBc2JVa3dfcGxDYjQtcGY1ZVNaTmdwbm1McTJpa1haaGJFdw?oc=5",
+   "date": "2026-12-31T13:50:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "В Ярославской области в пожаре пострадал подросток",
+   "text": "В Ярославской области в пожаре пострадал подросток    76.ru",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMk41dlNnc3R4Z0JGYTM2bjdEdHlibVNqd29GWnRFSTFTRmw4SU1uTkdnM2lhekpFZ2M2SHA4azNucVZXOUtYYmNyTVA4eU5tYkVaQjc3ek5TTzhfeXhyX3FOLW1TMUJTSlE?oc=5",
+   "date": "2026-12-31T13:17:01+05:00",
+   "lat": 57.7737,
+   "lng": 62.0755,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -201,7 +234,7 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
+   "source": "Google:Криминал",
    "title": "Антитеррористическая комиссия области предупредила о мошенниках с подарками",
    "text": "Антитеррористическая комиссия области предупредила о мошенниках с подарками    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55dGpFRnU0MHl4cnhwOFczbWx0OF9ZSFVnQWsyYUZ2cEt1cnlmay1DZ1lSVDYweDNrcWtFcjlQdVZpMlVEOUVTNmV2dmVWMm9nOFd1T2pjUDNCenZ1WHJBbGg2ZUJrRjZ1NnVyejR5QmY?oc=5",
@@ -1143,17 +1176,6 @@
    "date": "2026-12-25T12:29:00+05:00",
    "lat": null,
    "lng": null,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе",
-   "text": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе    Виртуальный Каменск-Уральский",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYVlWanhIdU1lVEEwTUtObjBNWFUwUE9OMGlCNjVjdTlhZndEOHVHUy05N3VDaktNam51azlweVphYVNjeU9zakFHbUxvN2F1dHJaMGpzMUpvS182WThaSktHdWp2TUp5TVVtZm83V0ZSVFZyUHI1bWVVdWs0MWRQQWR5ZzhjU0ljaXFqdDN5ZXZmbzhIZV90SGJUVGNGaUQ2NGxhbWhRY1VtRko0NUlZTDc4ZWYzekJsVU9JMWpzamVBdnJzQmJ0OGhKcUpUcEJFa050emo3eXhKWlVGaVc0LTV3ZXE?oc=5",
-   "date": "2026-12-25T12:16:20+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
