@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-31T17:40:02.909631+00:00",
- "count": 110,
+ "updated": "2026-12-31T18:39:44.796395+00:00",
+ "count": 108,
  "events": [
+  {
+   "source": "Google:Пожары",
+   "title": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки",
+   "text": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Jc3RPNTNvMzk4Nm9KTEx6aUdMWTFrZG5UUmRnbDg2MHJJVFV3b09HQS1JMHNjZEhsWDZsbU1HcEdFR1AxMVgwc05qVTh5THQ4ZHVfZUI2U2pJeXE0UkFWaGo3bEd6V1JhOXFXaWtMbG1fVUot?oc=5",
+   "date": "2026-12-31T23:30:50+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
+   "district": null
+  },
   {
    "source": "Google:Пожары",
    "title": "Главное за день в Екатеринбурге 31 декабря: пособие и пожар на комбинате",
@@ -110,17 +121,6 @@
    "lat": 57.3706,
    "lng": 61.4043,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "На Урале пожар в 2000 «квадратов» произошел на деревообрабатывающем комбинате",
-   "text": "На Урале пожар в 2000 «квадратов» произошел на деревообрабатывающем комбинате    https://www.gazeta.press/",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96NVFJcngzTS00cjQtTVJtZWtWNlpuMkk1Nkt4d0sza1FVSWJ3eUhudWMtTlBQdmxtaTlUSDlYU3BxTUJfdnZjREtfZWRmTFFYcGRhc3lUX2VMMUFvQktIa3dpZGVMeWpxdi1pQmtYdw?oc=5",
-   "date": "2026-12-31T10:56:55+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -509,17 +509,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "В Хабаровском крае пожар охватил продовольственный склад",
-   "text": "В Хабаровском крае пожар охватил продовольственный склад    prospect.com.ru",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1VHNUllRDdnQlg0RndkVWYtbURMaV9YRjZ4YmhvOUhYWGJVUk9xRmlvNFFhbDZ0V2JGR0JvdzhQSV9nTndwbnJCQnFmVG5wdk9PWW9JNVJQb3RyNkRwWjNZc25ZcngxYmJuUml5M0kxNkh0aWRKMHAwc3hzNjEwa2N4LTNIV1JVbUUzYTZfYjlOa0VHbnlnYzhYLVpNdw?oc=5",
-   "date": "2026-12-29T09:41:01+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "На Уктусе крепкие парни заковали в наручники водителя легковушки Новости Екатеринбурга, Н.Тагила и области прямо сейчас: ЧП, ДТП, БПЛА, бензин... 2026",
    "text": "На Уктусе крепкие парни заковали в наручники водителя легковушки Новости Екатеринбурга, Н.Тагила и области прямо сейчас: ЧП, ДТП, БПЛА, бензин... 2026    ВКонтакте",
@@ -638,17 +627,6 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Прапорщик свердловского УФСИН рассказал о пожаре, в котором погибла его семья",
-   "text": "Прапорщик свердловского УФСИН рассказал о пожаре, в котором погибла его семья    Европейско-Азиатские Новости",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVJvUm9UT3d1WEtrbEVTOF8zZ2N4eFVmWmd0MVJGMklZcVBUM0RKT3pqamY4OTNBZDdGSGtKLVY5Vzk2LWpKWGRqa09XSDBLS0ZoR3QyYzUxa3oyRGl4V1JiNmd4eksyQnlQbUtsbkFkVWRBNi1CbDN5Y2VaRzROVklFTmxpak1Yd3BoTTlqWVNRX0I2dG1ZeUI1UVdpWTZZYk5vam1SajFNVXRWZ3JPMENwR3MxSHVMWWxWcEtSSjZ3c3M?oc=5",
-   "date": "2026-12-28T13:55:35+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -771,6 +749,17 @@
    "lng": 60.5975,
    "cat": "дтп",
    "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "На видео попало столкновение спешившего Renault со скорой в Академическом",
+   "text": "На видео попало столкновение спешившего Renault со скорой в Академическом    NGZT.ru",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15cTd2Z2lhU2NsY1ZmZ21uU1huOUg2R3k2blladnQxQUlTX1puZjVLdXRyaEFQMHJQd21ZT3R3RW9zTlhncmc1dDR3?oc=5",
+   "date": "2026-12-27T14:20:00+05:00",
+   "lat": 56.785,
+   "lng": 60.516,
+   "cat": "дтп",
+   "district": "Академический"
   },
   {
    "source": "Google:Аварии",
@@ -902,17 +891,6 @@
    "lat": 56.985,
    "lng": 59.945,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек",
-   "text": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек    Урал24",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXJNdXVaWEtxUV9MNThhM01TV1NEYWNfRzNaU1BKdzR5d0R0Y1RLUEJRRHFBeWt2SDZJVzVRTXBjNWRMVjlnY1o3aE8taGgxSWNZZWFMQ0ZDZW9ZMjRqQmFqa3g4anVrYmJwWVNPV2sxUnZXQXRfRlc1WTFGa3M3T2lTT1prNHFOYzhiR1QtaEVJTXp1aV9PNFBDSUEwX1VoRG5vNHZHdmRDT2pwbTdsLS1xU0pGNDh6ZlV1MEhMMA?oc=5",
-   "date": "2026-12-26T16:36:28+05:00",
-   "lat": 56.8462,
-   "lng": 62.7122,
-   "cat": "пожар",
    "district": null
   },
   {
