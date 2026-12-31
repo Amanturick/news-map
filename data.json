@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:43:25.304312+00:00",
+ "updated": "2026-12-31T17:40:02.909631+00:00",
  "count": 110,
  "events": [
   {
@@ -146,17 +146,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости",
-   "text": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0F4dFY0SmF3MFNITUNzQmJhRE01MTdGbkNGUm04NHRPenVQRWVacXRLQktCbkhQU0FJZGFsN0x1am1WbnRtQzI4cDZydGFBR0VDR04zV21ZdnlVNFJUZWZkOXBmd3VKNFNGWXNQZE5GcWVuU0w0Ul9JWURyMmx6NjNDMVIwRjl5NHVsbUpXaTBFeUlwOXo1STVQZVF5UQ?oc=5",
-   "date": "2026-12-31T09:44:58+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
    "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
@@ -231,17 +220,6 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В свердловском поселке на пожаре погиб мужчина",
-   "text": "В свердловском поселке на пожаре погиб мужчина    РИА Новый День",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1akVaTi1Ob2E3eW1KU3czT3B4NGU4SlBVeF9wSVVLLUhqRjlHVWtuelBpQ2hSN0dOYXNjUGl3UjhLamRpdzB4M0NsVjQxVi1nUElOUUFRT0JNQQ?oc=5",
-   "date": "2026-12-30T13:53:32+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -396,17 +374,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Свежий “Глобус”: на НТВ обсудили серовский пожар, нужна помощь 4-летнему Марку",
-   "text": "Свежий “Глобус”: на НТВ обсудили серовский пожар, нужна помощь 4-летнему Марку    serovglobus.ru",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUnpLeWhJTzZ3NlNhc2dZUDV6WDdDdWMtc3hpczczNExSS0JaSnVXN3pTN2lWVVQ3LVQ0b2xKdjRnUlJIajVtWl9yV3hudnBVX3RtY0hYZE9mSFlGZ2JQS1U0aUtnOWVlSmxQOXg4M0JyWFJ0QU82UUxYTmczVFhLNjBaZHYwcnBqOVNVSldlVGN6UmZQY21oQkdoMm5HT0VDeEZRV0VhbDBaLTZEaXJqUtIBtgFBVV95cUxQZ3NkMFNmSjJYMHJpZE9kNTd1Z1NtZUU0V3owQ09NRFNRQWdVZjB0Rm5vZS1GUXNFazN3OUFpbWN0MVFxcGR4UTlTVklJeGFWQ0JVN0pSVjRFSmJhTjZKNVF1SlV6VDZxRjgwRF9JaGRyaGc5cUNsZ3N4OVpjcmp1Y29QWjR6TjRrckx2R1ppQkF4dlVCTHc4Sy0tazduVWtGMTJTckxTd04yeFFTemxsMUc5anZvdw?oc=5",
-   "date": "2026-12-29T16:43:22+05:00",
-   "lat": 57.66,
-   "lng": 60.09,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -597,6 +564,17 @@
    "district": null
   },
   {
+   "source": "Google:Пожары",
+   "title": "Галямов ввёл в Екатеринбурге особый противопожарный режим на праздники",
+   "text": "Галямов ввёл в Екатеринбурге особый противопожарный режим на праздники    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CLTZtTlBqWmQyaThDUlVWNGxsNXZMYzdZMThrc1p6QnhLWlBRMUUyM1F1anVMQ2VIUGNseHJKTG5zOFJ5VE1RMXl1MDQ1aXB4NU1zSXFPRnIySmVpSGNHc2JubzAyMTh1Uy1OMzZlZ3hkM1JE?oc=5",
+   "date": "2026-12-28T17:48:11+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "пожар",
+   "district": null
+  },
+  {
    "source": "Google:Криминал",
    "title": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку",
    "text": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку    Е1.ру",
@@ -762,6 +740,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "Враг атакует Татарстан — в республике объявлена ракетная опасность",
+   "text": "Враг атакует Татарстан — в республике объявлена ракетная опасность    KazanFirst",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWRLTFZKbUNROGsxV19uOFdEX1RHclF4UmpDVXNrcmxDRHZKNFBuT0lIYmlpbGFOZEdSamtYVGx4MkF2Sk1MTHZzSmZPT2dIWXJTN19HNTBMQWhpUkowMWRBMjVocDgzVHFQd3dlMWhvZ1c1eVc0UmkxODVvR0lubG5ENl9fYVlaOVNhd2VsbXZvQWdCcGZmdtIBoAFBVV95cUxNTlBMbk9EU2VFMEsxNDJwWEs4S2tabGJlMkFXVmhRVHR4V0NTWXNlOE5DNGVqTVNVVUpYcTZZR05jR3loRGgxbXd0ZVFORUpDWW5FQ0JOWXM5OW03Z2VROFgzVWZvTTJ0UDlPMjR3cE9XV3ZVQTIta05XRktxRW1OTzhBR2UteXZHaGhCMVRqVW1TU0JhaTJidU9ueGUtWlVI?oc=5",
+   "date": "2026-12-28T01:10:42+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "Google:Криминал",
    "title": "Свердловчан предупредили, как не попасться на новогодние уловки мошенников",
    "text": "Свердловчан предупредили, как не попасться на новогодние уловки мошенников    Вечерние ведомости",
@@ -902,6 +891,17 @@
    "lat": 57.6597,
    "lng": 59.6535,
    "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Аварии",
+   "title": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления",
+   "text": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления    Правда УрФО",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYU5ScDNMdDVkRG9waXRsMTFCTjVFejJ5aUw3VXpnV0t4Tlg0bzM5LXhLblZNdEFDb2N5ZTVISmhja00xN2diYW51azlWTVllWlpXdEdDSHdoR3paWkZpbGRtSG44SEY4Rktncm9rSko1eG00b2hCV0ZZeHBLT3ZGWTladmV3N2hjdkFISC1fcWFRYkVuWmVPamhBWG5HN2dSRWg0?oc=5",
+   "date": "2026-12-26T17:32:29+05:00",
+   "lat": 56.985,
+   "lng": 59.945,
+   "cat": "аварии",
    "district": null
   },
   {
