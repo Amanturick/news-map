@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T12:46:01.693014+00:00",
- "count": 111,
+ "updated": "2026-12-31T13:55:17.113412+00:00",
+ "count": 110,
  "events": [
   {
    "source": "Google:Аварии",
@@ -168,6 +168,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру",
+   "text": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру    Е1.ру",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lXzRuOXZjSlJvcjhsNEYzREFJSFBNUU1oZzZEUE1DUGpOMk1LdlN2NmpqRURmeUN0eUo5WVBkQUM3clpkT1dkb0g1ZUFaemFGeFJZRVJvY0dTMVZ0V1hsNnB6UQ?oc=5",
+   "date": "2026-12-31T02:36:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
    "source": "Google:Аварии",
    "title": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом",
    "text": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом    Newsroom24",
@@ -187,6 +198,17 @@
    "lat": 57.0141,
    "lng": 61.4659,
    "cat": "аварии",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Внутри были пассажиры. Рейсовый автобус Краснодар — Ставрополь сгорел на выезде из города",
+   "text": "Внутри были пассажиры. Рейсовый автобус Краснодар — Ставрополь сгорел на выезде из города    93.RU",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZSEk1R3lKQUdjX1ZKMVB4Unl2VVVXVGN2Nm5VT3RpbGZMd3NOb0JMNHJZMXo5djB2TnlkMmtoTmMzb2ZFLVIzQnFFZzIzREdiZ1UyUGZ0RkVCVmRVZUE?oc=5",
+   "date": "2026-12-30T20:30:00+05:00",
+   "lat": 58.4395,
+   "lng": 64.8785,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -564,17 +586,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "В Екатеринбурге до 10 января ввели особый противопожарный режим",
-   "text": "В Екатеринбурге до 10 января ввели особый противопожарный режим    NGZT.ru",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5WbjdRdko4NXpJaS00VFFPckgzNGVmSTF6aWxvajdmVnd2UlZnUkxFUl9XZUFtOHZaZG5iY1pNUQ?oc=5",
-   "date": "2026-12-28T20:21:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:Криминал",
    "title": "«Газпромбанк» обязали вернуть клиенту 7,9 млн рублей, украденные мошенниками",
    "text": "«Газпромбанк» обязали вернуть клиенту 7,9 млн рублей, украденные мошенниками    Дзен",
@@ -649,17 +660,6 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Водитель на люксовой иномарке разбился на уральской трассе — кадры ДТП",
-   "text": "Водитель на люксовой иномарке разбился на уральской трассе — кадры ДТП    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxblgwSzRwUlptRFR5dEhBYU9ISXB0SFFLTV9SQ284NlRRblozakxjSGFWWS14WDM3bWJsNzlNeFlDN3d4dkg1MHBfX2dIQXFaUEpHTGFzMW1hOHhORFBkRURGSQ?oc=5",
-   "date": "2026-12-28T12:23:51+05:00",
-   "lat": 56.6743,
-   "lng": 61.0806,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -902,17 +902,6 @@
    "lat": 57.6597,
    "lng": 59.6535,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек",
-   "text": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек    Урал24",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXJNdXVaWEtxUV9MNThhM01TV1NEYWNfRzNaU1BKdzR5d0R0Y1RLUEJRRHFBeWt2SDZJVzVRTXBjNWRMVjlnY1o3aE8taGgxSWNZZWFMQ0ZDZW9ZMjRqQmFqa3g4anVrYmJwWVNPV2sxUnZXQXRfRlc1WTFGa3M3T2lTT1prNHFOYzhiR1QtaEVJTXp1aV9PNFBDSUEwX1VoRG5vNHZHdmRDT2pwbTdsLS1xU0pGNDh6ZlV1MEhMMA?oc=5",
-   "date": "2026-12-26T16:36:28+05:00",
-   "lat": 56.8462,
-   "lng": 62.7122,
-   "cat": "пожар",
    "district": null
   },
   {
