@@ -1,29 +1,7 @@
 {
- "updated": "2026-12-31T18:39:44.796395+00:00",
- "count": 108,
+ "updated": "2026-12-31T19:39:17.879553+00:00",
+ "count": 95,
  "events": [
-  {
-   "source": "Google:Пожары",
-   "title": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки",
-   "text": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Jc3RPNTNvMzk4Nm9KTEx6aUdMWTFrZG5UUmRnbDg2MHJJVFV3b09HQS1JMHNjZEhsWDZsbU1HcEdFR1AxMVgwc05qVTh5THQ4ZHVfZUI2U2pJeXE0UkFWaGo3bEd6V1JhOXFXaWtMbG1fVUot?oc=5",
-   "date": "2026-12-31T23:30:50+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Главное за день в Екатеринбурге 31 декабря: пособие и пожар на комбинате",
-   "text": "Главное за день в Екатеринбурге 31 декабря: пособие и пожар на комбинате    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GOV9scWdsUE5WN2s4T3M1M3FWejJkMmxFX2VNeV9VcnNVdlltU1MtWXlPZy11WXVDa2lkNzlUOWZ2V0tQNU84VEhkZWxuYndIOFRESVp6V0w3Vi0xOWZ0T0tjMk9zLWg0MHZNZVphd2U?oc=5",
-   "date": "2026-12-31T20:05:38+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
   {
    "source": "Google:Тревоги",
    "title": "26 самолетов задерживаются в Пашковском из-за ограничений на полеты. Беспилотная опасность продолжает действовать в Краснодарском крае",
@@ -69,17 +47,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "В общежитии на Донбасской в Екатеринбурге потушили пожар на восьмом этаже",
-   "text": "В общежитии на Донбасской в Екатеринбурге потушили пожар на восьмом этаже    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90a0NrQXFtMVJ6amowbFI5aElVVDY4OU9nMUhNMkhyTEVQVXllV3B0XzVvR21GUGZTdUFmTmRKakR1UGxVSEd6czNRZHZLVmZPZVh2OWhuQVJTVXVvWHNydktYSU1aRUJoa244MWFLN1duNTJU?oc=5",
-   "date": "2026-12-31T14:07:25+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "«У него были золотые руки». Стало известно, кто погиб в ДТП на трассе под Екатеринбургом",
    "text": "«У него были золотые руки». Стало известно, кто погиб в ДТП на трассе под Екатеринбургом    Е1.ру",
@@ -99,17 +66,6 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Пламя на три этажа: Крупный пожар вспыхнул на деревообрабатывающем комбинате на Урале",
-   "text": "Пламя на три этажа: Крупный пожар вспыхнул на деревообрабатывающем комбинате на Урале    Life.ru",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeENjOE44M2RrdHVaOFJMSkZCcGVIbjg4UjJ5TjZOb2tyc2tGMDFOMG5SaDgyekVTems3UUxQbXlfQWpfVm1UOVB0LV9EdGUyMmFlbVFSWldzT2dqS0wyMDF1Sm9MU1czb3NOMG5tOUhwMG5CUDlDeUd1UExyRHVsSlhndjdMUG52WVR4ckFSSE5FaW8?oc=5",
-   "date": "2026-12-31T11:09:52+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -168,7 +124,7 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
+   "source": "Google:Криминал",
    "title": "Антитеррористическая комиссия области предупредила о мошенниках с подарками",
    "text": "Антитеррористическая комиссия области предупредила о мошенниках с подарками    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55dGpFRnU0MHl4cnhwOFczbWx0OF9ZSFVnQWsyYUZ2cEt1cnlmay1DZ1lSVDYweDNrcWtFcjlQdVZpMlVEOUVTNmV2dmVWMm9nOFd1T2pjUDNCenZ1WHJBbGg2ZUJrRjZ1NnVyejR5QmY?oc=5",
@@ -242,28 +198,6 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В Екатеринбурге потушили «липовый» пожар в башне «Исеть» | ОТВ - Новости",
-   "text": "В Екатеринбурге потушили «липовый» пожар в башне «Исеть» | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVzRqRnhwODZqRl9sbFJYdXdKQWdEUTN1Y3pLMHV5VlZJd016SHBObUlWaXIwX1lKaTRiczRwcEZELW5uV3pSc0F0VlFaOW9YM1NzX0VnbUVrNVVWSFdySkV4cEtoSFJzRjczazZaVk1nY25ZTzJla3B1S2tCZ2R4UUVDcDJ0ZnNC?oc=5",
-   "date": "2026-12-30T11:10:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В Свердловской области при пожаре в частном доме погиб человек",
-   "text": "В Свердловской области при пожаре в частном доме погиб человек    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44bmpldWY4ek1nTFFGdUVFekthcEl1eWU3MUpaN1h3RjhBRWJ0WUJIMW9xeWRVYVVBMHRWcEZBcXZmU3FvVGZRZkF4S3l0bHRGZ3M3MGdoOFlhWXBnQmxGa0xWczhydzFjdEpPbDRDTzZZNHpE?oc=5",
-   "date": "2026-12-30T09:59:15+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -553,17 +487,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Галямов ввёл в Екатеринбурге особый противопожарный режим на праздники",
-   "text": "Галямов ввёл в Екатеринбурге особый противопожарный режим на праздники    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CLTZtTlBqWmQyaThDUlVWNGxsNXZMYzdZMThrc1p6QnhLWlBRMUUyM1F1anVMQ2VIUGNseHJKTG5zOFJ5VE1RMXl1MDQ1aXB4NU1zSXFPRnIySmVpSGNHc2JubzAyMTh1Uy1OMzZlZ3hkM1JE?oc=5",
-   "date": "2026-12-28T17:48:11+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:Криминал",
    "title": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку",
    "text": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку    Е1.ру",
@@ -663,17 +586,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек",
-   "text": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWU3QtNnJYNFQ3aFpIWmVqTk95N2JYYzlEZXJ1d1NsQzJjdGpVRXVERGF4Ymt2NEpReDlmZXByT0N6dlZBbTkxVF9JajlFVXpoLUpJbHg0RlFJekVFc3dWWjBCTkYzYUxEb2t5NXJ0WVRsVjNq?oc=5",
-   "date": "2026-12-28T09:11:07+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:Криминал",
    "title": "Мошенники через «Тайного Санту» охотятся за паролями и рабочими сетями россиян",
    "text": "Мошенники через «Тайного Санту» охотятся за паролями и рабочими сетями россиян    Европейско-Азиатские Новости",
@@ -683,28 +595,6 @@
    "lng": null,
    "cat": "криминал",
    "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В Екатеринбурге полсотни человек эвакуировали из девятиэтажки из-за пожара",
-   "text": "В Екатеринбурге полсотни человек эвакуировали из девятиэтажки из-за пожара    Европейско-Азиатские Новости",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXQzZ2VsZE5Rbzdub3dhMUIzNFBpRFlRQ2JXTGh5SE1xU0JocHhZZVlOd1hyc1pVa0ZJY3JYTTdvOWNZejcwUzQ3cV8zNFlaelY3c01KSmJKRFJmaHBNMXNta3VVUWVYR0dJUWVuNjVoYmdtU1Yzb1ZIVERqWmNZcXZOS0ZVMGlPMzJ6MzhIdkNoRVVZdjRkOU9SX0Q1N203bDJsTi1LOHNqdXg4eDEwOUw3M3pudUdiODdNRXctbG02UQ?oc=5",
-   "date": "2026-12-28T08:07:52+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "50 человек эвакуировались из девятиэтажки на Сортировке из-за пожара · EIA",
-   "text": "50 человек эвакуировались из девятиэтажки на Сортировке из-за пожара · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1kwblFBOTk4RmhEQWxKZl9ySWxqdjdBV3BhSjJMc19hYTFJNGZheGlFc1hhRVE4a1VkMmtfYlJKOHJQNEJqb2t4Q1VEWnlNbVA0elI4dFhzREhUamoyeS1vRm5sNTZKc2YtUk13dS1ldElENkJGUU5hN212bHNkTXRiZlI1SnQ3Ml9BTXhZY2lTbldPa3IyOE5FNW1ncHg2NWMzSE9SdVo5c2M?oc=5",
-   "date": "2026-12-28T06:45:10+05:00",
-   "lat": 56.8724,
-   "lng": 60.5286,
-   "cat": "пожар",
-   "district": "Железнодорожный"
   },
   {
    "source": "Google:Тревоги",
@@ -751,17 +641,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "На видео попало столкновение спешившего Renault со скорой в Академическом",
-   "text": "На видео попало столкновение спешившего Renault со скорой в Академическом    NGZT.ru",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15cTd2Z2lhU2NsY1ZmZ21uU1huOUg2R3k2blladnQxQUlTX1puZjVLdXRyaEFQMHJQd21ZT3R3RW9zTlhncmc1dDR3?oc=5",
-   "date": "2026-12-27T14:20:00+05:00",
-   "lat": 56.785,
-   "lng": 60.516,
-   "cat": "дтп",
-   "district": "Академический"
-  },
-  {
    "source": "Google:Аварии",
    "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
    "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
@@ -795,17 +674,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "В Свердловской области при пожаре погибла семья сотрудника СИЗО-4",
-   "text": "В Свердловской области при пожаре погибла семья сотрудника СИЗО-4    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NTzM3cFRPekE2R3duVGZYbFlzay0xNE1BaU5yY0FRdWxXZFdlMzZTLWJCUGJwV2hiUUUwV2FFdjRqUGhJcGJ4Tjg2dHJQRnV6ZkVBUUNoRlpSeW0zT0xKSWZMNlVCUXVmV1RkRUctRXI0OW15?oc=5",
-   "date": "2026-12-27T11:26:31+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "2 ДТП на Объездной: шесть участников | ОТВ - Новости",
    "text": "2 ДТП на Объездной: шесть участников | ОТВ - Новости    obltv.ru",
@@ -814,17 +682,6 @@
    "lat": 56.84,
    "lng": 60.72,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Три человека погибли при пожарах в Свердловской области за сутки",
-   "text": "Три человека погибли при пожарах в Свердловской области за сутки    tagilcity.ru",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1BmQ3Jsb1F0TE5jQ2hKUzVLaElfX0hvWk1KMU5iSS1iSElTWE55SkhWRkItTnRIQjdMWTlWLUp1bjNtMDYxLS1ob0oyRmJkdHFyb3h3NnRTVk5CWkxuLUh0LXlnNTZ6RXlNM1Brbm1KeWtsMGlQcEhKa1dUMUFpdVBGUEpQazhHMG45OUNQc3JvRlB2STJnY3dqakl2Ql81NXVpUk0zd3V6ZGRrc1RHMQ?oc=5",
-   "date": "2026-12-27T10:34:30+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -927,17 +784,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "При пожаре в жилом доме в Свердловской области погибли 4-летний ребёнок и двое взрослых",
-   "text": "При пожаре в жилом доме в Свердловской области погибли 4-летний ребёнок и двое взрослых    Вечерние ведомости",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRzQydG44MUEtbkUtc3JRU21pODJISVN5Vy1xT25QRklhWGdaN2daZnFiWmh0WnFJSzM5elVheU9IOEVWLThuMjU3NHBrNzdobDNCUWN1UnEtSDE4cEdGRDdRN0VVbHU5TTlUOTIwajhISERYdzU4WW9xazFNUVI3NEh5a2ZoVFZzLWZZVVNlZlhTVFp2ZWxWMkV1Q01vb0dtLWo5U3VHQ0UzYUZmSWczNHp1MlhqSWd3eGhoczJDZFVnQXBPRXN3eUtEbTY1M0lIa1QtWWl4elh5YXBs0gHiAUFVX3lxTE5qNXMyRTFJMGhDb1RBYVZlZ0JZQWpkbHFSdDV1aU5xZHhwcVVYWFNiYkMtNi1tM2pKMGFvYnVpSjRSYVlucmZ6OUhXMlItSXA2SVc0SGRVTGJEMkRJUmxjS0dFeFRNMDBvcFBEYmVFLWxBRXBOSENvdHpQcE9tb3cxSVFBaFNkOTJoajlTN1RvZWwyb2Yxdkd0emdKc3dYc2xoeTJDM3NacEhBeE9xMVVqVXhJcTFNekJDazdFQndzTTNnc0JOWHdYREw4alZKbDlqb0E2ZDFncENYU0taazV0YUE?oc=5",
-   "date": "2026-12-26T14:54:56+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:Аварии",
    "title": "В Верхней Салде авария на теплосетях оставила 38 домов без тепла",
    "text": "В Верхней Салде авария на теплосетях оставила 38 домов без тепла    Newsroom24",
@@ -949,7 +795,18 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
+   "source": "Google:Тревоги",
+   "title": "1,5 часа сохранялась ракетная опасность в Свердловской области",
+   "text": "1,5 часа сохранялась ракетная опасность в Свердловской области    Открытый Лесной",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9INjYyS3hSUzlCZDlhRGdnRUphdkc1eUhTLS1KWFNobmRpOU1LdGdOZGxrT2hKVG5OWTl4cU1hWEhlZw?oc=5",
+   "date": "2026-12-26T12:57:32+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Аварии",
    "title": "Три человека погибли при пожаре в деревне Аксариха Свердловской области",
    "text": "Три человека погибли при пожаре в деревне Аксариха Свердловской области    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNSEFXZ0N0UW94bkk5S3Q0MEJfRThuTk5HZWdjY3dNX0UzQzdldkFtWkl5TVNUTkRsbUM0Mm5YaWtfc0xEU0RuMy0wZVZIaENyS0N2a2c3QWlxWTgtSXg3OXM5eEJNU0g1XzhhY1VTYl9qVmRX?oc=5",
@@ -1126,6 +983,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе",
+   "text": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе    Виртуальный Каменск-Уральский",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYVlWanhIdU1lVEEwTUtObjBNWFUwUE9OMGlCNjVjdTlhZndEOHVHUy05N3VDaktNam51azlweVphYVNjeU9zakFHbUxvN2F1dHJaMGpzMUpvS182WThaSktHdWp2TUp5TVVtZm83V0ZSVFZyUHI1bWVVdWs0MWRQQWR5ZzhjU0ljaXFqdDN5ZXZmbzhIZV90SGJUVGNGaUQ2NGxhbWhRY1VtRko0NUlZTDc4ZWYzekJsVU9JMWpzamVBdnJzQmJ0OGhKcUpUcEJFa050emo3eXhKWlVGaVc0LTV3ZXE?oc=5",
+   "date": "2026-12-25T12:16:20+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "В Екатеринбурге на Таватуйской из-за аварии образовалась большая пробка",
    "text": "В Екатеринбурге на Таватуйской из-за аварии образовалась большая пробка    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rTjBtam1LT0hOMFR5OWdQT2RGTGpyc3lWdlRMRUc4ODl5Rm1meldiR2ktZFlET0FMQUw1Ynp1b1AyVTYzckdoMGtvdFVyUFZySTRjYlNhMzA0eUFDTDkxUWFjTk51dlpqUTU4QzdWWWdhRi1v?oc=5",
@@ -1177,17 +1045,6 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Виновник ДТП с матерью и ребенком в Екатеринбурге не возместил ущерб",
-   "text": "Виновник ДТП с матерью и ребенком в Екатеринбурге не возместил ущерб    Общественная служба новостей",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUhRMEQ0WERCMTVhS0w5emRZaDA1V2pFaDBiRVZvX2NFMEpMMmNpMTdBRFFCS2Y2bkdxa3BDTXA5aFBfTVRkcEJHazhiME5IeUx4aXBrMTFDbjhETXJlQ0dNa3Awc3VLR0JZdGFrWmtpZHJaNDZnRDZHVWdWSUlxZlpyTGQ3WWxnQUkxUEQ4a2VjYWlHXzlCNDJTMzhOTXBLbHdOa1h3X29SWjZVbG1r?oc=5",
-   "date": "2026-12-24T23:51:59+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   }
  ]
