@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-31T13:55:17.113412+00:00",
- "count": 110,
+ "updated": "2026-12-31T14:47:43.953781+00:00",
+ "count": 109,
  "events": [
+  {
+   "source": "Google:ДТП",
+   "title": "В Свердловской области сгорел комбинат жены генерала Суровикина",
+   "text": "В Свердловской области сгорел комбинат жены генерала Суровикина    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WQXJYZkkxWkotVkx2d3Q0cEU0OVU4c0ZLM3ZYbTJLcWlsbGpCVTNUNkZUYzFsOXlEOGpRTUZQUExwSFRvT3lEUElud0tfenNjQzhBcmtvWnR0c2xvWm5feThuVnhZaG1qaEVBaWVONnJWdWlL?oc=5",
+   "date": "2026-12-31T18:45:06+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "пожар",
+   "district": null
+  },
   {
    "source": "Google:Аварии",
    "title": "В Асбесте ликвидировали аварию на водопроводе",
@@ -44,28 +55,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Стало известно, кто погиб в ДТП на трассе под Екатеринбургом",
-   "text": "Стало известно, кто погиб в ДТП на трассе под Екатеринбургом    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iRUdVQWszNG85S194RnJjRWE2azhCeU5lSzFzRUZLcWxzdVhKYWNYV1RXSDdTbF9TbGVpQUZHNll3NU9zd3FOd29jaWFBc2JVa3dfcGxDYjQtcGY1ZVNaTmdwbm1McTJpa1haaGJFdw?oc=5",
-   "date": "2026-12-31T13:50:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "Красный Крест выдаст продуктовые ваучеры пенсионерам Дудинки после коммунальной аварии",
-   "text": "Красный Крест выдаст продуктовые ваучеры пенсионерам Дудинки после коммунальной аварии    ФедералПресс",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12LW11b1NrYXhGUjVfQmNJLXdsNWhla0M3Q0M0NkFpMGI3aWdsZUF0aTFuTjVsSlBBbi1MVjNZcURKVUc4ejNXUFhucmEtYzJTdVd3ZzFB?oc=5",
-   "date": "2026-12-31T11:37:00+05:00",
-   "lat": 59.3203,
-   "lng": 60.2899,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -121,6 +110,17 @@
    "lat": 57.24945,
    "lng": 60.34375,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожарные вытащили мужчину из горящей квартиры на Синюшке в Иркутске - 31 декабря 2026 | ИРСИТИ.ру",
+   "text": "Пожарные вытащили мужчину из горящей квартиры на Синюшке в Иркутске - 31 декабря 2026 | ИРСИТИ.ру    ircity.ru",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CcE1fMC1IUWxZcTZmcXhjQS1QaExlUk42ZWVGOVIwSWJndTZ0NWJlMURHSHZTZnJBMG10eEZkQ011WXJCRS1rY042WGswOWdfemNXdDhONVJ5QzhUbXZNbHVZUQ?oc=5",
+   "date": "2026-12-31T09:52:40+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -198,17 +198,6 @@
    "lat": 57.0141,
    "lng": 61.4659,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Внутри были пассажиры. Рейсовый автобус Краснодар — Ставрополь сгорел на выезде из города",
-   "text": "Внутри были пассажиры. Рейсовый автобус Краснодар — Ставрополь сгорел на выезде из города    93.RU",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZSEk1R3lKQUdjX1ZKMVB4Unl2VVVXVGN2Nm5VT3RpbGZMd3NOb0JMNHJZMXo5djB2TnlkMmtoTmMzb2ZFLVIzQnFFZzIzREdiZ1UyUGZ0RkVCVmRVZUE?oc=5",
-   "date": "2026-12-30T20:30:00+05:00",
-   "lat": 58.4395,
-   "lng": 64.8785,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -773,17 +762,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "На видео попало столкновение спешившего Renault со скорой в Академическом",
-   "text": "На видео попало столкновение спешившего Renault со скорой в Академическом    NGZT.ru",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15cTd2Z2lhU2NsY1ZmZ21uU1huOUg2R3k2blladnQxQUlTX1puZjVLdXRyaEFQMHJQd21ZT3R3RW9zTlhncmc1dDR3?oc=5",
-   "date": "2026-12-27T14:20:00+05:00",
-   "lat": 56.785,
-   "lng": 60.516,
-   "cat": "дтп",
-   "district": "Академический"
-  },
-  {
    "source": "Google:Аварии",
    "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
    "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
@@ -902,6 +880,17 @@
    "lat": 57.6597,
    "lng": 59.6535,
    "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек",
+   "text": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек    Урал24",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXJNdXVaWEtxUV9MNThhM01TV1NEYWNfRzNaU1BKdzR5d0R0Y1RLUEJRRHFBeWt2SDZJVzVRTXBjNWRMVjlnY1o3aE8taGgxSWNZZWFMQ0ZDZW9ZMjRqQmFqa3g4anVrYmJwWVNPV2sxUnZXQXRfRlc1WTFGa3M3T2lTT1prNHFOYzhiR1QtaEVJTXp1aV9PNFBDSUEwX1VoRG5vNHZHdmRDT2pwbTdsLS1xU0pGNDh6ZlV1MEhMMA?oc=5",
+   "date": "2026-12-26T16:36:28+05:00",
+   "lat": 56.8462,
+   "lng": 62.7122,
+   "cat": "пожар",
    "district": null
   },
   {
