@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T10:45:11.587694+00:00",
- "count": 115,
+ "updated": "2026-12-31T11:40:33.826327+00:00",
+ "count": 111,
  "events": [
   {
    "source": "Google:Аварии",
@@ -135,28 +135,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости",
-   "text": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmluWkdTb3kyUXJyeFpCRTNhTVFlYW1wWkF0Mjh4RjY3c3pIVEtmeHZvYUt0LWRoQUltbWtiTkUtZUF6S3V3R253dXFQRDJ4SXhPQW1KMzY1eDU5Uk1HcTY1Nnp6Q01CVlNid3JDUlpEZEZKbnlTUXpEWW5hbXY5dmVkeW9naTVsQjYwckhrV0NSZTRMMUIwZFNB?oc=5",
-   "date": "2026-12-31T09:47:10+05:00",
-   "lat": 56.785,
-   "lng": 60.516,
-   "cat": "пожар",
-   "district": "Академический"
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости",
-   "text": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0F4dFY0SmF3MFNITUNzQmJhRE01MTdGbkNGUm04NHRPenVQRWVacXRLQktCbkhQU0FJZGFsN0x1am1WbnRtQzI4cDZydGFBR0VDR04zV21ZdnlVNFJUZWZkOXBmd3VKNFNGWXNQZE5GcWVuU0w0Ul9JWURyMmx6NjNDMVIwRjl5NHVsbUpXaTBFeUlwOXo1STVQZVF5UQ?oc=5",
-   "date": "2026-12-31T09:44:58+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
    "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
@@ -212,14 +190,14 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Внутри были пассажиры. Рейсовый автобус Краснодар — Ставрополь сгорел на выезде из города",
-   "text": "Внутри были пассажиры. Рейсовый автобус Краснодар — Ставрополь сгорел на выезде из города    93.RU",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZSEk1R3lKQUdjX1ZKMVB4Unl2VVVXVGN2Nm5VT3RpbGZMd3NOb0JMNHJZMXo5djB2TnlkMmtoTmMzb2ZFLVIzQnFFZzIzREdiZ1UyUGZ0RkVCVmRVZUE?oc=5",
-   "date": "2026-12-30T20:30:00+05:00",
-   "lat": 58.4395,
-   "lng": 64.8785,
-   "cat": "пожар",
+   "source": "Google:Тревоги",
+   "title": "Ракетная опасность на Кубани 30 декабря: что делать жителям — инструкция МЧС",
+   "text": "Ракетная опасность на Кубани 30 декабря: что делать жителям — инструкция МЧС    BFM Кубань",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PN0pDQWhMa3dBZ05XTmhUY0RQVzd3QmhwS3plc3pCMlhaUHdLTm9zTXowVVVRdXlZN1VnRGNxamZDR1dkVGc?oc=5",
+   "date": "2026-12-30T17:07:31+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
    "district": null
   },
   {
@@ -264,17 +242,6 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В Екатеринбурге потушили «липовый» пожар в башне «Исеть» | ОТВ - Новости",
-   "text": "В Екатеринбурге потушили «липовый» пожар в башне «Исеть» | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVzRqRnhwODZqRl9sbFJYdXdKQWdEUTN1Y3pLMHV5VlZJd016SHBObUlWaXIwX1lKaTRiczRwcEZELW5uV3pSc0F0VlFaOW9YM1NzX0VnbUVrNVVWSFdySkV4cEtoSFJzRjczazZaVk1nY25ZTzJla3B1S2tCZ2R4UUVDcDJ0ZnNC?oc=5",
-   "date": "2026-12-30T11:10:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -905,17 +872,6 @@
    "district": null
   },
   {
-   "source": "Google:Криминал",
-   "title": "Под видом газовиков и соцработников: на Среднем Урале мошенники обкрадывают пенсионеров",
-   "text": "Под видом газовиков и соцработников: на Среднем Урале мошенники обкрадывают пенсионеров    Урал24",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWw2Sm9KUHZ2bzhNSTQyWTU3eVlSVGVvNzNWSjhEX3JnblZQbmVCeHFfdXpfRm9VRnl1QXNiY0xIRVIzSlc4b2FUaHc1MXZURmdfc3RqaERqc3Flcm5RS0g5b3lQUmw4VW9FMmQ4N3lHdlIySVF6SzNkODlFeUpNd1lFYWdhbDFNY2d6TTRtSzFQVW5qTmhxNkZPem1hSVZEcTBQREdxREVHU1hjV0ZIa1A0WQ?oc=5",
-   "date": "2026-12-26T18:16:38+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "Google:Пожары",
    "title": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек",
    "text": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек    Урал24",
@@ -1170,6 +1126,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе",
+   "text": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе    Виртуальный Каменск-Уральский",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYVlWanhIdU1lVEEwTUtObjBNWFUwUE9OMGlCNjVjdTlhZndEOHVHUy05N3VDaktNam51azlweVphYVNjeU9zakFHbUxvN2F1dHJaMGpzMUpvS182WThaSktHdWp2TUp5TVVtZm83V0ZSVFZyUHI1bWVVdWs0MWRQQWR5ZzhjU0ljaXFqdDN5ZXZmbzhIZV90SGJUVGNGaUQ2NGxhbWhRY1VtRko0NUlZTDc4ZWYzekJsVU9JMWpzamVBdnJzQmJ0OGhKcUpUcEJFa050emo3eXhKWlVGaVc0LTV3ZXE?oc=5",
+   "date": "2026-12-25T12:16:20+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "В Екатеринбурге на Таватуйской из-за аварии образовалась большая пробка",
    "text": "В Екатеринбурге на Таватуйской из-за аварии образовалась большая пробка    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rTjBtam1LT0hOMFR5OWdQT2RGTGpyc3lWdlRMRUc4ODl5Rm1meldiR2ktZFlET0FMQUw1Ynp1b1AyVTYzckdoMGtvdFVyUFZySTRjYlNhMzA0eUFDTDkxUWFjTk51dlpqUTU4QzdWWWdhRi1v?oc=5",
@@ -1253,17 +1220,6 @@
    "date": "2026-12-24T17:04:35+05:00",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Житель Екатеринбурга погиб в ДТП на трассе Тюмень — Ханты-Мансийск",
-   "text": "Житель Екатеринбурга погиб в ДТП на трассе Тюмень — Ханты-Мансийск    МегаТюмень",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYnJreExjWUsyRHRtMlJaRFBtWjVxOFcwbkkzWDRLdGtxNkp0eHlDTTVPX2FzWGZCb0Voc0dOSC1GRXJONlBpTGRYVEJDMUZielE1TXpHMlZiZWZYVzV5d0p4Rl92c2RZUWlPSmh4LW9QZ2xIUjFqMjlZdUY2TElKVkVtbWg?oc=5",
-   "date": "2026-12-24T16:31:54+05:00",
-   "lat": 58.32963,
-   "lng": 65.0425,
    "cat": "дтп",
    "district": null
   }
