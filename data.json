@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-01T03:50:19.799892+00:00",
+ "updated": "2027-01-01T04:53:57.148880+00:00",
  "count": 107,
  "events": [
+  {
+   "source": "URA.RU",
+   "title": "В России запуск пиротехники в квартире в новогоднюю ночь обернулся трагедией",
+   "text": "В Иркутской области мужчина погиб при пожаре, который, по предварительным данным, возник из-за использования пиротехники внутри жилого помещения.",
+   "url": "https://ura.news/news/1053158057",
+   "date": "2027-01-01T09:01:35+05:00",
+   "lat": 58.7937,
+   "lng": 59.7159,
+   "cat": "пожар",
+   "district": null
+  },
   {
    "source": "URA.RU",
    "title": "В Москве новогодняя елка сгорела дотла из-за фейерверка",
@@ -22,6 +33,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Смолянка пострадала в ДТП с грузовиком",
+   "text": "Смолянка пострадала в ДТП с грузовиком    prospect.com.ru",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGUyT2pGWkplVVpyT0pOczU2MThMMlhjR2IzVUZYbkxrcFRzYUlHSVdldXExRkQxaDhiRkVYNWk3N0ZnSEFLazl2R3d5VHJkb2hUaFh5YTF4eUtnRGpqODhxR3dtRU5XcXd4WFl3RjhDbGc3R1ZPWHZITWFlbFhaLXI1QXFWODZ5?oc=5",
+   "date": "2027-01-01T00:00:15+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "дтп",
    "district": null
   },
   {
@@ -674,17 +696,6 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
-   "title": "Названы размеры компенсации пострадавшим от аварии жителям Дудинки",
-   "text": "Названы размеры компенсации пострадавшим от аварии жителям Дудинки    ФедералПресс",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12TENLcVJWejBlVnBzYzZWSGl2YmdtLVlwME84cTJKWFJVUzl3Ulk0UGFibzNnZk9acjExS2tqMHZUTG45NHZpOVB1QjlzYU1fYWxqd1FR?oc=5",
-   "date": "2026-12-28T10:38:00+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:Криминал",
    "title": "Заставляли поджигать машины и отдавать миллионы. По каким схемам мошенники разводят екатеринбуржцев",
    "text": "Заставляли поджигать машины и отдавать миллионы. По каким схемам мошенники разводят екатеринбуржцев    Е1.ру",
@@ -916,17 +927,6 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
-   "title": "В Верхней Салде из-за коммунальной аварии без тепла остались 38 домов",
-   "text": "В Верхней Салде из-за коммунальной аварии без тепла остались 38 домов    Европейско-Азиатские Новости",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZnBKS1VhSzlseFM0UzhncGtKaWtYSlNzV0ZzX2R5dWlMYS1vSjhrQTVkZXR0MVJJeGk4Qk4xSjdGVWhiWDAtZkF0YjhsemJkZVZUMTQ1LVZpNFpfbnRZdndZMk1qRmZ3UExQa3RubV9UdEtuTkh3M2JBaDhhV2d5em1UOFBOdVFTaVdpdEFyeWhidGR6NTRYd21vODNhc0tUcXdFOTFsTlhnbjV5NEQ2dEVYMA?oc=5",
-   "date": "2026-12-26T15:24:18+05:00",
-   "lat": 56.985,
-   "lng": 59.945,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:Пожары",
    "title": "При пожаре в жилом доме в Свердловской области погибли 4-летний ребёнок и двое взрослых",
    "text": "При пожаре в жилом доме в Свердловской области погибли 4-летний ребёнок и двое взрослых    Вечерние ведомости",
@@ -1126,6 +1126,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе",
+   "text": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе    Виртуальный Каменск-Уральский",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYVlWanhIdU1lVEEwTUtObjBNWFUwUE9OMGlCNjVjdTlhZndEOHVHUy05N3VDaktNam51azlweVphYVNjeU9zakFHbUxvN2F1dHJaMGpzMUpvS182WThaSktHdWp2TUp5TVVtZm83V0ZSVFZyUHI1bWVVdWs0MWRQQWR5ZzhjU0ljaXFqdDN5ZXZmbzhIZV90SGJUVGNGaUQ2NGxhbWhRY1VtRko0NUlZTDc4ZWYzekJsVU9JMWpzamVBdnJzQmJ0OGhKcUpUcEJFa050emo3eXhKWlVGaVc0LTV3ZXE?oc=5",
+   "date": "2026-12-25T12:16:20+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "В Екатеринбурге на Таватуйской из-за аварии образовалась большая пробка",
    "text": "В Екатеринбурге на Таватуйской из-за аварии образовалась большая пробка    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rTjBtam1LT0hOMFR5OWdQT2RGTGpyc3lWdlRMRUc4ODl5Rm1meldiR2ktZFlET0FMQUw1Ynp1b1AyVTYzckdoMGtvdFVyUFZySTRjYlNhMzA0eUFDTDkxUWFjTk51dlpqUTU4QzdWWWdhRi1v?oc=5",
@@ -1166,17 +1177,6 @@
    "lat": 57.5623,
    "lng": 63.4663,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "В Свердловской области пенсионер отдал мошенникам миллион рублей",
-   "text": "В Свердловской области пенсионер отдал мошенникам миллион рублей    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdzVTb3V5VUE5TzZQeF9xdFByTDFxQTlDdGphcnhFa3JLX2tIREtlVUJ4NHdpU1dxcmxMd2pDWUotZkZRR1JYVHlJcnBMb0Q3aFZuS0hlclBtTHd3ZHl0MjU1bnV3V0lwek1ON29NWlhQOXNQ?oc=5",
-   "date": "2026-12-25T09:11:44+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "криминал",
    "district": null
   }
  ]
