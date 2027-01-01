@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T08:13:27.802271+00:00",
- "count": 106,
+ "updated": "2027-01-01T09:19:18.868608+00:00",
+ "count": 108,
  "events": [
   {
    "source": "URA.RU",
@@ -21,6 +21,17 @@
    "date": "2027-01-01T11:30:07+05:00",
    "lat": 58.4395,
    "lng": 64.8785,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
+   "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21SRFpRNGQwRUJSMXlzSm9wZGt6czhRcWJHUUtTbHBTb2ctTjdwVzlTQUo1aHNXMTRqU3BVcDVFVWFpa2lManVpZ0gtY3ZnOU11Y1Jjd1M4cGRCMVlFMUhacTdsYkl6VDdCd19fR0NNbU9adGZaeXhWdXgxcHFXSElZOGQxQ2c5NzZlNmFYTQ?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
    "cat": "пожар",
    "district": null
   },
@@ -674,7 +685,7 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
+   "source": "Google:ДТП",
    "title": "Галямов ввёл в Екатеринбурге особый противопожарный режим на праздники",
    "text": "Галямов ввёл в Екатеринбурге особый противопожарный режим на праздники    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CLTZtTlBqWmQyaThDUlVWNGxsNXZMYzdZMThrc1p6QnhLWlBRMUUyM1F1anVMQ2VIUGNseHJKTG5zOFJ5VE1RMXl1MDQ1aXB4NU1zSXFPRnIySmVpSGNHc2JubzAyMTh1Uy1OMzZlZ3hkM1JE?oc=5",
@@ -828,6 +839,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "Массовое ДТП произошло в субботу на Серовском тракте",
+   "text": "Массовое ДТП произошло в субботу на Серовском тракте    nyagan.life",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzZCaFM1eklITnBhcEEwRWtkdU5qV3NXd0hKN2Q1Q3hLc3lBdE1UNXlSd2pRUUtFZDZOTXdhSHhoXzhnb1VKeHNRaTJIR3JjNlBTVmwwRVJPaGxWOTlyWUtMVkJ3MWpBN20yUjRUNjZkTXpXSE9Sa045UXg0M2d0TVhNSWJJSUNqbGc?oc=5",
+   "date": "2026-12-27T21:24:00+05:00",
+   "lat": 57.66,
+   "lng": 60.09,
+   "cat": "дтп",
+   "district": null
+  },
+  {
    "source": "Google:Криминал",
    "title": "Свердловчан предупредили, как не попасться на новогодние уловки мошенников",
    "text": "Свердловчан предупредили, как не попасться на новогодние уловки мошенников    Вечерние ведомости",
@@ -927,6 +949,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "Восемь домов на Уктусе в Екатеринбурге остались без света и отопления",
+   "text": "Восемь домов на Уктусе в Екатеринбурге остались без света и отопления    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYanNiME02aXVZMVFFam9MQ3dDdGZWeHdUbUtBWkg3Z1VkVGN1NjFzcURhOEtFQVp5NHo3Nm0wXzdZdlFHMnJzUmd4c2RzQVNxY3NqZWo3M2x5el9TVG9udW1KVDVBTV9fRGZjQWhSdkU?oc=5",
+   "date": "2026-12-27T09:34:05+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "аварии",
+   "district": null
+  },
+  {
    "source": "Google:Тревоги",
    "title": "Ракетная опасность объявлена в Тульской, Калужской и Орловской областях",
    "text": "Ракетная опасность объявлена в Тульской, Калужской и Орловской областях    prospect.com.ru",
@@ -945,6 +978,17 @@
    "date": "2026-12-27T07:12:46+05:00",
    "lat": 56.98719,
    "lng": 60.44121,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
+   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
+   "date": "2026-12-27T01:47:42+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
@@ -1015,6 +1059,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "1,5 часа сохранялась ракетная опасность в Свердловской области",
+   "text": "1,5 часа сохранялась ракетная опасность в Свердловской области    Открытый Лесной",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9INjYyS3hSUzlCZDlhRGdnRUphdkc1eUhTLS1KWFNobmRpOU1LdGdOZGxrT2hKVG5OWTl4cU1hWEhlZw?oc=5",
+   "date": "2026-12-26T12:57:32+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "Google:Пожары",
    "title": "Три человека погибли при пожаре в деревне Аксариха Свердловской области",
    "text": "Три человека погибли при пожаре в деревне Аксариха Свердловской области    Newsroom24",
@@ -1048,17 +1103,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости",
-   "text": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUd0OGpodk5VR2I4c2NrcWhqd0doQXJYdDJJcF90YmpyT0N0c3pKWHV0RzRyX3hUOG8wV2x1blZkYkhncjRyUkNhbmtoa1VUU3RJY1Q0aDB0ZXoxd3BfQ3FRWHJ3NUFJUF8yZTNweXFOS2JsLWV6cVRINzJsbGY5ZEtCOFYwaW5iVy1YZEItWW15WXVjQkhCT0ZDdw?oc=5",
-   "date": "2026-12-26T11:00:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
    "source": "Google:Тревоги",
    "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
    "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
@@ -1089,17 +1133,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
-   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlZb2dMUlEzM3J2anZuN280SmFCeWE2SFptbW9fOXNfcnIyeU1va1NTS2RMMHRQa3lXWWkwcHVoUm92Y0VScnM5a0ZhS3lIQkZwMzNjYzJadVFDM3IyZjBQM3d5WndYMVVfcjVPWW9CT0w1TEVrUTk3QndoelJiSVJoaDdJLVhNbXgyMW1QZGloSzVoYlozSUV1TTFWZjl2R3c?oc=5",
-   "date": "2026-12-26T03:37:19+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -1152,17 +1185,6 @@
    "text": "Водитель Toyota объяснил наезд на робота-доставщика в Екатеринбурге    Ведомости Урал",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGhPWnc4enBWak9BSzZMZmZwbEMycGJJb0IwV2Y3WU1UMzNINXlRY2x4WVZ5QWNYNUlEQ1c0OXRYODZ5b1FHdWRfYThpV2hfcXRRSDlqeXhlcVRDRDdZdGhmNUl1WlNLV01yMVczbnV1emlueTlnYnR1Wk1neXR6RUl4RlIwMTRBNkhFTXhNRFVKRUNOeWpv?oc=5",
    "date": "2026-12-25T16:09:18+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "«Раньше роботов не видел»: водитель Toyota Camry объяснил наезд на робота-доставщика в Екатеринбурге",
-   "text": "«Раньше роботов не видел»: водитель Toyota Camry объяснил наезд на робота-доставщика в Екатеринбурге    Урал24",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzdNN1BUQlpaaDlMb056eF9DMnBHNVBRMS1pclloUE9JN3h1RU5nRldSYlQycnlFVVRSODBRSTh1ZGFMSmxTYWFXc2JQSlkydWcxWkpkVUFVWUlBazJKUFBMdnA3N1N3NkpETTVkeFFSSDU0VnBZQktQeFZDZ3JZNHF1bGdBRDM0dGpHOFpadnl3Rld1Q2pEbW1qeC1qNW5sNEtyZ1pzN2otQmQ1TW9jZXplVXR6UVhVanJUOEZYOWo?oc=5",
-   "date": "2026-12-25T13:42:40+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
