@@ -312,6 +312,7 @@ def km_point(low, seed):
 
 def main():
     seen, events = set(), []
+    failed = 0
     cutoff = datetime.now(timezone.utc) - timedelta(days=7)
     NOM_LIMIT["calls"] = 60
     try:
@@ -323,6 +324,7 @@ def main():
         try:
             items = parse_rss(fetch(url), source)
         except Exception as e:
+            failed += 1
             print(f"[!] {source}: {e}")
             continue
         for it in items:
@@ -373,8 +375,18 @@ def main():
             events.append(it)
     events.sort(key=lambda e: e["date"], reverse=True)
     events = events[:200]
+    try:
+        with open("data.json", encoding="utf-8") as f:
+            prev_count = json.load(f).get("count", 0)
+    except Exception:
+        prev_count = 0
     if not events and os.path.exists("data.json"):
         print("Сети нет — оставляю прежние данные")
+        return
+    # Ленты частично легли и результат хуже прежнего (например, Google
+    # отдаёт 503 датацентровым IP) — не затираем хорошие данные худшими.
+    if failed >= 2 and prev_count and len(events) < prev_count * 0.6:
+        print(f"Ошибок лент: {failed}, событий {len(events)} против прежних {prev_count} — оставляю прежние данные")
         return
     with open("geocache.json", "w", encoding="utf-8") as f:
         json.dump(gcache, f, ensure_ascii=False)
