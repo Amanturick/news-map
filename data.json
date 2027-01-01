@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T16:45:48.829438+00:00",
- "count": 111,
+ "updated": "2027-01-01T17:12:21.215337+00:00",
+ "count": 113,
  "events": [
   {
    "source": "URA.RU",
@@ -22,6 +22,17 @@
    "lat": 56.8205,
    "lng": 62.809,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку",
+   "text": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку    Новости Ульяновска. Смотреть онлайн",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPWEtaWkFNUVZlTERQYnlvRWplb0RPcHV5cDlIeVVRblJDMDFoM3dRaUlvdk12bUg2V3BFZS1fempQRHRNWTF3T3ZRTmVNbGpRT19qN2gybExzU2RSNWFWTE8ybHl5b19uenlRS2VCNmpYNHl5VDFTSHEyYmh2WGxtR1NST19JdEtZbVd6MzVFSXY4eVNCYjlxOTlwRFU0T2ppX3ZXQkRxWkdXc1ZlNkJmZ0IxQW1GbkZCVWk0M29xVVU3V3NUM1Zldk9vVlFSc25VSC0wdkcwVTc3LVlIZGNVcGxXQzJwZEJBLUtMMUVFd2pLOXNOQ3BydEpRQXJmVDBGNkdQZ1RYTEdHSVFiNzBCQmpGX3A0X1BoM2pyYzhmYUJ3bVhWVnpuNHJ2OVNWbnU2OTlRaWI0em1CVUlQZlliX0dVRUExaU43cjR6YtIB0gJBVV95cUxQSU9NdjJndmNiQjd1bkMzeDBLNzRNOWlsYUE3V2diTlNkUmMtTm85QUs5UVJLYmxVNUZYVnJ1aTJhX3lIUzRzNWJiSnJfQllHUk81RlVjcTlsWnAyMHNfMHc1Y2xEa0kydzVhWXM3VWo5QVRDZFByWUUyMm9MYUhyNGNFZHZlN3FqQmloUkZDcmdGOS1LNUl6WlgteVpReUpVaDU1eHMzU0FabXhyblFrcFk0TjFnTngwbzlRejR1ZXd2V2FDRmI4QXhIdzlHWXZBekI0Nmw5dXZPaFZFWnVfVzc5NGF4OEUwQm5PUEZjdldUVm1qdEktRm5qQ1QwVldjUm0zb2tkTzBwbmRLSDZMUkZpTVdETmFmZ0pUS29VZXRoc1EyZGVjZ2hIUHdTSFc0VHRTY0w3dzRoV2p4QmtUR2hLNnFfd2owUzRfNkFZZTBrZw?oc=5",
+   "date": "2027-01-01T17:22:20+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -76,6 +87,17 @@
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 57.24945,
    "lng": 60.34375,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
+   "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
@@ -278,7 +300,7 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
+   "source": "Google:Пожары",
    "title": "В общежитии на Донбасской в Екатеринбурге потушили пожар на восьмом этаже",
    "text": "В общежитии на Донбасской в Екатеринбурге потушили пожар на восьмом этаже    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90a0NrQXFtMVJ6amowbFI5aElVVDY4OU9nMUhNMkhyTEVQVXllV3B0XzVvR21GUGZTdUFmTmRKakR1UGxVSEd6czNRZHZLVmZPZVh2OWhuQVJTVXVvWHNydktYSU1aRUJoa244MWFLN1duNTJU?oc=5",
@@ -308,6 +330,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты",
+   "text": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты    Реальный Тагил",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDNELUNTQXRMME02YWFjbkdjc1FmSjVUcWZCOUlEcEthM3lNbUgzWjRROXdIYWdjVGg4Uk9IX0FNSlMzT0hyMUFGVE1JeEtFZ3VlQnYza280V3AtY1dyRlNseldnS1dWODk4YlZuMWlwTWRvLWRKYnY2czhDaW5qSFdJRlplVk5ZTEhPdGstRWQ3Y1ZvaHVfd01pSk1JMkdya0kyaU9nSHVHclJGcXEtQVM3dXBSbUZOVWhJTGFIZFUwWGlvT1pzUTFCYnB4N3lZLXB4bVJOLW5aNk5GSHc?oc=5",
+   "date": "2026-12-31T12:27:38+05:00",
+   "lat": 57.91,
+   "lng": 59.982,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -374,17 +407,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
-   "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
-   "date": "2026-12-31T09:44:21+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -1060,17 +1082,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
-   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
-   "date": "2026-12-27T01:47:42+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
    "title": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП",
    "text": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LLVh3Z0d3djhCM3ZNZ3BMYzZKVlF0Ny1KMk53eEVmVnV6TEpkNUJnLUJpYUJYUllfblQ0WVZzX0swZllTem05Y1hxUU1xaU1Zb3JfejZ6YWhTcHRUSjk4TElNX21LRkFEbENHSEhyOE0?oc=5",
@@ -1180,6 +1191,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости",
+   "text": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUd0OGpodk5VR2I4c2NrcWhqd0doQXJYdDJJcF90YmpyT0N0c3pKWHV0RzRyX3hUOG8wV2x1blZkYkhncjRyUkNhbmtoa1VUU3RJY1Q0aDB0ZXoxd3BfQ3FRWHJ3NUFJUF8yZTNweXFOS2JsLWV6cVRINzJsbGY5ZEtCOFYwaW5iVy1YZEItWW15WXVjQkhCT0ZDdw?oc=5",
+   "date": "2026-12-26T11:00:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
    "source": "Google:Тревоги",
    "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
    "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
@@ -1214,12 +1236,12 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "В Шадринском округе в ДТП погибли два водителя",
-   "text": "В Шадринском округе в ДТП погибли два водителя    SHADR.info",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZE42eHRLbTlUZ052OENsQmpnMW1lb0RTNzExSHNDRThKWVF5S1ZidlE4VmExanZrdWs0MmxJNmxkYmYxX0FCcVJ6dWJob0htdHZUamI0ZXVkV0tBZDh4WDEyLVgzUHMxaVN1UkxrUXRpOFd2TTNfeEF3TnBmd1M5Q2g4d0F2eHhSLWdJeERUem9SY2NiRm9rV0Z3?oc=5",
-   "date": "2026-12-25T21:53:13+05:00",
-   "lat": 57.5623,
-   "lng": 63.4663,
+   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
+   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlZb2dMUlEzM3J2anZuN280SmFCeWE2SFptbW9fOXNfcnIyeU1va1NTS2RMMHRQa3lXWWkwcHVoUm92Y0VScnM5a0ZhS3lIQkZwMzNjYzJadVFDM3IyZjBQM3d5WndYMVVfcjVPWW9CT0w1TEVrUTk3QndoelJiSVJoaDdJLVhNbXgyMW1QZGloSzVoYlozSUV1TTFWZjl2R3c?oc=5",
+   "date": "2026-12-26T03:37:19+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   }
