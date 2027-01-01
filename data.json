@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T19:19:33.090379+00:00",
- "count": 114,
+ "updated": "2027-01-01T20:07:58.266962+00:00",
+ "count": 115,
  "events": [
   {
    "source": "Google:ДТП",
@@ -11,6 +11,17 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку",
+   "text": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку    Новости Ульяновска. Смотреть онлайн",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPWEtaWkFNUVZlTERQYnlvRWplb0RPcHV5cDlIeVVRblJDMDFoM3dRaUlvdk12bUg2V3BFZS1fempQRHRNWTF3T3ZRTmVNbGpRT19qN2gybExzU2RSNWFWTE8ybHl5b19uenlRS2VCNmpYNHl5VDFTSHEyYmh2WGxtR1NST19JdEtZbVd6MzVFSXY4eVNCYjlxOTlwRFU0T2ppX3ZXQkRxWkdXc1ZlNkJmZ0IxQW1GbkZCVWk0M29xVVU3V3NUM1Zldk9vVlFSc25VSC0wdkcwVTc3LVlIZGNVcGxXQzJwZEJBLUtMMUVFd2pLOXNOQ3BydEpRQXJmVDBGNkdQZ1RYTEdHSVFiNzBCQmpGX3A0X1BoM2pyYzhmYUJ3bVhWVnpuNHJ2OVNWbnU2OTlRaWI0em1CVUlQZlliX0dVRUExaU43cjR6YtIB0gJBVV95cUxQSU9NdjJndmNiQjd1bkMzeDBLNzRNOWlsYUE3V2diTlNkUmMtTm85QUs5UVJLYmxVNUZYVnJ1aTJhX3lIUzRzNWJiSnJfQllHUk81RlVjcTlsWnAyMHNfMHc1Y2xEa0kydzVhWXM3VWo5QVRDZFByWUUyMm9MYUhyNGNFZHZlN3FqQmloUkZDcmdGOS1LNUl6WlgteVpReUpVaDU1eHMzU0FabXhyblFrcFk0TjFnTngwbzlRejR1ZXd2V2FDRmI4QXhIdzlHWXZBekI0Nmw5dXZPaFZFWnVfVzc5NGF4OEUwQm5PUEZjdldUVm1qdEktRm5qQ1QwVldjUm0zb2tkTzBwbmRLSDZMUkZpTVdETmFmZ0pUS29VZXRoc1EyZGVjZ2hIUHdTSFc0VHRTY0w3dzRoV2p4QmtUR2hLNnFfd2owUzRfNkFZZTBrZw?oc=5",
+   "date": "2027-01-01T20:03:07+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -25,17 +36,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "В больнице Димитровграда после ДТП скончалась директор детской хоровой школы",
-   "text": "В больнице Димитровграда после ДТП скончалась директор детской хоровой школы    Новости Ульяновска. Смотреть онлайн",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPclU1cFktaThTdHZHRnNoaE0zUE5vVEpJTW1nOW0wSjlDdE1adGVETmhXVnhHXzI0b2hQWUJfQmhjM2NfUmtuQkZibGlDTXRKdWFZNnN2dkVkbWtORWw2ODd6NERna01yU2Q3amNnSzIyUTRjVENhdE8yUWJ0RlNqaDJwWDRLUUZlSTR0Tnh0UVd5RF93amk3THZsQmxOSUlqZEJTdG5xMXh5Rk45QktYUlZLcjJOM0NQZ0lEUTkxdlNNbFJwSWJzaExlYjJBUGRpeW1Lbkc0bWNKZ1ZKXzhuV1BfMjF3cmxDc0VFRWJuY2NDelk3bTVsZ0Y1d2xZYjJxSFp6c21RbFZGVFFvVkM3Umk3QzRUNW9fVWRoTE9XYXdYMmlaZnNONkd0STRlWlduYU45cVc5UElwc2loVFhHaDBPY3A2aEhlamVRa9IB0gJBVV95cUxPSFRLYkNoM1JFMHRmS0pvNzJlZXY1ZGJfNUU2cE4yZHA1ZE1HUHBRanU1dUo2YUt0SWNaQl9Ga1NUR3FGa1JRSFZtTkNhNXlERWV2UlVxNTdkVnVwZjNhTWw0bXpRMFFNRjBPUmVzXy15SFNfMlpFWnhjNEd6UHJWX1lXcWt0VzR2MHQtZXBDRE5IenRDc3RMdUxNaHRJcENsdU1OOHFTZXpVbUtRTU9XZGRSWW5IUlY0WWNyN1ZfLWZQcU9na3c3LVo2YndfTnctZWY2R2wwXzQ3b2N5Qjk0bGNtZzNrSXNIdVl0LXdwYmtkRGpiWWNQOVhkOUZoU1M1XzlTVG5BMU1uNmQxRkNhaHExOWdoMEZHeEN2S0RsLS1KWlF0Q3hHV0lTUXl4NlpHN3pHRDhpdnVwQkNXZlFrN2JiOW9SNzdQeGlYdzVuYUwxZw?oc=5",
-   "date": "2027-01-01T18:40:35+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "дтп",
-   "district": null
-  },
-  {
    "source": "URA.RU",
    "title": "Что мы вдыхаем после салюта на Новый год: эколог Безруков рассказал челябинцам, чем снаряжают фейерверки",
    "text": "Дым от запуска фейерверков содержит соединения металлов и мелкие частицы, опасные для здоровья человека.",
@@ -47,17 +47,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку",
-   "text": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку    Новости Ульяновска. Смотреть онлайн",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPWEtaWkFNUVZlTERQYnlvRWplb0RPcHV5cDlIeVVRblJDMDFoM3dRaUlvdk12bUg2V3BFZS1fempQRHRNWTF3T3ZRTmVNbGpRT19qN2gybExzU2RSNWFWTE8ybHl5b19uenlRS2VCNmpYNHl5VDFTSHEyYmh2WGxtR1NST19JdEtZbVd6MzVFSXY4eVNCYjlxOTlwRFU0T2ppX3ZXQkRxWkdXc1ZlNkJmZ0IxQW1GbkZCVWk0M29xVVU3V3NUM1Zldk9vVlFSc25VSC0wdkcwVTc3LVlIZGNVcGxXQzJwZEJBLUtMMUVFd2pLOXNOQ3BydEpRQXJmVDBGNkdQZ1RYTEdHSVFiNzBCQmpGX3A0X1BoM2pyYzhmYUJ3bVhWVnpuNHJ2OVNWbnU2OTlRaWI0em1CVUlQZlliX0dVRUExaU43cjR6YtIB0gJBVV95cUxQSU9NdjJndmNiQjd1bkMzeDBLNzRNOWlsYUE3V2diTlNkUmMtTm85QUs5UVJLYmxVNUZYVnJ1aTJhX3lIUzRzNWJiSnJfQllHUk81RlVjcTlsWnAyMHNfMHc1Y2xEa0kydzVhWXM3VWo5QVRDZFByWUUyMm9MYUhyNGNFZHZlN3FqQmloUkZDcmdGOS1LNUl6WlgteVpReUpVaDU1eHMzU0FabXhyblFrcFk0TjFnTngwbzlRejR1ZXd2V2FDRmI4QXhIdzlHWXZBekI0Nmw5dXZPaFZFWnVfVzc5NGF4OEUwQm5PUEZjdldUVm1qdEktRm5qQ1QwVldjUm0zb2tkTzBwbmRLSDZMUkZpTVdETmFmZ0pUS29VZXRoc1EyZGVjZ2hIUHdTSFc0VHRTY0w3dzRoV2p4QmtUR2hLNnFfd2owUzRfNkFZZTBrZw?oc=5",
-   "date": "2027-01-01T17:22:20+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "URA.RU",
    "title": "Пригород Владивостока остался без электричества в первый день года",
    "text": "Жители пригорода Владивостока столкнулись с аварийным отключением электричества 1 января.",
@@ -66,6 +55,17 @@
    "lat": 58.3408,
    "lng": 60.8161,
    "cat": "аварии",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Первое ДТП года: утром первого января на улице Розы Люксембург в Ульяновске произошла жесткая авария",
+   "text": "Первое ДТП года: утром первого января на улице Розы Люксембург в Ульяновске произошла жесткая авария    Новости Ульяновска. Смотреть онлайн",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOTmlrd3R2Q3gwTG5iRnJ6SmlGYWtKbWlMMUYyRDdlZTIzYndoRndybzItNG9HU3FBT25YY0ZEM3lKTk1zRFQ1MkVRUXpwOFBMMTB4TnBNZ3FZc2p2M3pKVEE5aXBkWE5JREMweVJST0tTcExhUGZDNFR3VExDSXh0bGlNa0lVQkdoMjExVjhkMUJ0Y0hxcUk5djdJT19XOUc0WE5EZlE2UXB2V0EyOU1aNFg2SVpjeWpRRGwwSTltRERJZU1NWktjRDlnVzM0TEh5U3pIaWJyYTRhMU5CM3JpMFcxMHNLeFQ5cG9DeV9pLWZueklNTFdnSjNuckhRclpJZHluNnBoekN3dnZqMEdjMUxOT2dMUlVaSExrWXFMYk5Ld2NpQjRZWjlVRXVvaWZ5WnVJTEJQT0p0U2dfdW1RS0twaHh1YVBMUjFrMVpn0gHTAkFVX3lxTE5nUVVQamdvUjV1ckU5Wi1iMXplNjRjQmpfbzRhRGhPOUVvc04wVTBCNElBWURVRVFYdWlrMU83c2NIcXViWlhmN0prb2djWE5UcUNOakhhd1ZBRHBzcUxDQjZEaVk4Y0dyTlZEN3NCM3dHcHNKOXBSWEhiUmxrbEt1ZHpRNW1ISVMtQWJvbmctd25tLVk0blNybzVGbkpWY0xlZDQ5MEkya0M2OXBJaUZxSUpaODdWUjhWd2lPV3FXMVotb0NSMjNRSUUzQi02eHB5WUZJNHJSbHhQemEzdG9TaUkyRkVyR0xRZDVIT3ZXcFJYMExhNTZkOW9vNFNsaVBXREdFMmx4RXJjamN1VXctTmJaTzBBSjFsak81Q0w3cDM3UVB0X050OE9oSkRqZlBrLTlmdi1sQ1BjekxYSTJubG9mVzRNbk9kbkVfVi1HUlJaRQ?oc=5",
+   "date": "2027-01-01T13:59:35+05:00",
+   "lat": 58.3408,
+   "lng": 60.8161,
+   "cat": "дтп",
    "district": null
   },
   {
@@ -132,6 +132,17 @@
    "lat": 56.905,
    "lng": 59.945,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
+   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -451,6 +462,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "В Краснодарском крае объявлена ракетная опасность",
+   "text": "В Краснодарском крае объявлена ракетная опасность    BFM Кубань",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43SGVaZjM0bjhZLVJPNTBrQ0NKWl94Y3BTQVBLVzNSRC14QVQyUU5neEtRZk9WR1N0N2FvajJQaW5OZ1RhWmc?oc=5",
+   "date": "2026-12-31T00:16:27+05:00",
+   "lat": 56.2184,
+   "lng": 62.048,
+   "cat": "тревога",
    "district": null
   },
   {
@@ -1093,6 +1115,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
+   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
+   "date": "2026-12-27T01:47:42+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП",
    "text": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LLVh3Z0d3djhCM3ZNZ3BMYzZKVlF0Ny1KMk53eEVmVnV6TEpkNUJnLUJpYUJYUllfblQ0WVZzX0swZllTem05Y1hxUU1xaU1Zb3JfejZ6YWhTcHRUSjk4TElNX21LRkFEbENHSEhyOE0?oc=5",
@@ -1202,17 +1235,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости",
-   "text": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUd0OGpodk5VR2I4c2NrcWhqd0doQXJYdDJJcF90YmpyT0N0c3pKWHV0RzRyX3hUOG8wV2x1blZkYkhncjRyUkNhbmtoa1VUU3RJY1Q0aDB0ZXoxd3BfQ3FRWHJ3NUFJUF8yZTNweXFOS2JsLWV6cVRINzJsbGY5ZEtCOFYwaW5iVy1YZEItWW15WXVjQkhCT0ZDdw?oc=5",
-   "date": "2026-12-26T11:00:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
    "source": "Google:Тревоги",
    "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
    "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
@@ -1243,17 +1265,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
-   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlZb2dMUlEzM3J2anZuN280SmFCeWE2SFptbW9fOXNfcnIyeU1va1NTS2RMMHRQa3lXWWkwcHVoUm92Y0VScnM5a0ZhS3lIQkZwMzNjYzJadVFDM3IyZjBQM3d5WndYMVVfcjVPWW9CT0w1TEVrUTk3QndoelJiSVJoaDdJLVhNbXgyMW1QZGloSzVoYlozSUV1TTFWZjl2R3c?oc=5",
-   "date": "2026-12-26T03:37:19+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   }
  ]
