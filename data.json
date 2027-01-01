@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T09:19:18.868608+00:00",
- "count": 108,
+ "updated": "2027-01-01T10:19:27.398902+00:00",
+ "count": 110,
  "events": [
   {
    "source": "URA.RU",
@@ -443,6 +443,17 @@
    "district": null
   },
   {
+   "source": "Google:Криминал",
+   "title": "Мошеловка предупредила о мошенниках, требующих доплату за заказ из-за сбора",
+   "text": "Мошеловка предупредила о мошенниках, требующих доплату за заказ из-за сбора    ГИПОРТ",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczl1OHB4SjdCSkhTYlZRaVh2WTlqNGN4cWF3aTk1ZGJLalFHMVE0V1ZmLVVndjlQVlJ2VlFIbjFtVXRZWDFGOGxpMFVHLWJBa1BHTHIxMUpMRDdoWGJCeG03U1BZZml3MDVBa3dGcWZxcGVGUUxLbFg2MDhrRTllZEc0MGZHb2FTaExxMDhmMkJYSTZIdXM3RlhHSjFud0lQTEdfa21YTVotQlU5cWJN?oc=5",
+   "date": "2026-12-30T04:25:21+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "криминал",
+   "district": null
+  },
+  {
    "source": "Google:Тревоги",
    "title": "Сразу в нескольких регионах РФ объявлена ракетная опасность",
    "text": "Сразу в нескольких регионах РФ объявлена ракетная опасность    URA.RU",
@@ -575,6 +586,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "Водителя из Артемовского района осудили за гибель велосипедиста в ДТП",
+   "text": "Водителя из Артемовского района осудили за гибель велосипедиста в ДТП    Ведомости Урал",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVjVtaC1SRnNzc0JTX2JZOFZsNW1zT2lUUzlwTGEwUWQ2WVlwNm5ES3dxcFJER2lNR3ZSeVpoMFptSUQzN0ZBa2ZxQkdUVTVad3dNVy14Y3A5YW9JYmpZdklpVVhTNnlzR0xRTUdDT2pTZ0JvOFk0Uy14OXJVMVN2QnNiZ3l5a1NtT2NZbzdQcWkyZHo5bTU0?oc=5",
+   "date": "2026-12-29T11:18:55+05:00",
+   "lat": 56.89,
+   "lng": 61.3,
+   "cat": "дтп",
+   "district": null
+  },
+  {
    "source": "Google:Аварии",
    "title": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса",
    "text": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса    КУ66",
@@ -616,6 +638,17 @@
    "lat": null,
    "lng": null,
    "cat": "аварии",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Пенсионер из Серова поверил мошенникам и потерял 500 тысяч рублей",
+   "text": "Пенсионер из Серова поверил мошенникам и потерял 500 тысяч рублей    Вечерние ведомости",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFVKQUV2cmt4MExVQTNqMHEzZzdsbWVSYkQ3RjNaYlR6c09vcm1zNXNWQWEtZHJEYmgtYVViaW9NRUlhaFBOLWhwY2NNUTNHYjNWTWpCNG5QX0dlTVZqajA2U3F2Tk53OFFvRU5pa0N0a1lfcEFWM1REVU1SZ0VndzlNY096ZVMwa0lydERndElGSmVTQXQ4Ql9GRk9SWkZXQmZpS0g2MmQ3cjl5eW5XNVNfbmlXWnNZOUtCaGhqOS1id9IBxwFBVV95cUxPTEFaZDc1eGhtSXMtMkcwOEZVcmd6S0RMRzJ4dDFzTG96QXJYdm5GcG1uU1o3bFNCcnhtTjVwYi1MQlMzZnBJY2pvcWFNWU52bGU5OHNvekJQWjVKN0pkRDZQRWdhUWNLVkI3VEZwQS05cjZiNkdnWk5lXzBVY0J1YkFuSC1idlNLLUNSY3VmeWJDYm5TVTRyS24yaEJKaHY0bHNIRGxzQ2Z0d1piSzZIcWNjZkhLcG4xak42ZE9PcU5YaDRacDc4?oc=5",
+   "date": "2026-12-29T09:49:43+05:00",
+   "lat": 57.66,
+   "lng": 60.09,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -828,17 +861,6 @@
    "district": "Железнодорожный"
   },
   {
-   "source": "Google:Тревоги",
-   "title": "Враг атакует Татарстан — в республике объявлена ракетная опасность",
-   "text": "Враг атакует Татарстан — в республике объявлена ракетная опасность    KazanFirst",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWRLTFZKbUNROGsxV19uOFdEX1RHclF4UmpDVXNrcmxDRHZKNFBuT0lIYmlpbGFOZEdSamtYVGx4MkF2Sk1MTHZzSmZPT2dIWXJTN19HNTBMQWhpUkowMWRBMjVocDgzVHFQd3dlMWhvZ1c1eVc0UmkxODVvR0lubG5ENl9fYVlaOVNhd2VsbXZvQWdCcGZmdtIBoAFBVV95cUxNTlBMbk9EU2VFMEsxNDJwWEs4S2tabGJlMkFXVmhRVHR4V0NTWXNlOE5DNGVqTVNVVUpYcTZZR05jR3loRGgxbXd0ZVFORUpDWW5FQ0JOWXM5OW03Z2VROFgzVWZvTTJ0UDlPMjR3cE9XV3ZVQTIta05XRktxRW1OTzhBR2UteXZHaGhCMVRqVW1TU0JhaTJidU9ueGUtWlVI?oc=5",
-   "date": "2026-12-28T01:10:42+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "тревога",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "Массовое ДТП произошло в субботу на Серовском тракте",
    "text": "Массовое ДТП произошло в субботу на Серовском тракте    nyagan.life",
@@ -869,17 +891,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
-   "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3k1VlFMVG5SVHBiSGxrWDhVRHpHc2YwZE9DSG10WkJhM3dPQjNkYTVackNGa0x5TklZSlJ1T3JJTnRvV0FGN0x3dGJ5OG9kMEVwVUlZRHNNMGJiTWl0ZVoycWR3emdjMVEwTzhLdF9Tdi03TmNEQ2ViZjFLWkdUbEw0QUc0S2NfLU5mbE4xcG03MFNwcS1yTWVPck1MMDVKNTN2d1AyV0hHSmNmSVlzZGFBcndZa0VqckRXbkZvY2VaM3JfeTZxdm5DUnY0cnhuR25R0gHYAUFVX3lxTFBsRHFIb0JJY0ZrUnBtSkI0ZkRlX2lMaFZka2luM2JWaXBYNzJfaTBXRFNiVDRaREU2YlJnQ3MzS24zeV9ONXdPbUh1b09vZDhTelJ2My1RRXRKaTBCSjg4UG9jdkJOdEhMNmRORE8yanVZRnREcGxYMVNnUW10WUhqVXJqeUhHVjJWanFkd01GSy1SOXgzQmRnTXFwbXhVRWliUUhkY3l6ZkMySkg2YjI0bU1aSEhwel9oeFVLQXRpa1VabzhPYWROUENIMW9Va3pmZ3dqQm05Vw?oc=5",
-   "date": "2026-12-27T14:18:39+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -978,17 +989,6 @@
    "date": "2026-12-27T07:12:46+05:00",
    "lat": 56.98719,
    "lng": 60.44121,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
-   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
-   "date": "2026-12-27T01:47:42+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
@@ -1103,6 +1103,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости",
+   "text": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUd0OGpodk5VR2I4c2NrcWhqd0doQXJYdDJJcF90YmpyT0N0c3pKWHV0RzRyX3hUOG8wV2x1blZkYkhncjRyUkNhbmtoa1VUU3RJY1Q0aDB0ZXoxd3BfQ3FRWHJ3NUFJUF8yZTNweXFOS2JsLWV6cVRINzJsbGY5ZEtCOFYwaW5iVy1YZEItWW15WXVjQkhCT0ZDdw?oc=5",
+   "date": "2026-12-26T11:00:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
    "source": "Google:Тревоги",
    "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
    "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
@@ -1133,6 +1144,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
+   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlZb2dMUlEzM3J2anZuN280SmFCeWE2SFptbW9fOXNfcnIyeU1va1NTS2RMMHRQa3lXWWkwcHVoUm92Y0VScnM5a0ZhS3lIQkZwMzNjYzJadVFDM3IyZjBQM3d5WndYMVVfcjVPWW9CT0w1TEVrUTk3QndoelJiSVJoaDdJLVhNbXgyMW1QZGloSzVoYlozSUV1TTFWZjl2R3c?oc=5",
+   "date": "2026-12-26T03:37:19+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
    "district": null
   },
   {
