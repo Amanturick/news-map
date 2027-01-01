@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T01:43:59.467507+00:00",
- "count": 110,
+ "updated": "2027-01-01T02:48:06.933354+00:00",
+ "count": 111,
  "events": [
   {
    "source": "URA.RU",
@@ -22,6 +22,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Смолянка пострадала в ДТП с грузовиком",
+   "text": "Смолянка пострадала в ДТП с грузовиком    prospect.com.ru",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGUyT2pGWkplVVpyT0pOczU2MThMMlhjR2IzVUZYbkxrcFRzYUlHSVdldXExRkQxaDhiRkVYNWk3N0ZnSEFLazl2R3d5VHJkb2hUaFh5YTF4eUtnRGpqODhxR3dtRU5XcXd4WFl3RjhDbGc3R1ZPWHZITWFlbFhaLXI1QXFWODZ5?oc=5",
+   "date": "2027-01-01T00:00:15+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "дтп",
    "district": null
   },
   {
@@ -169,17 +180,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "На трассе «Екатеринбург – Серов» ввели реверсивное движение из-за ДТП | ОТВ - Новости",
-   "text": "На трассе «Екатеринбург – Серов» ввели реверсивное движение из-за ДТП | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmFvd1FiZ3dJZ2JIMkc1TXB6bkJNMWs4S1RDa1Y0bUVtT19tUml4YmFzdkQtZVNCWkFBZHZSTW9nNjdYQjFXal9lUTdmVjhwcWZkTFBabmR0NkloUkxLSUU4S2J0QkpiMFpOMG9lMFpITm5GZ0l0UVZqaVhrVElvMWg3SzJwYmhQdXBJb3MwcF9rNko3VEpiSw?oc=5",
-   "date": "2026-12-31T10:06:40+05:00",
-   "lat": 57.24945,
-   "lng": 60.34375,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
    "title": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода",
    "text": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jSWUtMDlKQnBYWFRFaVBQQklZMzVQN2w5NFZCX2dqSHdKQWRjOXRKdEVjTzZmV2loN3AyT1ZDUXpWZEFIRk9PV3NNSzBHOTFqNFNGWWx1c3h0Rmg0NUZ5RjgzNU0tTDB0eS1sV1dmTUQxUWd3?oc=5",
@@ -242,17 +242,6 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру",
-   "text": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lXzRuOXZjSlJvcjhsNEYzREFJSFBNUU1oZzZEUE1DUGpOMk1LdlN2NmpqRURmeUN0eUo5WVBkQUM3clpkT1dkb0g1ZUFaemFGeFJZRVJvY0dTMVZ0V1hsNnB6UQ?oc=5",
-   "date": "2026-12-31T02:36:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -906,6 +895,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
+   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
+   "date": "2026-12-27T01:47:42+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП",
    "text": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LLVh3Z0d3djhCM3ZNZ3BMYzZKVlF0Ny1KMk53eEVmVnV6TEpkNUJnLUJpYUJYUllfblQ0WVZzX0swZllTem05Y1hxUU1xaU1Zb3JfejZ6YWhTcHRUSjk4TElNX21LRkFEbENHSEhyOE0?oc=5",
@@ -1071,17 +1071,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
-   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlZb2dMUlEzM3J2anZuN280SmFCeWE2SFptbW9fOXNfcnIyeU1va1NTS2RMMHRQa3lXWWkwcHVoUm92Y0VScnM5a0ZhS3lIQkZwMzNjYzJadVFDM3IyZjBQM3d5WndYMVVfcjVPWW9CT0w1TEVrUTk3QndoelJiSVJoaDdJLVhNbXgyMW1QZGloSzVoYlozSUV1TTFWZjl2R3c?oc=5",
-   "date": "2026-12-26T03:37:19+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
    "title": "В Шадринском округе в ДТП погибли два водителя",
    "text": "В Шадринском округе в ДТП погибли два водителя    SHADR.info",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZE42eHRLbTlUZ052OENsQmpnMW1lb0RTNzExSHNDRThKWVF5S1ZidlE4VmExanZrdWs0MmxJNmxkYmYxX0FCcVJ6dWJob0htdHZUamI0ZXVkV0tBZDh4WDEyLVgzUHMxaVN1UkxrUXRpOFd2TTNfeEF3TnBmd1M5Q2g4d0F2eHhSLWdJeERUem9SY2NiRm9rV0Z3?oc=5",
@@ -1099,6 +1088,17 @@
    "date": "2026-12-25T19:45:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "На Урале кабину грузовика оторвало при ДТП с поездом",
+   "text": "На Урале кабину грузовика оторвало при ДТП с поездом    Radio1.ru",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHFuSmJJLVJJb2NpMEtMNTBHUmRjMUJBaXB1Y3FjOVJwRk9BUGFMNUVSTmtreWRGU1phX0JqNjNqd2xYcEZMQzJHLXdYMEpMeXA5TXlfQzJ5WWZrdWsyejVkRHpySnhYUXZxZWI1a0toQm5zSkYtNzBEbEZ4WWJkTHd1a0hPdUdpWTIwTWF2Sm1fVFY5Y3c?oc=5",
+   "date": "2026-12-25T18:10:32+05:00",
+   "lat": 57.6597,
+   "lng": 59.6535,
    "cat": "дтп",
    "district": null
   },
@@ -1154,6 +1154,17 @@
    "date": "2026-12-25T12:29:00+05:00",
    "lat": null,
    "lng": null,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе",
+   "text": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе    Виртуальный Каменск-Уральский",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYVlWanhIdU1lVEEwTUtObjBNWFUwUE9OMGlCNjVjdTlhZndEOHVHUy05N3VDaktNam51azlweVphYVNjeU9zakFHbUxvN2F1dHJaMGpzMUpvS182WThaSktHdWp2TUp5TVVtZm83V0ZSVFZyUHI1bWVVdWs0MWRQQWR5ZzhjU0ljaXFqdDN5ZXZmbzhIZV90SGJUVGNGaUQ2NGxhbWhRY1VtRko0NUlZTDc4ZWYzekJsVU9JMWpzamVBdnJzQmJ0OGhKcUpUcEJFa050emo3eXhKWlVGaVc0LTV3ZXE?oc=5",
+   "date": "2026-12-25T12:16:20+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
