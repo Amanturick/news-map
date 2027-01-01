@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-01T06:59:39.904706+00:00",
- "count": 109,
+ "updated": "2027-01-01T08:13:27.802271+00:00",
+ "count": 106,
  "events": [
+  {
+   "source": "URA.RU",
+   "title": "Пешеход погиб под колесами автобуса за 40 минут до боя курантов",
+   "text": "В Ленинградской области маршрутный автобус насмерть сбил пешехода за 40 минут до наступления 2027 года.",
+   "url": "https://ura.news/news/1053158074",
+   "date": "2027-01-01T12:06:15+05:00",
+   "lat": 56.833,
+   "lng": 60.6,
+   "cat": "дтп",
+   "district": null
+  },
   {
    "source": "URA.RU",
    "title": "Первым новорожденным на Ямале в 2027 году стал мальчик из Надыма",
@@ -10,6 +21,17 @@
    "date": "2027-01-01T11:30:07+05:00",
    "lat": 58.4395,
    "lng": 64.8785,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожар на свалке: в районе «Сима-ленда» вспыхнул строительный мусор | ОТВ - Новости",
+   "text": "Пожар на свалке: в районе «Сима-ленда» вспыхнул строительный мусор | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXJhelVNXzlaYVprcW1iZzktSXhFU3dIZkU3dmZkZy1zNnNBQ3VSQTg2ODhwSl9JdDB4bUNqUTBXd24xY0N6VzhlZElhVWhHdFR1TXhxZU1EcHZzZ3dLMWVqOHJZRThKVDhfUk90QV9jZG5jUGFFcUk3dGJ2V2pWaFgyMTV4T2pWU2h1Q3dRdzBqT1Z1YkE?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": null,
+   "lng": null,
    "cat": "пожар",
    "district": null
   },
@@ -33,6 +55,17 @@
    "lat": 56.8034,
    "lng": 60.5021,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Мужчина в костюме Деда Мороза похитил девочку в Екатеринбурге",
+   "text": "Мужчина в костюме Деда Мороза похитил девочку в Екатеринбурге    63.ру",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yOGVYcTJsakgtQ2xYU2c0VEt2M3JjLXYzNnhLbWlDMkRyNDJTa0lEUG9aYXJZN0tLMVhXNG1vMEVhV0dNR2U3THB2a1BZRUwzNGxkajQ5bVd4VTBGUS1UdWJRakl3S09h?oc=5",
+   "date": "2027-01-01T00:32:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -63,17 +96,6 @@
    "text": "Уведшего девочку в Екатеринбурге мужчину задержали со спущенными штанами    prospect.com.ru",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVFJc1hkaTd6ZnFQQVNHQk54X181MmpzcUlOUFNzNmJ0dGh4Zng0QkY1bUtmOGZfUDhDZmJPTVNydnRwV2dWamJGTFNHVmNrSVgzMk1lVm5FOWVNSWVzV1JzdlpuVzVsWDNUblVxMzFQaWVEa0R4SUltMVhhQ05ObW03OFFzM1N6UDU2cE1OaExudXNxSjRRVC1Ja04yWnBfVnJRRXhueEMyZVZPblFzSExqSlplSHQzUi04SQ?oc=5",
    "date": "2026-12-31T23:50:15+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки",
-   "text": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Jc3RPNTNvMzk4Nm9KTEx6aUdMWTFrZG5UUmRnbDg2MHJJVFV3b09HQS1JMHNjZEhsWDZsbU1HcEdFR1AxMVgwc05qVTh5THQ4ZHVfZUI2U2pJeXE0UkFWaGo3bEd6V1JhOXFXaWtMbG1fVUot?oc=5",
-   "date": "2026-12-31T23:30:50+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "криминал",
@@ -132,6 +154,17 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "В Каменске-Уральском после кражи денег, сигарет и алкоголя из магазина задержали двух подростков",
+   "text": "В Каменске-Уральском после кражи денег, сигарет и алкоголя из магазина задержали двух подростков    КУ66",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2JDNnQyTkxHTGliQ0xTMG5Wa2M4X3QwQUNqSExaV3pBb3pGbWJGR2hyU2x5eHZmNzQ5Sm1mbGtXOUYyM1NHdUJDbWpHNFVSTUdwR1BsRVlTb1ppVnllWllndlN1VlFrSFZzc0Rib2N5MHRqU1RaOUZGSzlLSng1bzhhMmpJaEFYNjF6SmtGRnA4b0NNb3BFU1c3UUhuc0J0dFNZaHd4alJXTmxubFJBQnRoOFpIZkZLc1JV?oc=5",
+   "date": "2026-12-31T17:28:35+05:00",
+   "lat": 56.41,
+   "lng": 60.77,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -198,17 +231,6 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "URA.RU",
-   "title": "В Дудинку экстренно доставили более 160 тонн грузов",
-   "text": "В Дудинку Красноярского края, где из-за коммунальной аварии введен режим чрезвычайной ситуации (ЧС), доставили почти 167,5 тонны грузов.",
-   "url": "https://ura.news/news/1053157919",
-   "date": "2026-12-31T11:07:06+05:00",
-   "lat": 57.3706,
-   "lng": 61.4043,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -520,7 +542,7 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
+   "source": "Google:ДТП",
    "title": "СК расследует дело о прорыве трубы в квартире на Рощинской в Екатеринбурге",
    "text": "СК расследует дело о прорыве трубы в квартире на Рощинской в Екатеринбурге    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zX2xQZWpPN19IcWhKeWdUam96WFRwbnNMc3VVU2NxdDVrWUo0Rkp0QmdONkZtZV84djBEV0V1VUlQQk5pSzhGMEFCZkRaNHljUklwaUt5YXBMX3Y2UG9EUlJ3VzdQbE1PMkFERC1ic0E?oc=5",
@@ -604,6 +626,17 @@
    "date": "2026-12-28T22:35:07+05:00",
    "lat": 57.6597,
    "lng": 59.6535,
+   "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Забывчивость на кассе: неоплата товара не всегда кража",
+   "text": "Забывчивость на кассе: неоплата товара не всегда кража    https://jurisora.ru/",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkQmpMTW9OemtpUjFFYzFEV3lFVkpVZjBNakEtLW9uVnlFZ0hlR2UwLV8zcnU3MFVwd3drem9ka1JFaW5HU1YxMDlQZkYxZjEzMjJBcFREcmNKcS1TcHczdEN4SmFPZXdhN2VXSzlvYU00NkctcklyVTVwNA?oc=5",
+   "date": "2026-12-28T21:50:27+05:00",
+   "lat": null,
+   "lng": null,
    "cat": "криминал",
    "district": null
   },
@@ -762,17 +795,6 @@
    "district": null
   },
   {
-   "source": "Google:Криминал",
-   "title": "Мошенники через «Тайного Санту» охотятся за паролями и рабочими сетями россиян",
-   "text": "Мошенники через «Тайного Санту» охотятся за паролями и рабочими сетями россиян    Европейско-Азиатские Новости",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZkdZbzBWUjFhNXN6RWowcUFKbkdib3dISHNNY285NFg2di1RZHd5Z1FRcmVxa2RyeHdFSVNDeWdhN3hYLUNmdmtnbndIQUt1LTdaRTV4NjJfQWVHSTZTTTNxODdRQjNfX1MwWDJBSDM3Y3phVElTaUFSWU5lOC1DN0ZpaFY0QUtlTHc0dWh5LVpfS21VWC1XUjdqcHRlYXNEWWdyZUl5Q0FfbUo2by1teWhRN0xEYnhnampxYk5zRmJENGM?oc=5",
-   "date": "2026-12-28T08:44:02+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "Google:Пожары",
    "title": "В Екатеринбурге полсотни человек эвакуировали из девятиэтажки из-за пожара",
    "text": "В Екатеринбурге полсотни человек эвакуировали из девятиэтажки из-за пожара    Европейско-Азиатские Новости",
@@ -826,17 +848,6 @@
    "lng": 60.5975,
    "cat": "дтп",
    "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "На видео попало столкновение спешившего Renault со скорой в Академическом",
-   "text": "На видео попало столкновение спешившего Renault со скорой в Академическом    NGZT.ru",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15cTd2Z2lhU2NsY1ZmZ21uU1huOUg2R3k2blladnQxQUlTX1puZjVLdXRyaEFQMHJQd21ZT3R3RW9zTlhncmc1dDR3?oc=5",
-   "date": "2026-12-27T14:20:00+05:00",
-   "lat": 56.785,
-   "lng": 60.516,
-   "cat": "дтп",
-   "district": "Академический"
   },
   {
    "source": "Google:Аварии",
@@ -961,23 +972,23 @@
   },
   {
    "source": "Google:Аварии",
+   "title": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления",
+   "text": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления    Правда УрФО",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYU5ScDNMdDVkRG9waXRsMTFCTjVFejJ5aUw3VXpnV0t4Tlg0bzM5LXhLblZNdEFDb2N5ZTVISmhja00xN2diYW51azlWTVllWlpXdEdDSHdoR3paWkZpbGRtSG44SEY4Rktncm9rSko1eG00b2hCV0ZZeHBLT3ZGWTladmV3N2hjdkFISC1fcWFRYkVuWmVPamhBWG5HN2dSRWg0?oc=5",
+   "date": "2026-12-26T17:32:29+05:00",
+   "lat": 56.985,
+   "lng": 59.945,
+   "cat": "аварии",
+   "district": null
+  },
+  {
+   "source": "Google:Аварии",
    "title": "В Верхней Салде 38 домов остались без отопления и горячей воды из-за аварии на теплосетях",
    "text": "В Верхней Салде 38 домов остались без отопления и горячей воды из-за аварии на теплосетях    Областная газета | Свердловская область",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KbFc0NllEdFpRaDh6SkFleEhiMXlKSXE1a0xwMUJvVUtSWlUtbDJDajBxYWVQLVJLbXpDc29yU1NkZHVmSXF1eHpjRW1ydmNWQ1dN?oc=5",
    "date": "2026-12-26T15:34:26+05:00",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "В Верхней Салде из-за коммунальной аварии без тепла остались 38 домов",
-   "text": "В Верхней Салде из-за коммунальной аварии без тепла остались 38 домов    Европейско-Азиатские Новости",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZnBKS1VhSzlseFM0UzhncGtKaWtYSlNzV0ZzX2R5dWlMYS1vSjhrQTVkZXR0MVJJeGk4Qk4xSjdGVWhiWDAtZkF0YjhsemJkZVZUMTQ1LVZpNFpfbnRZdndZMk1qRmZ3UExQa3RubV9UdEtuTkh3M2JBaDhhV2d5em1UOFBOdVFTaVdpdEFyeWhidGR6NTRYd21vODNhc0tUcXdFOTFsTlhnbjV5NEQ2dEVYMA?oc=5",
-   "date": "2026-12-26T15:24:18+05:00",
-   "lat": 56.985,
-   "lng": 59.945,
    "cat": "аварии",
    "district": null
   },
@@ -1155,50 +1166,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Суд продлил арест директору перевозчика по делу о ДТП в Екатеринбурге",
-   "text": "Суд продлил арест директору перевозчика по делу о ДТП в Екатеринбурге    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92eGg5NU5LVkZpeWdYbTJ5Mk4wc1FBbXdMQnhRUHhLT3ExemNTVlFJVkdDX2Z0alFSeTdmTHd3V3hnUmJWb3htT2RPTkQtbzdIcEtjbEhzZTVqWTZ0TlR3NXpKcmlld0ZpN1FXUDVtcXdURDFE?oc=5",
-   "date": "2026-12-25T12:47:01+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "ДТП у «Большого Златоуста»: директор «Авто-НОМ» остается под стражей",
-   "text": "ДТП у «Большого Златоуста»: директор «Авто-НОМ» остается под стражей    ФедералПресс",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YU2EzSlhZajl2c0Z0bFozWTcyRVlxNHJCVWRFTUQ0NWFTMHhSeG1JMzU3dnQ4SzZWTWNBcW9jUmFPTnpvMGFNOVg5bklGSGcxdWYxNER3?oc=5",
-   "date": "2026-12-25T12:29:00+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе",
-   "text": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе    Виртуальный Каменск-Уральский",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYVlWanhIdU1lVEEwTUtObjBNWFUwUE9OMGlCNjVjdTlhZndEOHVHUy05N3VDaktNam51azlweVphYVNjeU9zakFHbUxvN2F1dHJaMGpzMUpvS182WThaSktHdWp2TUp5TVVtZm83V0ZSVFZyUHI1bWVVdWs0MWRQQWR5ZzhjU0ljaXFqdDN5ZXZmbzhIZV90SGJUVGNGaUQ2NGxhbWhRY1VtRko0NUlZTDc4ZWYzekJsVU9JMWpzamVBdnJzQmJ0OGhKcUpUcEJFa050emo3eXhKWlVGaVc0LTV3ZXE?oc=5",
-   "date": "2026-12-25T12:16:20+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге на Таватуйской из-за аварии образовалась большая пробка",
-   "text": "В Екатеринбурге на Таватуйской из-за аварии образовалась большая пробка    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rTjBtam1LT0hOMFR5OWdQT2RGTGpyc3lWdlRMRUc4ODl5Rm1meldiR2ktZFlET0FMQUw1Ynp1b1AyVTYzckdoMGtvdFVyUFZySTRjYlNhMzA0eUFDTDkxUWFjTk51dlpqUTU4QzdWWWdhRi1v?oc=5",
-   "date": "2026-12-25T12:03:29+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "аварии",
    "district": null
   }
  ]
