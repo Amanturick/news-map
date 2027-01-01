@@ -1,3 +1,4 @@
 server.log
 server.err
 __pycache__/
+geo_decisions.jsonl
