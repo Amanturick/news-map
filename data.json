@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T02:48:06.933354+00:00",
- "count": 111,
+ "updated": "2027-01-01T03:50:19.799892+00:00",
+ "count": 107,
  "events": [
   {
    "source": "URA.RU",
@@ -22,17 +22,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Смолянка пострадала в ДТП с грузовиком",
-   "text": "Смолянка пострадала в ДТП с грузовиком    prospect.com.ru",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGUyT2pGWkplVVpyT0pOczU2MThMMlhjR2IzVUZYbkxrcFRzYUlHSVdldXExRkQxaDhiRkVYNWk3N0ZnSEFLazl2R3d5VHJkb2hUaFh5YTF4eUtnRGpqODhxR3dtRU5XcXd4WFl3RjhDbGc3R1ZPWHZITWFlbFhaLXI1QXFWODZ5?oc=5",
-   "date": "2027-01-01T00:00:15+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -188,17 +177,6 @@
    "lng": 63.06375,
    "cat": "дтп",
    "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости",
-   "text": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmluWkdTb3kyUXJyeFpCRTNhTVFlYW1wWkF0Mjh4RjY3c3pIVEtmeHZvYUt0LWRoQUltbWtiTkUtZUF6S3V3R253dXFQRDJ4SXhPQW1KMzY1eDU5Uk1HcTY1Nnp6Q01CVlNid3JDUlpEZEZKbnlTUXpEWW5hbXY5dmVkeW9naTVsQjYwckhrV0NSZTRMMUIwZFNB?oc=5",
-   "date": "2026-12-31T09:47:10+05:00",
-   "lat": 56.785,
-   "lng": 60.516,
-   "cat": "пожар",
-   "district": "Академический"
   },
   {
    "source": "Google:Пожары",
@@ -895,17 +873,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
-   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
-   "date": "2026-12-27T01:47:42+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
    "title": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП",
    "text": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LLVh3Z0d3djhCM3ZNZ3BMYzZKVlF0Ny1KMk53eEVmVnV6TEpkNUJnLUJpYUJYUllfblQ0WVZzX0swZllTem05Y1hxUU1xaU1Zb3JfejZ6YWhTcHRUSjk4TElNX21LRkFEbENHSEhyOE0?oc=5",
@@ -979,17 +946,6 @@
    "lat": 56.985,
    "lng": 59.945,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "1,5 часа сохранялась ракетная опасность в Свердловской области",
-   "text": "1,5 часа сохранялась ракетная опасность в Свердловской области    Открытый Лесной",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9INjYyS3hSUzlCZDlhRGdnRUphdkc1eUhTLS1KWFNobmRpOU1LdGdOZGxrT2hKVG5OWTl4cU1hWEhlZw?oc=5",
-   "date": "2026-12-26T12:57:32+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "тревога",
    "district": null
   },
   {
@@ -1067,6 +1023,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
+   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlZb2dMUlEzM3J2anZuN280SmFCeWE2SFptbW9fOXNfcnIyeU1va1NTS2RMMHRQa3lXWWkwcHVoUm92Y0VScnM5a0ZhS3lIQkZwMzNjYzJadVFDM3IyZjBQM3d5WndYMVVfcjVPWW9CT0w1TEVrUTk3QndoelJiSVJoaDdJLVhNbXgyMW1QZGloSzVoYlozSUV1TTFWZjl2R3c?oc=5",
+   "date": "2026-12-26T03:37:19+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
    "district": null
   },
   {
@@ -1154,17 +1121,6 @@
    "date": "2026-12-25T12:29:00+05:00",
    "lat": null,
    "lng": null,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе",
-   "text": "В Екатеринбурге идет проверка по факту наезда на робота-доставщика на пешеходном переходе    Виртуальный Каменск-Уральский",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYVlWanhIdU1lVEEwTUtObjBNWFUwUE9OMGlCNjVjdTlhZndEOHVHUy05N3VDaktNam51azlweVphYVNjeU9zakFHbUxvN2F1dHJaMGpzMUpvS182WThaSktHdWp2TUp5TVVtZm83V0ZSVFZyUHI1bWVVdWs0MWRQQWR5ZzhjU0ljaXFqdDN5ZXZmbzhIZV90SGJUVGNGaUQ2NGxhbWhRY1VtRko0NUlZTDc4ZWYzekJsVU9JMWpzamVBdnJzQmJ0OGhKcUpUcEJFa050emo3eXhKWlVGaVc0LTV3ZXE?oc=5",
-   "date": "2026-12-25T12:16:20+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
