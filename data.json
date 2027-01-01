@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-01T05:52:26.521903+00:00",
- "count": 112,
+ "updated": "2027-01-01T06:59:39.904706+00:00",
+ "count": 109,
  "events": [
+  {
+   "source": "URA.RU",
+   "title": "Первым новорожденным на Ямале в 2027 году стал мальчик из Надыма",
+   "text": "Первым новорожденным на Ямале в 2027 году стал надымчанин — мальчик родился ночью 1 января в городском роддоме.",
+   "url": "https://ura.news/news/1053158071",
+   "date": "2027-01-01T11:30:07+05:00",
+   "lat": 58.4395,
+   "lng": 64.8785,
+   "cat": "пожар",
+   "district": null
+  },
   {
    "source": "URA.RU",
    "title": "В России запуск пиротехники в квартире в новогоднюю ночь обернулся трагедией",
@@ -245,17 +256,6 @@
    "district": null
   },
   {
-   "source": "URA.RU",
-   "title": "Жителям Дудинки сообщили о восстановлении канализации",
-   "text": "В Дудинке Красноярского края восстановили водоотведение в 112 жилых домах после крупной коммунальной аварии.",
-   "url": "https://ura.news/news/1053157905",
-   "date": "2026-12-31T09:21:12+05:00",
-   "lat": 56.8197,
-   "lng": 60.1505,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:Криминал",
    "title": "Антитеррористическая комиссия области предупредила о мошенниках с подарками",
    "text": "Антитеррористическая комиссия области предупредила о мошенниках с подарками    Newsroom24",
@@ -341,17 +341,6 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В Екатеринбурге потушили «липовый» пожар в башне «Исеть» | ОТВ - Новости",
-   "text": "В Екатеринбурге потушили «липовый» пожар в башне «Исеть» | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVzRqRnhwODZqRl9sbFJYdXdKQWdEUTN1Y3pLMHV5VlZJd016SHBObUlWaXIwX1lKaTRiczRwcEZELW5uV3pSc0F0VlFaOW9YM1NzX0VnbUVrNVVWSFdySkV4cEtoSFJzRjczazZaVk1nY25ZTzJla3B1S2tCZ2R4UUVDcDJ0ZnNC?oc=5",
-   "date": "2026-12-30T11:10:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
    "district": null
   },
   {
@@ -839,6 +828,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "На видео попало столкновение спешившего Renault со скорой в Академическом",
+   "text": "На видео попало столкновение спешившего Renault со скорой в Академическом    NGZT.ru",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15cTd2Z2lhU2NsY1ZmZ21uU1huOUg2R3k2blladnQxQUlTX1puZjVLdXRyaEFQMHJQd21ZT3R3RW9zTlhncmc1dDR3?oc=5",
+   "date": "2026-12-27T14:20:00+05:00",
+   "lat": 56.785,
+   "lng": 60.516,
+   "cat": "дтп",
+   "district": "Академический"
+  },
+  {
    "source": "Google:Аварии",
    "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
    "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
@@ -957,17 +957,6 @@
    "lat": 57.6597,
    "lng": 59.6535,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления",
-   "text": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления    Правда УрФО",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYU5ScDNMdDVkRG9waXRsMTFCTjVFejJ5aUw3VXpnV0t4Tlg0bzM5LXhLblZNdEFDb2N5ZTVISmhja00xN2diYW51azlWTVllWlpXdEdDSHdoR3paWkZpbGRtSG44SEY4Rktncm9rSko1eG00b2hCV0ZZeHBLT3ZGWTladmV3N2hjdkFISC1fcWFRYkVuWmVPamhBWG5HN2dSRWg0?oc=5",
-   "date": "2026-12-26T17:32:29+05:00",
-   "lat": 56.985,
-   "lng": 59.945,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -1210,28 +1199,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге нашли водителя, который сбил малютку-робота на дороге и уехал. Как он объяснился?",
-   "text": "В Екатеринбурге нашли водителя, который сбил малютку-робота на дороге и уехал. Как он объяснился?    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUWFqbWFxdHgzaXM5WUMxVW1WMTNlZUpWX2ZNRFUzVTVaeF9HemI4WVZvclZDQ0VhX0h1QjRDUjNKWnJvTmYxTHBhSlJIRU15cHZxbGJudjVFclpPRGVMX01SNA?oc=5",
-   "date": "2026-12-25T11:38:31+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "Эксперт Бориславский назвал эмоции, которые эксплуатируют мошенники",
-   "text": "Эксперт Бориславский назвал эмоции, которые эксплуатируют мошенники    Финансы Mail",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcUU3U09tQkdGOE44MjhuWVFNaVVkSHBsdDNiaVZVdmZtZ1h5eW9YeEhXYWtCZXVKdGV3UGNrR3hlbUZOV2xPRDBtYkUzbEQwUmoyVWRYV0NMV0hrS19CRTdRdDVqc0ZURlNsVlVaV0lWbzBGanVUUVEyYXZSWTJKdU5aZzhoYWdQbzZCOWV0MzZJSEdRdWczQm9Zd1VaNXhOLXI0aWVxVHc5SjZMU3Z3Qm53?oc=5",
-   "date": "2026-12-25T11:15:03+05:00",
-   "lat": 57.0499,
-   "lng": 63.468,
-   "cat": "криминал",
    "district": null
   }
  ]
