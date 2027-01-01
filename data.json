@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T23:29:18.607501+00:00",
- "count": 113,
+ "updated": "2027-01-01T00:04:16.572442+00:00",
+ "count": 110,
  "events": [
   {
    "source": "URA.RU",
@@ -157,17 +157,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Пламя на три этажа: Крупный пожар вспыхнул на деревообрабатывающем комбинате на Урале",
-   "text": "Пламя на три этажа: Крупный пожар вспыхнул на деревообрабатывающем комбинате на Урале    Life.ru",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeENjOE44M2RrdHVaOFJMSkZCcGVIbjg4UjJ5TjZOb2tyc2tGMDFOMG5SaDgyekVTems3UUxQbXlfQWpfVm1UOVB0LV9EdGUyMmFlbVFSWldzT2dqS0wyMDF1Sm9MU1czb3NOMG5tOUhwMG5CUDlDeUd1UExyRHVsSlhndjdMUG52WVR4ckFSSE5FaW8?oc=5",
-   "date": "2026-12-31T11:09:52+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "URA.RU",
    "title": "В Дудинку экстренно доставили более 160 тонн грузов",
    "text": "В Дудинку Красноярского края, где из-за коммунальной аварии введен режим чрезвычайной ситуации (ЧС), доставили почти 167,5 тонны грузов.",
@@ -253,17 +242,6 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру",
-   "text": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lXzRuOXZjSlJvcjhsNEYzREFJSFBNUU1oZzZEUE1DUGpOMk1LdlN2NmpqRURmeUN0eUo5WVBkQUM3clpkT1dkb0g1ZUFaemFGeFJZRVJvY0dTMVZ0V1hsNnB6UQ?oc=5",
-   "date": "2026-12-31T02:36:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -828,6 +806,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "На видео попало столкновение спешившего Renault со скорой в Академическом",
+   "text": "На видео попало столкновение спешившего Renault со скорой в Академическом    NGZT.ru",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15cTd2Z2lhU2NsY1ZmZ21uU1huOUg2R3k2blladnQxQUlTX1puZjVLdXRyaEFQMHJQd21ZT3R3RW9zTlhncmc1dDR3?oc=5",
+   "date": "2026-12-27T14:20:00+05:00",
+   "lat": 56.785,
+   "lng": 60.516,
+   "cat": "дтп",
+   "district": "Академический"
+  },
+  {
    "source": "Google:Аварии",
    "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
    "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
@@ -1126,17 +1115,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "На Урале кабину грузовика оторвало при ДТП с поездом",
-   "text": "На Урале кабину грузовика оторвало при ДТП с поездом    Radio1.ru",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHFuSmJJLVJJb2NpMEtMNTBHUmRjMUJBaXB1Y3FjOVJwRk9BUGFMNUVSTmtreWRGU1phX0JqNjNqd2xYcEZMQzJHLXdYMEpMeXA5TXlfQzJ5WWZrdWsyejVkRHpySnhYUXZxZWI1a0toQm5zSkYtNzBEbEZ4WWJkTHd1a0hPdUdpWTIwTWF2Sm1fVFY5Y3c?oc=5",
-   "date": "2026-12-25T18:10:32+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
    "title": "Главу «Авто-НОМ» оставили в СИЗО по делу о смертельном ДТП в Екатеринбурге",
    "text": "Главу «Авто-НОМ» оставили в СИЗО по делу о смертельном ДТП в Екатеринбурге    Ведомости Урал",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3BiM3RMclIxc2F5eVpTYUh3dzJzVlBFOHY2X3M0bDJUNXdBV25LejRLUE9jRWh3OWJaQXlZTXJOLS1wdHllWEh0U0NDVjlfQzVoWHV1TXFfZUZ1bkpHSmVXSDh5X0JTRUdSaURleXdfVjVOSzN4VXQwSTN0SldKNHEyUC05cUNPdWMxaGlsWEhsSm1CbXlZ?oc=5",
@@ -1199,17 +1177,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге нашли водителя, который сбил малютку-робота на дороге и уехал. Как он объяснился?",
-   "text": "В Екатеринбурге нашли водителя, который сбил малютку-робота на дороге и уехал. Как он объяснился?    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUWFqbWFxdHgzaXM5WUMxVW1WMTNlZUpWX2ZNRFUzVTVaeF9HemI4WVZvclZDQ0VhX0h1QjRDUjNKWnJvTmYxTHBhSlJIRU15cHZxbGJudjVFclpPRGVMX01SNA?oc=5",
-   "date": "2026-12-25T11:38:31+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   },
   {
