@@ -5,6 +5,11 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from settlements import SETTLEMENTS  # ~4400 населённых пунктов области из OSM
 
+# Новый гео-модуль включается флагом GEO_MODULE=1; по умолчанию — старый алгоритм.
+USE_GEO = os.environ.get("GEO_MODULE") == "1"
+if USE_GEO:
+    import geo as geo_mod
+
 UA = {"User-Agent": "Mozilla/5.0 (news-map/1.0)"}
 
 def gn(q):  # Google News RSS, последние 7 дней
@@ -352,9 +357,13 @@ def main():
                     if hw:
                         latlng, district = hw, None
                     else:
-                        latlng, district = geocode(low)
-                        if not latlng:
-                            latlng = nom_search(low, gcache)
+                        res = geo_mod.resolve(low, source_local=local) if USE_GEO else None
+                        if res:
+                            latlng, district = (res.lat, res.lng), res.district
+                        else:
+                            latlng, district = geocode(low)
+                            if not latlng:
+                                latlng = nom_search(low, gcache)
             if latlng:
                 it.update(lat=round(latlng[0], 5), lng=round(latlng[1], 5),
                           cat=cat, district=district)
