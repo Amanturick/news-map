@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-01T13:30:07.462285+00:00",
- "count": 96,
+ "updated": "2027-01-01T14:25:38.740426+00:00",
+ "count": 109,
  "events": [
+  {
+   "source": "URA.RU",
+   "title": "В новогоднее утро в Ленобласти сгорел приют, погибли 11 собак",
+   "text": "Одиннадцать собак погибли при пожаре в приюте для животных в деревне Гузеево Бокситогорского района Ленинградской области.",
+   "url": "https://ura.news/news/1053158153",
+   "date": "2027-01-01T19:16:39+05:00",
+   "lat": 57.9723,
+   "lng": 65.7077,
+   "cat": "пожар",
+   "district": null
+  },
   {
    "source": "URA.RU",
    "title": "Что мы вдыхаем после салюта на Новый год: эколог Безруков рассказал челябинцам, чем снаряжают фейерверки",
@@ -168,6 +179,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "26 самолетов задерживаются в Пашковском из-за ограничений на полеты. Беспилотная опасность продолжает действовать в Краснодарском крае",
+   "text": "26 самолетов задерживаются в Пашковском из-за ограничений на полеты. Беспилотная опасность продолжает действовать в Краснодарском крае    Живая Кубань",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaWNHRXlzM1h4WmJxbi1hajhRVnFfS2I4eWxJVFhQaTBXM1FlOHVwdWJVcjRBUlZ0YnFRSU04N2k2TmlNNXM2YVV5WWVpUXoxSXZkY2Y2TVN5TVplVU1aRUtVamRkMDVWVUVYZGk2bnJ1dFQxVlFjNXByUUlIaWs3bUhPWTZZR09USUUycHVYa3NVUkQ2ZWhpWFZUVlZCb3dVLUI3MU5OZHNnTXYtMzNYam1vYlRPMHVxQjZ4R2Q3Yzg4d3o4U2J1S0dDcks2VlFYcVkzWC1odmNZQjZ1YkFCNnJ4aWxvWmRHRjlnT05HRVJIbm1KUVpnbXhfUlp3NlhkVlE3cw?oc=5",
+   "date": "2026-12-31T20:15:30+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "Google:Пожары",
    "title": "Главное за день в Екатеринбурге 31 декабря: пособие и пожар на комбинате",
    "text": "Главное за день в Екатеринбурге 31 декабря: пособие и пожар на комбинате    Newsroom24",
@@ -278,17 +300,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Пламя на три этажа: Крупный пожар вспыхнул на деревообрабатывающем комбинате на Урале",
-   "text": "Пламя на три этажа: Крупный пожар вспыхнул на деревообрабатывающем комбинате на Урале    Life.ru",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeENjOE44M2RrdHVaOFJMSkZCcGVIbjg4UjJ5TjZOb2tyc2tGMDFOMG5SaDgyekVTems3UUxQbXlfQWpfVm1UOVB0LV9EdGUyMmFlbVFSWldzT2dqS0wyMDF1Sm9MU1czb3NOMG5tOUhwMG5CUDlDeUd1UExyRHVsSlhndjdMUG52WVR4ckFSSE5FaW8?oc=5",
-   "date": "2026-12-31T11:09:52+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода",
    "text": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода    Newsroom24",
@@ -363,6 +374,17 @@
    "lat": 57.0141,
    "lng": 61.4659,
    "cat": "аварии",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Ракетная опасность на Кубани 30 декабря: что делать жителям — инструкция МЧС",
+   "text": "Ракетная опасность на Кубани 30 декабря: что делать жителям — инструкция МЧС    BFM Кубань",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PN0pDQWhMa3dBZ05XTmhUY0RQVzd3QmhwS3plc3pCMlhaUHdLTm9zTXowVVVRdXlZN1VnRGNxamZDR1dkVGc?oc=5",
+   "date": "2026-12-30T17:07:31+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
    "district": null
   },
   {
@@ -476,6 +498,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "Сразу в нескольких регионах РФ объявлена ракетная опасность",
+   "text": "Сразу в нескольких регионах РФ объявлена ракетная опасность    URA.RU",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94WlVzTXM1SEtrZ3JvUm02Q1JFUXZzTGZzaVNvbHlzcmZaajFGYjhkaHdGd0JBNTlpRDkwM0RKeW1UQzktLUhv?oc=5",
+   "date": "2026-12-30T01:41:00+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "Google:Аварии",
    "title": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности",
    "text": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности    URA.RU",
@@ -483,6 +516,17 @@
    "date": "2026-12-29T20:04:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
+   "cat": "аварии",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Зимний сезон в горном кластере Сочи стартовал со снижения турпотока",
+   "text": "Зимний сезон в горном кластере Сочи стартовал со снижения турпотока    KrasnodarMedia",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tbWZWaEJRWnkzVkRqejFodHZnRjg0eGZJTjhoZnQ5Y0l3amtZQ1F4ZVVWY0VDejFMemd0MHd0bmNfa3NFRXFka3JmSHZQQjk0?oc=5",
+   "date": "2026-12-29T19:00:00+05:00",
+   "lat": 56.4341,
+   "lng": 61.5901,
    "cat": "аварии",
    "district": null
   },
@@ -763,17 +807,6 @@
   },
   {
    "source": "Google:Криминал",
-   "title": "Суд в Екатеринбурге обязал банк вернуть клиенту украденные мошенниками 7,9 млн рублей",
-   "text": "Суд в Екатеринбурге обязал банк вернуть клиенту украденные мошенниками 7,9 млн рублей    JustMedia.ru",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSjFaRU1JNXRVOTFNRmlhSVgxMmE0cHlLNW1FaUd6VGhQVGNuOFZVbG1FaS1EUVRRQkVXYVpZcnlHZEhjdWlaek01UWlVMVhSMnZHdnd5UEQ1WmRkR01NMjNiX0h5SmlrYzdGNjNmTGFWTDdjTzB2OGZSelJCb1RZUDZrZ3NlVk9EUGRnTG1uWkNHT2FNel9TMTJpR0xNSGJDV3VjRjg0R3NrQVI2MUtJMjdXbUt3RF8zOW5ScjZkTWtzdw?oc=5",
-   "date": "2026-12-28T15:06:40+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
    "title": "Суд обязал банк вернуть екатеринбуржцу украденные мошенниками миллионы",
    "text": "Суд обязал банк вернуть екатеринбуржцу украденные мошенниками миллионы    Европейско-Азиатские Новости",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaDktd2FMOVZ1UTRjdDdOTVpid1pzVWRjNUhBbTM1R2tKMUVrcHl3YUU2dDk2TUdROWxNd2hlbTcwcFJJZXZCRjVWTHpXYVp4aHZ5ZTZVanRkZFNPQzdLMEhoWXBwVGFPdnFiZHFaSFBuZV9FSkNTeEt4Z0hhQ183dVN2SnNZTTQySWJyV2l2cjhXZHZFa2xkR0xkQ0k5VVNwRGtPeS1sclFYV2RBWTZJSVRRc0tMMHdPeGhr?oc=5",
@@ -781,6 +814,17 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Водитель на люксовой иномарке разбился на уральской трассе — кадры ДТП",
+   "text": "Водитель на люксовой иномарке разбился на уральской трассе — кадры ДТП    Е1.ру",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxblgwSzRwUlptRFR5dEhBYU9ISXB0SFFLTV9SQ284NlRRblozakxjSGFWWS14WDM3bWJsNzlNeFlDN3d4dkg1MHBfX2dIQXFaUEpHTGFzMW1hOHhORFBkRURGSQ?oc=5",
+   "date": "2026-12-28T12:23:51+05:00",
+   "lat": 56.6743,
+   "lng": 61.0806,
+   "cat": "дтп",
    "district": null
   },
   {
@@ -861,6 +905,17 @@
    "district": null
   },
   {
+   "source": "Google:Аварии",
+   "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
+   "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3k1VlFMVG5SVHBiSGxrWDhVRHpHc2YwZE9DSG10WkJhM3dPQjNkYTVackNGa0x5TklZSlJ1T3JJTnRvV0FGN0x3dGJ5OG9kMEVwVUlZRHNNMGJiTWl0ZVoycWR3emdjMVEwTzhLdF9Tdi03TmNEQ2ViZjFLWkdUbEw0QUc0S2NfLU5mbE4xcG03MFNwcS1yTWVPck1MMDVKNTN2d1AyV0hHSmNmSVlzZGFBcndZa0VqckRXbkZvY2VaM3JfeTZxdm5DUnY0cnhuR25R0gHYAUFVX3lxTFBsRHFIb0JJY0ZrUnBtSkI0ZkRlX2lMaFZka2luM2JWaXBYNzJfaTBXRFNiVDRaREU2YlJnQ3MzS24zeV9ONXdPbUh1b09vZDhTelJ2My1RRXRKaTBCSjg4UG9jdkJOdEhMNmRORE8yanVZRnREcGxYMVNnUW10WUhqVXJqeUhHVjJWanFkd01GSy1SOXgzQmRnTXFwbXhVRWliUUhkY3l6ZkMySkg2YjI0bU1aSEhwel9oeFVLQXRpa1VabzhPYWROUENIMW9Va3pmZ3dqQm05Vw?oc=5",
+   "date": "2026-12-27T14:18:39+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "аварии",
+   "district": null
+  },
+  {
    "source": "Google:ДТП",
    "title": "В Екатеринбурге выясняют обстоятельства ДТП с грузовиком на ЕКАД вечером 26 декабря",
    "text": "В Екатеринбурге выясняют обстоятельства ДТП с грузовиком на ЕКАД вечером 26 декабря    ural24.com",
@@ -938,6 +993,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "Ракетная опасность объявлена в Тульской, Калужской и Орловской областях",
+   "text": "Ракетная опасность объявлена в Тульской, Калужской и Орловской областях    prospect.com.ru",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdCOVhFYkF2dEhZQ1VWS1E4MXRvS0Y0Vk4wQ2luaE1ZTWgzUHlJNlhRMGRuUmRaREtXUFczdXVzU3dRUnpabjBTNWk3cVBFTmJmX0x6ejlvZE1Zd1pTeWdxaGRUSUl0THBKTnlSSW9zaFQtcFZSRHcwam9BWXdQcGpvUkhJZEZ6eFoteW9ZcVE5ckpobS1TVXd6cnN5VjZacDlYSlU1cHFEQXV1a2FDb1d3?oc=5",
+   "date": "2026-12-27T07:13:26+05:00",
+   "lat": 56.7633,
+   "lng": 61.745,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "Google:ДТП",
    "title": "На 19-м километре дороги «Екатеринбург – Нижний Тагил – Серов» произошло два ДТП",
    "text": "На 19-м километре дороги «Екатеринбург – Нижний Тагил – Серов» произошло два ДТП    eia.media",
@@ -945,17 +1011,6 @@
    "date": "2026-12-27T07:12:46+05:00",
    "lat": 56.98719,
    "lng": 60.44121,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
-   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
-   "date": "2026-12-27T01:47:42+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
@@ -1026,6 +1081,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "1,5 часа сохранялась ракетная опасность в Свердловской области",
+   "text": "1,5 часа сохранялась ракетная опасность в Свердловской области    Открытый Лесной",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9INjYyS3hSUzlCZDlhRGdnRUphdkc1eUhTLS1KWFNobmRpOU1LdGdOZGxrT2hKVG5OWTl4cU1hWEhlZw?oc=5",
+   "date": "2026-12-26T12:57:32+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "Google:Пожары",
    "title": "Три человека погибли при пожаре в деревне Аксариха Свердловской области",
    "text": "Три человека погибли при пожаре в деревне Аксариха Свердловской области    Newsroom24",
@@ -1034,6 +1100,83 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "В десятках регионов объявили тревогу из-за ракет и дронов: карта атак БПЛА 26 декабря",
+   "text": "В десятках регионов объявили тревогу из-за ракет и дронов: карта атак БПЛА 26 декабря    URA.RU",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IX2Z3OEViZEdNSHVOek4zSjlOUTlxR1ZaVVlkaFVEOENBSjBldEU1emNWNWNKN3ZyOGxabmh1OWxPOGphMzBFQW5mNzA?oc=5",
+   "date": "2026-12-26T11:22:00+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Ракетная опасность в Пензенской области действовала 81 минуту",
+   "text": "Ракетная опасность в Пензенской области действовала 81 минуту    ГИПОРТ",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTJXZk03Y3F3OGdYVFNYM0Jab2V3S0prUHNFUzVRWlRObFZYYkROZVhHWDVGSFVjSkVuSkI1aHlyR21pU2dfYTRpNWVBcUFobm11ZDNMekxPRTJVeVFuRGZWMFB2MG5MZE9FYUdUeUdyd1hjbm5COXhRTGljMk1qQ1h3NDA3cjBRX0xBVVAxeVBPc3p5X3NPWV8tcWowUQ?oc=5",
+   "date": "2026-12-26T11:03:36+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости",
+   "text": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUd0OGpodk5VR2I4c2NrcWhqd0doQXJYdDJJcF90YmpyT0N0c3pKWHV0RzRyX3hUOG8wV2x1blZkYkhncjRyUkNhbmtoa1VUU3RJY1Q0aDB0ZXoxd3BfQ3FRWHJ3NUFJUF8yZTNweXFOS2JsLWV6cVRINzJsbGY5ZEtCOFYwaW5iVy1YZEItWW15WXVjQkhCT0ZDdw?oc=5",
+   "date": "2026-12-26T11:00:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
+   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
+   "date": "2026-12-26T11:00:00+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Россия отразила массированную ночную атаку БПЛА 26 декабря: что известно",
+   "text": "Россия отразила массированную ночную атаку БПЛА 26 декабря: что известно    rosbalt.ru",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmJCNVdXalhJcWJubEl0aXJ1Uy03YzdXZ0VwMlc0MG9UNGdna0FNU2MzcndpZHlvVTRpMGJkTkVpclM4aUZIdnFiR0syOVc3N1I3RlM0TjlOSnZwaWJwRmdyWGliZ2ZKZnl1UVdNQ2tQNk9leFkxd1YwVlkybXlXcnVHZ3ZGb2dZTXRWQXluUF93MG00RDdJOXFRQUV6bzBVclk2bS00YkNzWVBqeFRsZ3BYMDFha0Zic3VNT1RQOUZVZw?oc=5",
+   "date": "2026-12-26T10:54:24+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "В Екатеринбурге завыли сирены. Объявлена ракетная опасность: видео",
+   "text": "В Екатеринбурге завыли сирены. Объявлена ракетная опасность: видео    Е1.ру",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Fd3l5WGpVTkFhMi1hc1J6MWdtQ0dsU0M1QjdRakFnVVJhTENudkQtQW1fb1E1Q3E0YVFoTng0dEdERERxTkpZa3htekFKdWJDeDRuQThjdEprMzJmOVE?oc=5",
+   "date": "2026-12-26T10:03:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
+   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlZb2dMUlEzM3J2anZuN280SmFCeWE2SFptbW9fOXNfcnIyeU1va1NTS2RMMHRQa3lXWWkwcHVoUm92Y0VScnM5a0ZhS3lIQkZwMzNjYzJadVFDM3IyZjBQM3d5WndYMVVfcjVPWW9CT0w1TEVrUTk3QndoelJiSVJoaDdJLVhNbXgyMW1QZGloSzVoYlozSUV1TTFWZjl2R3c?oc=5",
+   "date": "2026-12-26T03:37:19+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
    "district": null
   },
   {
