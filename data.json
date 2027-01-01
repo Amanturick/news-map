@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T04:53:57.148880+00:00",
- "count": 107,
+ "updated": "2027-01-01T05:52:26.521903+00:00",
+ "count": 112,
  "events": [
   {
    "source": "URA.RU",
@@ -77,6 +77,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Аварии",
+   "title": "В Дудинке круглосуточно идет замена коммунальных систем после крупной аварии",
+   "text": "В Дудинке круглосуточно идет замена коммунальных систем после крупной аварии    ФедералПресс",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZWJBcEFuNVhmQ2NJVXZxZWthOE5ydmR1bklYbFIyN1hBQ1lGSW9jNWRpUGFCVEhCdFI5UWtlQ1pSdDQ2alJ6MWFYSWt0YmFIblgyYkNB?oc=5",
+   "date": "2026-12-31T22:02:00+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "аварии",
    "district": null
   },
   {
@@ -202,6 +213,17 @@
   },
   {
    "source": "Google:Пожары",
+   "title": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости",
+   "text": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmluWkdTb3kyUXJyeFpCRTNhTVFlYW1wWkF0Mjh4RjY3c3pIVEtmeHZvYUt0LWRoQUltbWtiTkUtZUF6S3V3R253dXFQRDJ4SXhPQW1KMzY1eDU5Uk1HcTY1Nnp6Q01CVlNid3JDUlpEZEZKbnlTUXpEWW5hbXY5dmVkeW9naTVsQjYwckhrV0NSZTRMMUIwZFNB?oc=5",
+   "date": "2026-12-31T09:47:10+05:00",
+   "lat": 56.785,
+   "lng": 60.516,
+   "cat": "пожар",
+   "district": "Академический"
+  },
+  {
+   "source": "Google:Пожары",
    "title": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости",
    "text": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0F4dFY0SmF3MFNITUNzQmJhRE01MTdGbkNGUm04NHRPenVQRWVacXRLQktCbkhQU0FJZGFsN0x1am1WbnRtQzI4cDZydGFBR0VDR04zV21ZdnlVNFJUZWZkOXBmd3VKNFNGWXNQZE5GcWVuU0w0Ul9JWURyMmx6NjNDMVIwRjl5NHVsbUpXaTBFeUlwOXo1STVQZVF5UQ?oc=5",
@@ -245,6 +267,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру",
+   "text": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру    Е1.ру",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lXzRuOXZjSlJvcjhsNEYzREFJSFBNUU1oZzZEUE1DUGpOMk1LdlN2NmpqRURmeUN0eUo5WVBkQUM3clpkT1dkb0g1ZUFaemFGeFJZRVJvY0dTMVZ0V1hsNnB6UQ?oc=5",
+   "date": "2026-12-31T02:36:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
    "source": "Google:Аварии",
    "title": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом",
    "text": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом    Newsroom24",
@@ -275,6 +308,17 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "В свердловском поселке на пожаре погиб мужчина",
+   "text": "В свердловском поселке на пожаре погиб мужчина    РИА Новый День",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1akVaTi1Ob2E3eW1KU3czT3B4NGU4SlBVeF9wSVVLLUhqRjlHVWtuelBpQ2hSN0dOYXNjUGl3UjhLamRpdzB4M0NsVjQxVi1nUElOUUFRT0JNQQ?oc=5",
+   "date": "2026-12-30T13:53:32+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -620,6 +664,17 @@
   },
   {
    "source": "Google:Криминал",
+   "title": "Ложные документы, видеосвязь, пароль: мошенники выманили у свердловского пенсионера миллион рублей",
+   "text": "Ложные документы, видеосвязь, пароль: мошенники выманили у свердловского пенсионера миллион рублей    Областная газета | Свердловская область",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81RWpWMkJhWEx3UVpKM1NpMU50eFBDS3lNNUR5cGFFc2wwdzJWTFd2QXBTRFU5UlZaaGlyZjhoQ1d5ME1TekVyN0hvY3czYkN0M0dv?oc=5",
+   "date": "2026-12-28T17:40:21+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
    "title": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку",
    "text": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YTjBfSVBQNF9CTktYY0g1VjQ2RjZJUGZaM2FGbUpCcFQydUJLZk5xQ1paUl8xczhWZXpWbl9IQ1djU25hY213THozbWhVUFhpRjZxR3VhT2ZzYy04Y3NXOWZn?oc=5",
@@ -927,6 +982,17 @@
    "district": null
   },
   {
+   "source": "Google:Аварии",
+   "title": "В Верхней Салде из-за коммунальной аварии без тепла остались 38 домов",
+   "text": "В Верхней Салде из-за коммунальной аварии без тепла остались 38 домов    Европейско-Азиатские Новости",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZnBKS1VhSzlseFM0UzhncGtKaWtYSlNzV0ZzX2R5dWlMYS1vSjhrQTVkZXR0MVJJeGk4Qk4xSjdGVWhiWDAtZkF0YjhsemJkZVZUMTQ1LVZpNFpfbnRZdndZMk1qRmZ3UExQa3RubV9UdEtuTkh3M2JBaDhhV2d5em1UOFBOdVFTaVdpdEFyeWhidGR6NTRYd21vODNhc0tUcXdFOTFsTlhnbjV5NEQ2dEVYMA?oc=5",
+   "date": "2026-12-26T15:24:18+05:00",
+   "lat": 56.985,
+   "lng": 59.945,
+   "cat": "аварии",
+   "district": null
+  },
+  {
    "source": "Google:Пожары",
    "title": "При пожаре в жилом доме в Свердловской области погибли 4-летний ребёнок и двое взрослых",
    "text": "При пожаре в жилом доме в Свердловской области погибли 4-летний ребёнок и двое взрослых    Вечерние ведомости",
@@ -1166,17 +1232,6 @@
    "lat": 57.0499,
    "lng": 63.468,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Два водителя погибли в лобовом ДТП на трассе под Шадринском. Видео",
-   "text": "Два водителя погибли в лобовом ДТП на трассе под Шадринском. Видео    URA.RU",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aZXZ0ZVhYeUVjSnVZSFRkaXJKYVEwTGxaYzVydHJqczV5azMwNkh3OGFPNGw2UHFTXy15eG1oUy15WW1pWk1r?oc=5",
-   "date": "2026-12-25T10:00:00+05:00",
-   "lat": 57.5623,
-   "lng": 63.4663,
-   "cat": "дтп",
    "district": null
   }
  ]
