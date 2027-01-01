@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T14:25:38.740426+00:00",
- "count": 109,
+ "updated": "2027-01-01T15:20:10.647192+00:00",
+ "count": 110,
  "events": [
   {
    "source": "URA.RU",
@@ -99,6 +99,17 @@
    "lat": null,
    "lng": null,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "ФСБ пресекла деятельность телефонных мошенников в Екатеринбурге | ОТВ - Новости",
+   "text": "ФСБ пресекла деятельность телефонных мошенников в Екатеринбурге | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOGxtTlo0dmNoVnFwYjRnS05vaUNsSWd2ajVvWHExYnJrbUVuSUw5RF8zS211VjhmSS1NODZXUWFlbzhaWTZFY1lNN1BhMGhSTWtXZE1EZ2dBc2lORGVaWEFZcmc2MzJpLWI3VHFmdnNhRWJCNy1fZ0NPQ0xONWRxX01ncGx3UFN3amdHZVMweElVX2hDUUE?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -498,17 +509,6 @@
    "district": null
   },
   {
-   "source": "Google:Тревоги",
-   "title": "Сразу в нескольких регионах РФ объявлена ракетная опасность",
-   "text": "Сразу в нескольких регионах РФ объявлена ракетная опасность    URA.RU",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94WlVzTXM1SEtrZ3JvUm02Q1JFUXZzTGZzaVNvbHlzcmZaajFGYjhkaHdGd0JBNTlpRDkwM0RKeW1UQzktLUhv?oc=5",
-   "date": "2026-12-30T01:41:00+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "тревога",
-   "district": null
-  },
-  {
    "source": "Google:Аварии",
    "title": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности",
    "text": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности    URA.RU",
@@ -583,6 +583,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Свердловские врачи спасли маму и ее новорожденную дочь после серьезного ДТП",
+   "text": "Свердловские врачи спасли маму и ее новорожденную дочь после серьезного ДТП    РИА Новый День",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TUlZhaVBIRVJaU3d3Vkl6dy1lM1l2OTNGa1RsVU1hYXJLbVNVZHJEclhqcUxVNTk4NVFfQk0wRHJEbHNDeENEQThmMHMzdWVzclRoR1pfd0xxQQ?oc=5",
+   "date": "2026-12-29T13:19:48+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "дтп",
    "district": null
   },
   {
@@ -803,6 +814,17 @@
    "lat": 56.13945,
    "lng": 62.96875,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Суд в Екатеринбурге обязал банк вернуть клиенту украденные мошенниками 7,9 млн рублей",
+   "text": "Суд в Екатеринбурге обязал банк вернуть клиенту украденные мошенниками 7,9 млн рублей    JustMedia.ru",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSjFaRU1JNXRVOTFNRmlhSVgxMmE0cHlLNW1FaUd6VGhQVGNuOFZVbG1FaS1EUVRRQkVXYVpZcnlHZEhjdWlaek01UWlVMVhSMnZHdnd5UEQ1WmRkR01NMjNiX0h5SmlrYzdGNjNmTGFWTDdjTzB2OGZSelJCb1RZUDZrZ3NlVk9EUGRnTG1uWkNHT2FNel9TMTJpR0xNSGJDV3VjRjg0R3NrQVI2MUtJMjdXbUt3RF8zOW5ScjZkTWtzdw?oc=5",
+   "date": "2026-12-28T15:06:40+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -1187,17 +1209,6 @@
    "date": "2026-12-25T21:53:13+05:00",
    "lat": 57.5623,
    "lng": 63.4663,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Друзья парней из Екатеринбурга, попавших в смертельное ДТП под Кунгуром, ищут свидетелей - 25 декабря 2026",
-   "text": "Друзья парней из Екатеринбурга, попавших в смертельное ДТП под Кунгуром, ищут свидетелей - 25 декабря 2026    59.ru",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96ZmNadTM2bnFVR0UzVnBCYTdBeHFheTkyZWNDYjlZblpQbVRsNUFtM1M3czRVOTRBcFlXRGhuZEJtbUE4QzJDdWN2bXllM2xVVW1CRFV1b1NvRkc4T3c?oc=5",
-   "date": "2026-12-25T19:45:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   }
