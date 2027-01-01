@@ -1,7 +1,29 @@
 {
- "updated": "2027-01-01T10:19:27.398902+00:00",
+ "updated": "2027-01-01T11:14:46.281418+00:00",
  "count": 110,
  "events": [
+  {
+   "source": "URA.RU",
+   "title": "Пригород Владивостока остался без электричества в первый день года",
+   "text": "Жители пригорода Владивостока столкнулись с аварийным отключением электричества 1 января.",
+   "url": "https://ura.news/news/1053158119",
+   "date": "2027-01-01T16:04:58+05:00",
+   "lat": 58.3408,
+   "lng": 60.8161,
+   "cat": "аварии",
+   "district": null
+  },
+  {
+   "source": "Google:Аварии",
+   "title": "В Дудинке круглосуточно идет замена коммунальных систем после крупной аварии",
+   "text": "В Дудинке круглосуточно идет замена коммунальных систем после крупной аварии    ФедералПресс",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZWJBcEFuNVhmQ2NJVXZxZWthOE5ydmR1bklYbFIyN1hBQ1lGSW9jNWRpUGFCVEhCdFI5UWtlQ1pSdDQ2alJ6MWFYSWt0YmFIblgyYkNB?oc=5",
+   "date": "2027-01-01T13:48:35+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "аварии",
+   "district": null
+  },
   {
    "source": "URA.RU",
    "title": "Пешеход погиб под колесами автобуса за 40 минут до боя курантов",
@@ -113,6 +135,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки",
+   "text": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Jc3RPNTNvMzk4Nm9KTEx6aUdMWTFrZG5UUmRnbDg2MHJJVFV3b09HQS1JMHNjZEhsWDZsbU1HcEdFR1AxMVgwc05qVTh5THQ4ZHVfZUI2U2pJeXE0UkFWaGo3bEd6V1JhOXFXaWtMbG1fVUot?oc=5",
+   "date": "2026-12-31T23:30:50+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
+   "district": null
+  },
+  {
    "source": "Google:Пожары",
    "title": "После атаки БПЛА горит склад Wildberries в Екатеринбурге",
    "text": "После атаки БПЛА горит склад Wildberries в Екатеринбурге    Вёрстка",
@@ -121,17 +154,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "В Дудинке круглосуточно идет замена коммунальных систем после крупной аварии",
-   "text": "В Дудинке круглосуточно идет замена коммунальных систем после крупной аварии    ФедералПресс",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZWJBcEFuNVhmQ2NJVXZxZWthOE5ydmR1bklYbFIyN1hBQ1lGSW9jNWRpUGFCVEhCdFI5UWtlQ1pSdDQ2alJ6MWFYSWt0YmFIblgyYkNB?oc=5",
-   "date": "2026-12-31T22:02:00+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -828,7 +850,7 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
+   "source": "Google:ДТП",
    "title": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек",
    "text": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWU3QtNnJYNFQ3aFpIWmVqTk95N2JYYzlEZXJ1d1NsQzJjdGpVRXVERGF4Ymt2NEpReDlmZXByT0N6dlZBbTkxVF9JajlFVXpoLUpJbHg0RlFJekVFc3dWWjBCTkYzYUxEb2t5NXJ0WVRsVjNq?oc=5",
@@ -994,6 +1016,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
+   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
+   "date": "2026-12-27T01:47:42+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП",
    "text": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LLVh3Z0d3djhCM3ZNZ3BMYzZKVlF0Ny1KMk53eEVmVnV6TEpkNUJnLUJpYUJYUllfblQ0WVZzX0swZllTem05Y1hxUU1xaU1Zb3JfejZ6YWhTcHRUSjk4TElNX21LRkFEbENHSEhyOE0?oc=5",
@@ -1103,17 +1136,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости",
-   "text": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUd0OGpodk5VR2I4c2NrcWhqd0doQXJYdDJJcF90YmpyT0N0c3pKWHV0RzRyX3hUOG8wV2x1blZkYkhncjRyUkNhbmtoa1VUU3RJY1Q0aDB0ZXoxd3BfQ3FRWHJ3NUFJUF8yZTNweXFOS2JsLWV6cVRINzJsbGY5ZEtCOFYwaW5iVy1YZEItWW15WXVjQkhCT0ZDdw?oc=5",
-   "date": "2026-12-26T11:00:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
    "source": "Google:Тревоги",
    "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
    "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
@@ -1144,17 +1166,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA",
-   "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnlZb2dMUlEzM3J2anZuN280SmFCeWE2SFptbW9fOXNfcnIyeU1va1NTS2RMMHRQa3lXWWkwcHVoUm92Y0VScnM5a0ZhS3lIQkZwMzNjYzJadVFDM3IyZjBQM3d5WndYMVVfcjVPWW9CT0w1TEVrUTk3QndoelJiSVJoaDdJLVhNbXgyMW1QZGloSzVoYlozSUV1TTFWZjl2R3c?oc=5",
-   "date": "2026-12-26T03:37:19+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -1196,17 +1207,6 @@
    "text": "Главу «Авто-НОМ» оставили в СИЗО по делу о смертельном ДТП в Екатеринбурге    Ведомости Урал",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3BiM3RMclIxc2F5eVpTYUh3dzJzVlBFOHY2X3M0bDJUNXdBV25LejRLUE9jRWh3OWJaQXlZTXJOLS1wdHllWEh0U0NDVjlfQzVoWHV1TXFfZUZ1bkpHSmVXSDh5X0JTRUdSaURleXdfVjVOSzN4VXQwSTN0SldKNHEyUC05cUNPdWMxaGlsWEhsSm1CbXlZ?oc=5",
    "date": "2026-12-25T16:39:37+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Водитель Toyota объяснил наезд на робота-доставщика в Екатеринбурге",
-   "text": "Водитель Toyota объяснил наезд на робота-доставщика в Екатеринбурге    Ведомости Урал",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGhPWnc4enBWak9BSzZMZmZwbEMycGJJb0IwV2Y3WU1UMzNINXlRY2x4WVZ5QWNYNUlEQ1c0OXRYODZ5b1FHdWRfYThpV2hfcXRRSDlqeXhlcVRDRDdZdGhmNUl1WlNLV01yMVczbnV1emlueTlnYnR1Wk1neXR6RUl4RlIwMTRBNkhFTXhNRFVKRUNOeWpv?oc=5",
-   "date": "2026-12-25T16:09:18+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
