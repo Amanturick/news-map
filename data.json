@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T11:14:46.281418+00:00",
- "count": 110,
+ "updated": "2027-01-01T12:07:37.497742+00:00",
+ "count": 107,
  "events": [
   {
    "source": "URA.RU",
@@ -69,6 +69,17 @@
    "district": null
   },
   {
+   "source": "Google:Криминал",
+   "title": "Жена мэра свердловского города стала жертвой мошенников | ОТВ - Новости",
+   "text": "Жена мэра свердловского города стала жертвой мошенников | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWR0d1NlbmRyMXVueTUtTjU3d19OZVFaX2lVOHJ1UjBZd0ZYTzJFdXU4LU8zQkltdm9hWm4yOE4tMGNIVThTZll6eHU3cnN4WjV0dlAtSzFTR3JUeExwcHhRaEZqb2RwNDhzZ3lvM3ZOTmV0aHJBUDZLRU0tT2E5eXVWUHc4V1VlOE1Nag?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "криминал",
+   "district": null
+  },
+  {
    "source": "URA.RU",
    "title": "В России запуск пиротехники в квартире в новогоднюю ночь обернулся трагедией",
    "text": "В Иркутской области мужчина погиб при пожаре, который, по предварительным данным, возник из-за использования пиротехники внутри жилого помещения.",
@@ -92,17 +103,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Мужчина в костюме Деда Мороза похитил девочку в Екатеринбурге",
-   "text": "Мужчина в костюме Деда Мороза похитил девочку в Екатеринбурге    63.ру",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yOGVYcTJsakgtQ2xYU2c0VEt2M3JjLXYzNnhLbWlDMkRyNDJTa0lEUG9aYXJZN0tLMVhXNG1vMEVhV0dNR2U3THB2a1BZRUwzNGxkajQ5bVd4VTBGUS1UdWJRakl3S09h?oc=5",
-   "date": "2027-01-01T00:32:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
    "title": "Полиция Екатеринбурга задержала похитителя семилетней девочки",
    "text": "Полиция Екатеринбурга задержала похитителя семилетней девочки    evening-kazan",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzkwZTJjb0ptLWh4YmtxTXY0NUFfLUloZHRYVkNfUERidFlqWnppQXlRd0VJbEFGV0V0YW84WkltYl83Y3ZfNFNoNWRYbkI3MkhIdnd4cG82STZQcUdmRUFNMkk3VDliWEN5UlR5TlozRldyZGl4WkE0SFN6VWE1dEpSaTRiTWVIeEFlb3E0ako2U2NzRE1nSFJES21pSnQ3eEd1bzBMMWhmYUdtVXJDN25UZUdlUmNmbWfSAboBQVVfeXFMUG85MGUyY29KbS1oeGJrcU12NDVBXy1JaGR0WFZDX1BEYnRZalp6aUF5UXdFSWxBRldFdGFvOFpJbWJfN2N2XzRTaDVkWG5CNzJISHZ3eHBvNkk2UHFHZkVBTTJJN1Q5YlhDeVJUeU5aM0ZXcmRpeFpBNEhTelVhNXRKUmk0Yk1lSHhBZW9xNGpKNlNjc0RNZ0hSREttaUp0N3hHdW8wTDFoZmFHbVVyQzduVGVHZVJjZm1n?oc=5",
@@ -121,17 +121,6 @@
    "lat": null,
    "lng": null,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "Уведшего девочку в Екатеринбурге мужчину задержали со спущенными штанами",
-   "text": "Уведшего девочку в Екатеринбурге мужчину задержали со спущенными штанами    prospect.com.ru",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVFJc1hkaTd6ZnFQQVNHQk54X181MmpzcUlOUFNzNmJ0dGh4Zng0QkY1bUtmOGZfUDhDZmJPTVNydnRwV2dWamJGTFNHVmNrSVgzMk1lVm5FOWVNSWVzV1JzdlpuVzVsWDNUblVxMzFQaWVEa0R4SUltMVhhQ05ObW03OFFzM1N6UDU2cE1OaExudXNxSjRRVC1Ja04yWnBfVnJRRXhueEMyZVZPblFzSExqSlplSHQzUi04SQ?oc=5",
-   "date": "2026-12-31T23:50:15+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
    "district": null
   },
   {
@@ -223,7 +212,7 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
+   "source": "Google:ДТП",
    "title": "В общежитии на Донбасской в Екатеринбурге потушили пожар на восьмом этаже",
    "text": "В общежитии на Донбасской в Екатеринбурге потушили пожар на восьмом этаже    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90a0NrQXFtMVJ6amowbFI5aElVVDY4OU9nMUhNMkhyTEVQVXllV3B0XzVvR21GUGZTdUFmTmRKakR1UGxVSEd6czNRZHZLVmZPZVh2OWhuQVJTVXVvWHNydktYSU1aRUJoa244MWFLN1duNTJU?oc=5",
@@ -608,17 +597,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Водителя из Артемовского района осудили за гибель велосипедиста в ДТП",
-   "text": "Водителя из Артемовского района осудили за гибель велосипедиста в ДТП    Ведомости Урал",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVjVtaC1SRnNzc0JTX2JZOFZsNW1zT2lUUzlwTGEwUWQ2WVlwNm5ES3dxcFJER2lNR3ZSeVpoMFptSUQzN0ZBa2ZxQkdUVTVad3dNVy14Y3A5YW9JYmpZdklpVVhTNnlzR0xRTUdDT2pTZ0JvOFk0Uy14OXJVMVN2QnNiZ3l5a1NtT2NZbzdQcWkyZHo5bTU0?oc=5",
-   "date": "2026-12-29T11:18:55+05:00",
-   "lat": 56.89,
-   "lng": 61.3,
-   "cat": "дтп",
-   "district": null
-  },
-  {
    "source": "Google:Аварии",
    "title": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса",
    "text": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса    КУ66",
@@ -763,23 +741,23 @@
   },
   {
    "source": "Google:Криминал",
-   "title": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку",
-   "text": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YTjBfSVBQNF9CTktYY0g1VjQ2RjZJUGZaM2FGbUpCcFQydUJLZk5xQ1paUl8xczhWZXpWbl9IQ1djU25hY213THozbWhVUFhpRjZxR3VhT2ZzYy04Y3NXOWZn?oc=5",
-   "date": "2026-12-28T16:11:40+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
    "title": "В Екатеринбурге банк обязали вернуть 7 млн клиенту, обманутому мошенниками",
    "text": "В Екатеринбурге банк обязали вернуть 7 млн клиенту, обманутому мошенниками    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13VFg1WGRmek5VMFIyZjc4cFdzUjZ3WENCS0NiMUNkRkdNOEFBTEhZd2JUWWp1VDZkS05aTnN0N3hMbm9tejF3X05JbWl5YzVHd0VRc0UybzVoZWVZazJMVGVicUE3NGo3TjRlaEhB?oc=5",
    "date": "2026-12-28T16:11:40+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
+   "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку",
+   "text": "Мошенники увели со счетов екатеринбуржца почти 8 млн рублей. Отвечать за это пришлось банку    Е1.ру",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YTjBfSVBQNF9CTktYY0g1VjQ2RjZJUGZaM2FGbUpCcFQydUJLZk5xQ1paUl8xczhWZXpWbl9IQ1djU25hY213THozbWhVUFhpRjZxR3VhT2ZzYy04Y3NXOWZn?oc=5",
+   "date": "2026-12-28T16:11:40+05:00",
+   "lat": null,
+   "lng": null,
    "cat": "криминал",
    "district": null
   },
@@ -1198,17 +1176,6 @@
    "date": "2026-12-25T18:10:32+05:00",
    "lat": 57.6597,
    "lng": 59.6535,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Главу «Авто-НОМ» оставили в СИЗО по делу о смертельном ДТП в Екатеринбурге",
-   "text": "Главу «Авто-НОМ» оставили в СИЗО по делу о смертельном ДТП в Екатеринбурге    Ведомости Урал",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3BiM3RMclIxc2F5eVpTYUh3dzJzVlBFOHY2X3M0bDJUNXdBV25LejRLUE9jRWh3OWJaQXlZTXJOLS1wdHllWEh0U0NDVjlfQzVoWHV1TXFfZUZ1bkpHSmVXSDh5X0JTRUdSaURleXdfVjVOSzN4VXQwSTN0SldKNHEyUC05cUNPdWMxaGlsWEhsSm1CbXlZ?oc=5",
-   "date": "2026-12-25T16:39:37+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   }
