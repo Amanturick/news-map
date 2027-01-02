@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T11:05:25.331002+00:00",
- "count": 117,
+ "updated": "2027-01-02T11:58:59.932466+00:00",
+ "count": 116,
  "events": [
   {
    "source": "Google:Пожары",
@@ -58,13 +58,13 @@
    "district": null
   },
   {
-   "source": "URA.RU",
+   "source": "Google:Пожары",
    "title": "Пожары, дроны и Дед Мороз Крюгер: что произошло в новогоднюю ночь в регионах России",
-   "text": "Празднование Нового 2027 года в российских регионах сопровождалось пожарами, дорожно-транспортными происшествиями и случаями травмирования людей.",
-   "url": "https://ura.news/articles/1053158217",
-   "date": "2027-01-02T10:08:41+05:00",
-   "lat": 57.6476,
-   "lng": 63.1102,
+   "text": "Пожары, дроны и Дед Мороз Крюгер: что произошло в новогоднюю ночь в регионах России    URA.RU",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NZC1zTkpXaGQ0ZlRiLS1fczlXcUx3WDlLdHhnS01nMVA0WUlTZm5LalZZaHhIZ21kcThXV2xTVnRqeWxzUjJJdG1kS2Q?oc=5",
+   "date": "2027-01-02T10:08:00+05:00",
+   "lat": null,
+   "lng": null,
    "cat": "пожар",
    "district": null
   },
@@ -88,6 +88,17 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожар вспыхнул в отеле Хургады при запуске фейерверков",
+   "text": "Пожар вспыхнул в отеле Хургады при запуске фейерверков    prospect.com.ru",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFVLYVpwbzBnWVBTR3FQWUpwNXk4Q2h5X0RPYjY4N0FGcG82ai1DR1lTdUc1aTU2a0JWYkNsZDlqXzFYd2Y3UjJNSEt4SmhBY3JaR0tTRUJNUkQtdTFYcUtXQm9zUEZjYU9JVzFMaGxnbkVfeHlGaEJ2eUg4czA3MFpyclRlQ3c5NUtMZ3BhelBiYnNJRUplTlZwVGU?oc=5",
+   "date": "2027-01-02T03:43:29+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -245,21 +256,21 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
-   "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21SRFpRNGQwRUJSMXlzSm9wZGt6czhRcWJHUUtTbHBTb2ctTjdwVzlTQUo1aHNXMTRqU3BVcDVFVWFpa2lManVpZ0gtY3ZnOU11Y1Jjd1M4cGRCMVlFMUhacTdsYkl6VDdCd19fR0NNbU9adGZaeXhWdXgxcHFXSElZOGQxQ2c5NzZlNmFYTQ?oc=5",
+   "source": "Google:ДТП",
+   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
+   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "пожар",
+   "cat": "криминал",
    "district": null
   },
   {
    "source": "Google:Пожары",
-   "title": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости",
-   "text": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VPeUdab1VfQ19UM3NQZUhnSFI0TGQtMEowbEZPUG02a2pRNnNFWkp6UUstTVVuNmZCNjE5NGx5VGdFQnlzbjRZMzJNLXZqSHpDSkFyRjZQV1ZtZ0ZLTkpmVGpITnpwVkgtdXNVZkV4UlNUSmhNb3ZJRFJDOGM4dGF1T0Vwbl9hRmI1cTRiU1lqVV9FcWVjVVRHcUdrdUk?oc=5",
+   "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
+   "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21SRFpRNGQwRUJSMXlzSm9wZGt6czhRcWJHUUtTbHBTb2ctTjdwVzlTQUo1aHNXMTRqU3BVcDVFVWFpa2lManVpZ0gtY3ZnOU11Y1Jjd1M4cGRCMVlFMUhacTdsYkl6VDdCd19fR0NNbU9adGZaeXhWdXgxcHFXSElZOGQxQ2c5NzZlNmFYTQ?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
@@ -429,17 +440,6 @@
    "lat": 56.7277,
    "lng": 63.1341,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты",
-   "text": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты    Реальный Тагил",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDNELUNTQXRMME02YWFjbkdjc1FmSjVUcWZCOUlEcEthM3lNbUgzWjRROXdIYWdjVGg4Uk9IX0FNSlMzT0hyMUFGVE1JeEtFZ3VlQnYza280V3AtY1dyRlNseldnS1dWODk4YlZuMWlwTWRvLWRKYnY2czhDaW5qSFdJRlplVk5ZTEhPdGstRWQ3Y1ZvaHVfd01pSk1JMkdya0kyaU9nSHVHclJGcXEtQVM3dXBSbUZOVWhJTGFIZFUwWGlvT1pzUTFCYnB4N3lZLXB4bVJOLW5aNk5GSHc?oc=5",
-   "date": "2026-12-31T12:27:38+05:00",
-   "lat": 57.91,
-   "lng": 59.982,
-   "cat": "криминал",
    "district": null
   },
   {
@@ -785,17 +785,6 @@
   },
   {
    "source": "Google:Криминал",
-   "title": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру",
-   "text": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NZ3cydGh0dUdIVjg1YWcxaUpLLXBLR0RUczVvU3RZYzRDYWlqbkN6Y1MyMG1vM1RRSmNnNFhKZmcxTU9JT3FWY3Q0M2FFM3pOYzJEYzhTUmlaMm9tdjFCS3h3?oc=5",
-   "date": "2026-12-29T14:22:43+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
    "title": "В Миассе задержали мужчину за работу сим-боксов для мошенников",
    "text": "В Миассе задержали мужчину за работу сим-боксов для мошенников    Европейско-Азиатские Новости",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGpRX0VfVm4yWGxzT05TQU5iSWliZUpSNDA3ZGc0UjJiMWJWVHUyWWVTbk9qSXZXV1BiYVNJNWNWYkNWMXVKVGY2bk9wR2xMd2JmU0ZJOHQtZ2pyamp6S2NnMlJwc05KSmtfZ0pPaEtXeUQwS2dreHp1bnFNdnEyUXJCUEFMRTZhWXZLOURFWkt0T0gtekZJZ1FfUXRvMzVCSHMyQU9NdmxyeEowNG1VeWtn?oc=5",
@@ -978,6 +967,17 @@
    "date": "2026-12-28T18:25:17+05:00",
    "lat": null,
    "lng": null,
+   "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Источник: мошенники выманили у Джека Родуолда два миллиона рублей",
+   "text": "Источник: мошенники выманили у Джека Родуолда два миллиона рублей    Allhockey.ru",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVRyZHNja192cWJtbGsybUJUTVRGOGtSYnd1RGpqN2tiSlBvUVRjbUhNMVNCZTlSSTNRNGZrVFhLamxkVEp5dURjRjZIMGI5Znd2cTFpNXV2bmJUS0xnSmJBSmcwSzBxNVAzOWJLR1hUYm1MSkpYRVRVaXRmd09ya3NCLW94cGF0V3VLc3lxci1MTUxQRmprREw0SDBJWkdTZGpiM1BuM0vSAacBQVVfeXFMTUhZVHhOeW43YlpvblBJVFV0TEFJR0FzZ19tY0JGeDRlYTNGUXJKSV9MUWpNQmNJd1pYTjBQbUtlSjZ5ZEVPWEFFcnpfSTBoVk1oOUY4REJYVzZqdXZMZmRNYVE4NWN1LXNvcEp3RWdpNjhCMTg1cUFtdlBhZ2NqemlfN19nUlkycEFQYS1qNElwdVR1NXhVYUViQXdFOHVROUNtQUhfRTg?oc=5",
+   "date": "2026-12-28T18:03:00+05:00",
+   "lat": 56.9099,
+   "lng": 63.8477,
    "cat": "криминал",
    "district": null
   },
@@ -1276,17 +1276,6 @@
    "lat": 56.905,
    "lng": 59.945,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек",
-   "text": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек    Урал24",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXJNdXVaWEtxUV9MNThhM01TV1NEYWNfRzNaU1BKdzR5d0R0Y1RLUEJRRHFBeWt2SDZJVzVRTXBjNWRMVjlnY1o3aE8taGgxSWNZZWFMQ0ZDZW9ZMjRqQmFqa3g4anVrYmJwWVNPV2sxUnZXQXRfRlc1WTFGa3M3T2lTT1prNHFOYzhiR1QtaEVJTXp1aV9PNFBDSUEwX1VoRG5vNHZHdmRDT2pwbTdsLS1xU0pGNDh6ZlV1MEhMMA?oc=5",
-   "date": "2026-12-26T16:36:28+05:00",
-   "lat": 56.846,
-   "lng": 62.712,
-   "cat": "пожар",
    "district": null
   }
  ]
