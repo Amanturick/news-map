@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T05:37:55.491014+00:00",
- "count": 121,
+ "updated": "2027-01-02T06:45:04.023571+00:00",
+ "count": 119,
  "events": [
   {
    "source": "URA.RU",
@@ -11,6 +11,17 @@
    "lat": 57.6476,
    "lng": 63.1102,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Новогоднее перемирие завершилось, ВСУ напали на регионы РФ: карта атак БПЛА 2 января",
+   "text": "Новогоднее перемирие завершилось, ВСУ напали на регионы РФ: карта атак БПЛА 2 января    URA.RU",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByeFRLV2luamFsZ2trckxfaHJsVy1UTU9TZlgxSkY2Qkp1a1c4WnB6U3FOV0RNNlY2Njg2U05IZEx3NGU1VDlocXZ0eVc?oc=5",
+   "date": "2027-01-02T10:02:00+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -136,17 +147,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости",
-   "text": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnlfUkpqbHhJVG5fYWNHbVoyU3lRdWhYMjlyQ0g3S1l2RUtZcTNneTJ2RGdnbDJVTUtxV3lqVGNLbVliNEQ5d0UtUzVDMjBqdnFkcm1oU2QyT3V2X3Bud04xNWNRMEM2Y2QzSFVvcGM1dWY5S0xiZFNhWTNfNURQMk5HUERBM3ZBRjdwMUttRQ?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.13945,
-   "lng": 62.96875,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
    "title": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости",
    "text": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnlXRFhDQ3BSY0p5a3pwSUlpYVlDN01jdjRjNl9Nd1FIcDdYZUhrZkJqNWtVdXZyWnZWZHp1NGFkYnFyYXVEZ0FFRV9oZExFNlItREN1VjdJRTkzTlNOYndtUy04Y3pjTzI0SXlDMkpWbU15X2pWckpGTThBMjN3cFBSalFmSWtZUHR5MEdYdElDbWVGM3hxbGl3?oc=5",
@@ -198,6 +198,17 @@
    "lat": 56.905,
    "lng": 59.945,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
+   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -278,14 +289,14 @@
    "district": null
   },
   {
-   "source": "URA.RU",
-   "title": "В России запуск пиротехники в квартире в новогоднюю ночь обернулся трагедией",
-   "text": "В Иркутской области мужчина погиб при пожаре, который, по предварительным данным, возник из-за использования пиротехники внутри жилого помещения.",
-   "url": "https://ura.news/news/1053158057",
-   "date": "2027-01-01T09:01:35+05:00",
-   "lat": 58.7937,
-   "lng": 59.7159,
-   "cat": "пожар",
+   "source": "Google:Тревоги",
+   "title": "26 самолетов задерживаются в Пашковском из-за ограничений на полеты. Беспилотная опасность продолжает действовать в Краснодарском крае",
+   "text": "26 самолетов задерживаются в Пашковском из-за ограничений на полеты. Беспилотная опасность продолжает действовать в Краснодарском крае    Живая Кубань",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaWNHRXlzM1h4WmJxbi1hajhRVnFfS2I4eWxJVFhQaTBXM1FlOHVwdWJVcjRBUlZ0YnFRSU04N2k2TmlNNXM2YVV5WWVpUXoxSXZkY2Y2TVN5TVplVU1aRUtVamRkMDVWVUVYZGk2bnJ1dFQxVlFjNXByUUlIaWs3bUhPWTZZR09USUUycHVYa3NVUkQ2ZWhpWFZUVlZCb3dVLUI3MU5OZHNnTXYtMzNYam1vYlRPMHVxQjZ4R2Q3Yzg4d3o4U2J1S0dDcks2VlFYcVkzWC1odmNZQjZ1YkFCNnJ4aWxvWmRHRjlnT05HRVJIbm1KUVpnbXhfUlp3NlhkVlE3cw?oc=5",
+   "date": "2027-01-01T09:01:24+05:00",
+   "lat": 56.2184,
+   "lng": 62.048,
+   "cat": "тревога",
    "district": null
   },
   {
@@ -297,28 +308,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Смолянка пострадала в ДТП с грузовиком",
-   "text": "Смолянка пострадала в ДТП с грузовиком    prospect.com.ru",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGUyT2pGWkplVVpyT0pOczU2MThMMlhjR2IzVUZYbkxrcFRzYUlHSVdldXExRkQxaDhiRkVYNWk3N0ZnSEFLazl2R3d5VHJkb2hUaFh5YTF4eUtnRGpqODhxR3dtRU5XcXd4WFl3RjhDbGc3R1ZPWHZITWFlbFhaLXI1QXFWODZ5?oc=5",
-   "date": "2027-01-01T00:00:15+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "26 самолетов задерживаются в Пашковском из-за ограничений на полеты. Беспилотная опасность продолжает действовать в Краснодарском крае",
-   "text": "26 самолетов задерживаются в Пашковском из-за ограничений на полеты. Беспилотная опасность продолжает действовать в Краснодарском крае    Живая Кубань",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaWNHRXlzM1h4WmJxbi1hajhRVnFfS2I4eWxJVFhQaTBXM1FlOHVwdWJVcjRBUlZ0YnFRSU04N2k2TmlNNXM2YVV5WWVpUXoxSXZkY2Y2TVN5TVplVU1aRUtVamRkMDVWVUVYZGk2bnJ1dFQxVlFjNXByUUlIaWs3bUhPWTZZR09USUUycHVYa3NVUkQ2ZWhpWFZUVlZCb3dVLUI3MU5OZHNnTXYtMzNYam1vYlRPMHVxQjZ4R2Q3Yzg4d3o4U2J1S0dDcks2VlFYcVkzWC1odmNZQjZ1YkFCNnJ4aWxvWmRHRjlnT05HRVJIbm1KUVpnbXhfUlp3NlhkVlE3cw?oc=5",
-   "date": "2026-12-31T20:15:30+05:00",
-   "lat": 56.2184,
-   "lng": 62.048,
-   "cat": "тревога",
    "district": null
   },
   {
@@ -396,6 +385,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Погибших на пожаре в тюменском селе детей и их родителей похоронят сегодня",
+   "text": "Погибших на пожаре в тюменском селе детей и их родителей похоронят сегодня    72.ру",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBT2pGc21vbW5WVXNfU3ktTjdMa2V4UmlIVU1taHI0el9LMm1iajhhOUNsMDZwYzRlb2RZNDA3d2c2aWxlSE13R2ZweW1tLWR5ZzhqZlpxdmJTMjdfRUE?oc=5",
+   "date": "2026-12-31T13:34:24+05:00",
+   "lat": 56.7277,
+   "lng": 63.1341,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -527,6 +527,17 @@
    "date": "2026-12-31T00:16:27+05:00",
    "lat": 56.2184,
    "lng": 62.048,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Сирена снова завыла в Краснодаре. Жителей попросили найти укрытие",
+   "text": "Сирена снова завыла в Краснодаре. Жителей попросили найти укрытие    93.RU",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tWU1MdnF1LW1fS2tSdVFmdDJkYnluVlpqU0hSZGJzVGJYeXpEUzZWUWhJVl9QVW5lVXU2RnRMaFpBbnhYeWRETXlSMDhzT2dwYU9VMTNlMU9LcEd2WWc?oc=5",
+   "date": "2026-12-30T23:15:00+05:00",
+   "lat": null,
+   "lng": null,
    "cat": "тревога",
    "district": null
   },
@@ -839,6 +850,17 @@
    "district": null
   },
   {
+   "source": "Google:Криминал",
+   "title": "В Стерлитамаке мошенники представились сотрудниками пенсионного фонда",
+   "text": "В Стерлитамаке мошенники представились сотрудниками пенсионного фонда    Молодёжная газета",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTM2TUk5THhybmVIY25mdFBoSmRmQTFFbUh2Y2hNNTJabE82VjZEOGVvWXBLSm1GOF82YzVTUFVGUzN3dmd4eURRdEVQMkdxLVQ5SDZNcGF4cXg2VXJ1NWR5bUh3NlVLVTZUa05MbGEwQW1rejFTUWJIUE5sbFlSbXJhYjBIb1lHWUk5aDFQbDdITG5MaTQ1a2QzdF84djE0TWlER2xGakwwZUdNbTNhS0l2aHJsd1poNEdxUmdB?oc=5",
+   "date": "2026-12-29T11:06:00+05:00",
+   "lat": 56.4612,
+   "lng": 61.1075,
+   "cat": "криминал",
+   "district": null
+  },
+  {
    "source": "Google:ДТП",
    "title": "Была сильная метель. Появились подробности аварии на уральской трассе, где погиб водитель BMW",
    "text": "Была сильная метель. Появились подробности аварии на уральской трассе, где погиб водитель BMW    Е1.ру",
@@ -1092,17 +1114,6 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
-   "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
-   "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3k1VlFMVG5SVHBiSGxrWDhVRHpHc2YwZE9DSG10WkJhM3dPQjNkYTVackNGa0x5TklZSlJ1T3JJTnRvV0FGN0x3dGJ5OG9kMEVwVUlZRHNNMGJiTWl0ZVoycWR3emdjMVEwTzhLdF9Tdi03TmNEQ2ViZjFLWkdUbEw0QUc0S2NfLU5mbE4xcG03MFNwcS1yTWVPck1MMDVKNTN2d1AyV0hHSmNmSVlzZGFBcndZa0VqckRXbkZvY2VaM3JfeTZxdm5DUnY0cnhuR25R0gHYAUFVX3lxTFBsRHFIb0JJY0ZrUnBtSkI0ZkRlX2lMaFZka2luM2JWaXBYNzJfaTBXRFNiVDRaREU2YlJnQ3MzS24zeV9ONXdPbUh1b09vZDhTelJ2My1RRXRKaTBCSjg4UG9jdkJOdEhMNmRORE8yanVZRnREcGxYMVNnUW10WUhqVXJqeUhHVjJWanFkd01GSy1SOXgzQmRnTXFwbXhVRWliUUhkY3l6ZkMySkg2YjI0bU1aSEhwel9oeFVLQXRpa1VabzhPYWROUENIMW9Va3pmZ3dqQm05Vw?oc=5",
-   "date": "2026-12-27T14:18:39+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "В Екатеринбурге выясняют обстоятельства ДТП с грузовиком на ЕКАД вечером 26 декабря",
    "text": "В Екатеринбурге выясняют обстоятельства ДТП с грузовиком на ЕКАД вечером 26 декабря    ural24.com",
@@ -1133,6 +1144,17 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "2 ДТП на Объездной: шесть участников | ОТВ - Новости",
+   "text": "2 ДТП на Объездной: шесть участников | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sS01BbVEta0VvYjFHVl9KbHc3V0h1OEtkdGIxTUszdU1zcTdkVVpzUy13UHdIa0RVUEN5OTBOWlJGMm00SWZhYk9HYmxSRmVvLXpkRDM5N21GbzYxazZ1c2tpZDhpbVYwb282Rktqcw?oc=5",
+   "date": "2026-12-27T11:00:00+05:00",
+   "lat": 56.84,
+   "lng": 60.72,
+   "cat": "дтп",
    "district": null
   },
   {
@@ -1235,6 +1257,17 @@
    "district": null
   },
   {
+   "source": "Google:Пожары",
+   "title": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек",
+   "text": "Под Камышловом сгорел двухквартирный дом — следствие устанавливает причины гибели трёх человек    Урал24",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXJNdXVaWEtxUV9MNThhM01TV1NEYWNfRzNaU1BKdzR5d0R0Y1RLUEJRRHFBeWt2SDZJVzVRTXBjNWRMVjlnY1o3aE8taGgxSWNZZWFMQ0ZDZW9ZMjRqQmFqa3g4anVrYmJwWVNPV2sxUnZXQXRfRlc1WTFGa3M3T2lTT1prNHFOYzhiR1QtaEVJTXp1aV9PNFBDSUEwX1VoRG5vNHZHdmRDT2pwbTdsLS1xU0pGNDh6ZlV1MEhMMA?oc=5",
+   "date": "2026-12-26T16:36:28+05:00",
+   "lat": 56.846,
+   "lng": 62.712,
+   "cat": "пожар",
+   "district": null
+  },
+  {
    "source": "Google:Аварии",
    "title": "В Верхней Салде 38 домов остались без отопления и горячей воды из-за аварии на теплосетях",
    "text": "В Верхней Салде 38 домов остались без отопления и горячей воды из-за аварии на теплосетях    Областная газета | Свердловская область",
@@ -1275,61 +1308,6 @@
    "date": "2026-12-26T12:57:32+05:00",
    "lat": 58.6364,
    "lng": 59.7897,
-   "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Три человека погибли при пожаре в деревне Аксариха Свердловской области",
-   "text": "Три человека погибли при пожаре в деревне Аксариха Свердловской области    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNSEFXZ0N0UW94bkk5S3Q0MEJfRThuTk5HZWdjY3dNX0UzQzdldkFtWkl5TVNUTkRsbUM0Mm5YaWtfc0xEU0RuMy0wZVZIaENyS0N2a2c3QWlxWTgtSXg3OXM5eEJNU0g1XzhhY1VTYl9qVmRX?oc=5",
-   "date": "2026-12-26T11:32:09+05:00",
-   "lat": 56.9353,
-   "lng": 62.9057,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "В десятках регионов объявили тревогу из-за ракет и дронов: карта атак БПЛА 26 декабря",
-   "text": "В десятках регионов объявили тревогу из-за ракет и дронов: карта атак БПЛА 26 декабря    URA.RU",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IX2Z3OEViZEdNSHVOek4zSjlOUTlxR1ZaVVlkaFVEOENBSjBldEU1emNWNWNKN3ZyOGxabmh1OWxPOGphMzBFQW5mNzA?oc=5",
-   "date": "2026-12-26T11:22:00+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "Ракетная опасность в Пензенской области действовала 81 минуту",
-   "text": "Ракетная опасность в Пензенской области действовала 81 минуту    ГИПОРТ",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTJXZk03Y3F3OGdYVFNYM0Jab2V3S0prUHNFUzVRWlRObFZYYkROZVhHWDVGSFVjSkVuSkI1aHlyR21pU2dfYTRpNWVBcUFobm11ZDNMekxPRTJVeVFuRGZWMFB2MG5MZE9FYUdUeUdyd1hjbm5COXhRTGljMk1qQ1h3NDA3cjBRX0xBVVAxeVBPc3p5X3NPWV8tcWowUQ?oc=5",
-   "date": "2026-12-26T11:03:36+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
-   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
-   "date": "2026-12-26T11:00:00+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "Россия отразила массированную ночную атаку БПЛА 26 декабря: что известно",
-   "text": "Россия отразила массированную ночную атаку БПЛА 26 декабря: что известно    rosbalt.ru",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmJCNVdXalhJcWJubEl0aXJ1Uy03YzdXZ0VwMlc0MG9UNGdna0FNU2MzcndpZHlvVTRpMGJkTkVpclM4aUZIdnFiR0syOVc3N1I3RlM0TjlOSnZwaWJwRmdyWGliZ2ZKZnl1UVdNQ2tQNk9leFkxd1YwVlkybXlXcnVHZ3ZGb2dZTXRWQXluUF93MG00RDdJOXFRQUV6bzBVclk2bS00YkNzWVBqeFRsZ3BYMDFha0Zic3VNT1RQOUZVZw?oc=5",
-   "date": "2026-12-26T10:54:24+05:00",
-   "lat": null,
-   "lng": null,
    "cat": "тревога",
    "district": null
   }
