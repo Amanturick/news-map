@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T12:44:47.548174+00:00",
- "count": 113,
+ "updated": "2027-01-02T13:41:05.428239+00:00",
+ "count": 103,
  "events": [
   {
    "source": "Google:Пожары",
@@ -80,14 +80,14 @@
    "district": null
   },
   {
-   "source": "Google:Тревоги",
-   "title": "Атаки БПЛА в ХМАО: сколько раз в 2026 году объявляли тревогу и куда долетали дроны",
-   "text": "Атаки БПЛА в ХМАО: сколько раз в 2026 году объявляли тревогу и куда долетали дроны    muksun.fm",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjdqcXZnWGhvVTREVjFFVHB6VVZRUmhENTFXNVY0aFI0Y1paNlVaeW9aUjVZN0MzdjZKRWl2Tzk4Y2NBUlpUSGl3QVVHcHppSERkbkFnYmEyWGFuRTd0d0lGekxmV2VFRGE4UkJmRmJmenVLSUVJbnJzc3lLQkFwRm1RTm9WWlZiM3pxYTQzbXlYTHZSQjM2M2RNckNHaTRLa0NGLVNvSElybDRVM29sNUhTdUhLZmdPdDBaczF2Q0NGdw?oc=5",
-   "date": "2027-01-02T08:00:00+05:00",
+   "source": "Google:Пожары",
+   "title": "Пожар вспыхнул в отеле Хургады при запуске фейерверков",
+   "text": "Пожар вспыхнул в отеле Хургады при запуске фейерверков    prospect.com.ru",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFVLYVpwbzBnWVBTR3FQWUpwNXk4Q2h5X0RPYjY4N0FGcG82ai1DR1lTdUc1aTU2a0JWYkNsZDlqXzFYd2Y3UjJNSEt4SmhBY3JaR0tTRUJNUkQtdTFYcUtXQm9zUEZjYU9JVzFMaGxnbkVfeHlGaEJ2eUg4czA3MFpyclRlQ3c5NUtMZ3BhelBiYnNJRUplTlZwVGU?oc=5",
+   "date": "2027-01-02T03:43:29+05:00",
    "lat": null,
    "lng": null,
-   "cat": "тревога",
+   "cat": "пожар",
    "district": null
   },
   {
@@ -136,6 +136,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате",
+   "text": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате    Невский городовой",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6TGVsZmNBRVVIdHdBdWtWZnBPdmJfNTVJMXpHTFlmM2FvM09ZdkFqSVZYdmYyYjRLWEhXd29GQXFoVEFDMUNPTk5iRXgwd1BFUWEw?oc=5",
+   "date": "2027-01-01T17:11:15+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "Первое ДТП года: утром первого января на улице Розы Люксембург в Ульяновске произошла жесткая авария",
    "text": "Первое ДТП года: утром первого января на улице Розы Люксембург в Ульяновске произошла жесткая авария    Новости Ульяновска. Смотреть онлайн",
    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOTmlrd3R2Q3gwTG5iRnJ6SmlGYWtKbWlMMUYyRDdlZTIzYndoRndybzItNG9HU3FBT25YY0ZEM3lKTk1zRFQ1MkVRUXpwOFBMMTB4TnBNZ3FZc2p2M3pKVEE5aXBkWE5JREMweVJST0tTcExhUGZDNFR3VExDSXh0bGlNa0lVQkdoMjExVjhkMUJ0Y0hxcUk5djdJT19XOUc0WE5EZlE2UXB2V0EyOU1aNFg2SVpjeWpRRGwwSTltRERJZU1NWktjRDlnVzM0TEh5U3pIaWJyYTRhMU5CM3JpMFcxMHNLeFQ5cG9DeV9pLWZueklNTFdnSjNuckhRclpJZHluNnBoekN3dnZqMEdjMUxOT2dMUlVaSExrWXFMYk5Ld2NpQjRZWjlVRXVvaWZ5WnVJTEJQT0p0U2dfdW1RS0twaHh1YVBMUjFrMVpn0gHTAkFVX3lxTE5nUVVQamdvUjV1ckU5Wi1iMXplNjRjQmpfbzRhRGhPOUVvc04wVTBCNElBWURVRVFYdWlrMU83c2NIcXViWlhmN0prb2djWE5UcUNOakhhd1ZBRHBzcUxDQjZEaVk4Y0dyTlZEN3NCM3dHcHNKOXBSWEhiUmxrbEt1ZHpRNW1ISVMtQWJvbmctd25tLVk0blNybzVGbkpWY0xlZDQ5MEkya0M2OXBJaUZxSUpaODdWUjhWd2lPV3FXMVotb0NSMjNRSUUzQi02eHB5WUZJNHJSbHhQemEzdG9TaUkyRkVyR0xRZDVIT3ZXcFJYMExhNTZkOW9vNFNsaVBXREdFMmx4RXJjamN1VXctTmJaTzBBSjFsak81Q0w3cDM3UVB0X050OE9oSkRqZlBrLTlmdi1sQ1BjekxYSTJubG9mVzRNbk9kbkVfVi1HUlJaRQ?oc=5",
@@ -143,17 +154,6 @@
    "lat": 58.3408,
    "lng": 60.8161,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "В Дудинке круглосуточно идет замена коммунальных систем после крупной аварии",
-   "text": "В Дудинке круглосуточно идет замена коммунальных систем после крупной аварии    ФедералПресс",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZWJBcEFuNVhmQ2NJVXZxZWthOE5ydmR1bklYbFIyN1hBQ1lGSW9jNWRpUGFCVEhCdFI5UWtlQ1pSdDQ2alJ6MWFYSWt0YmFIblgyYkNB?oc=5",
-   "date": "2027-01-01T13:48:35+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -223,32 +223,10 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
-   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "Google:Пожары",
    "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
    "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21SRFpRNGQwRUJSMXlzSm9wZGt6czhRcWJHUUtTbHBTb2ctTjdwVzlTQUo1aHNXMTRqU3BVcDVFVWFpa2lManVpZ0gtY3ZnOU11Y1Jjd1M4cGRCMVlFMUhacTdsYkl6VDdCd19fR0NNbU9adGZaeXhWdXgxcHFXSElZOGQxQ2c5NzZlNmFYTQ?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости",
-   "text": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VPeUdab1VfQ19UM3NQZUhnSFI0TGQtMEowbEZPUG02a2pRNnNFWkp6UUstTVVuNmZCNjE5NGx5VGdFQnlzbjRZMzJNLXZqSHpDSkFyRjZQV1ZtZ0ZLTkpmVGpITnpwVkgtdXNVZkV4UlNUSmhNb3ZJRFJDOGM4dGF1T0Vwbl9hRmI1cTRiU1lqVV9FcWVjVVRHcUdrdUk?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
@@ -355,17 +333,6 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
-   "title": "В Асбесте ликвидировали аварию на водопроводе",
-   "text": "В Асбесте ликвидировали аварию на водопроводе    Областная газета | Свердловская область",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DT05FLU93WFFYQVJFSTZvMC1HY3V3WjQxMTZ2TmtDc1BEbnZRd25yNkQ5OEs3UnhEUG0yZURtU1F0cWU3cDJfMXRONExzZ2VzaXNR?oc=5",
-   "date": "2026-12-31T15:25:54+05:00",
-   "lat": 57.0141,
-   "lng": 61.4659,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "В Свердловской области за сутки в 161 ДТП погибли два человека",
    "text": "В Свердловской области за сутки в 161 ДТП погибли два человека    Newsroom24",
@@ -429,17 +396,6 @@
    "lat": 57.7737,
    "lng": 62.0755,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "Красный Крест выдаст продуктовые ваучеры пенсионерам Дудинки после коммунальной аварии",
-   "text": "Красный Крест выдаст продуктовые ваучеры пенсионерам Дудинки после коммунальной аварии    ФедералПресс",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12LW11b1NrYXhGUjVfQmNJLXdsNWhla0M3Q0M0NkFpMGI3aWdsZUF0aTFuTjVsSlBBbi1MVjNZcURKVUc4ejNXUFhucmEtYzJTdVd3ZzFB?oc=5",
-   "date": "2026-12-31T11:37:00+05:00",
-   "lat": 59.3203,
-   "lng": 60.2899,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -542,17 +498,6 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
-   "title": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом",
-   "text": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YVDB6d05YNXBsdVZsUGRPRFY4dGxzeXItMl9mTHFWcE5hVHF5aHA4NlB2WEpQcGNzYmk3ajdoWWNSaFYzZnF2VTNoVExiSzZmMjBLejZ3QW1VU2dEalpKZ1NyVGkyTElEX1hQQWZWU2U4VWxo?oc=5",
-   "date": "2026-12-30T22:37:29+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "дтп",
-   "district": null
-  },
-  {
    "source": "Google:Тревоги",
    "title": "Режим БПЛА в Краснодаре и районах Кубани 30 декабря",
    "text": "Режим БПЛА в Краснодаре и районах Кубани 30 декабря    BFM Кубань",
@@ -652,17 +597,6 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
-   "title": "В Каменске-Уральском 30 декабря и 5 января пройдут отключения света и воды",
-   "text": "В Каменске-Уральском 30 декабря и 5 января пройдут отключения света и воды    КУ66",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmZ2WWx6NVV0YUkyVHNmbVBLeUQ5S3FVX3VHTERKQl8yaE5PdDRQTlJiQ2lCb0J2b3VfVC1pN0ZsNS0xLUU3Y3U5TVhYMl9Lc2I0MWlOalg3cDhzTUFrampiXzFMTEdMU01zOXVRMEtwV3d3NVlWT2JCcmd1YmxOR2tWTzlUZV8za3ZWUVRUNVlsZW9YMGFGUF9UUnRYY0F3T1E?oc=5",
-   "date": "2026-12-30T09:02:51+05:00",
-   "lat": 56.415,
-   "lng": 60.773,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "Отбросило прямо на пешехода! Появилось видео момента аварии с двумя BMW в Екатеринбурге",
    "text": "Отбросило прямо на пешехода! Появилось видео момента аварии с двумя BMW в Екатеринбурге    Е1.ру",
@@ -670,17 +604,6 @@
    "date": "2026-12-30T08:05:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "Плановое отключение электроэнергии 30 декабря",
-   "text": "Плановое отключение электроэнергии 30 декабря    Красноуфимск Онлайн",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPQTBmWjR4VzdUQVNFSkFhREx5ZDNjdUFjUGtZV01jOTAta2ltQWY3Zl9Vb2VUaHA0ZDEwek1Wc252bmlwZUVtVjhrV0N6WnFoYnRLVmhWOWRhT3FQOV9PenF6MzFJUUFZYlJ6dHJIdUpQQVBqR0xtc0R6c0tXRDQtd1ZOdXJzSmZTX3ozWkM0eDE4VUNadHZmQ3lYazFJOExBU3ZFRG9aenlkQm1reHNaYnRNRWNSZ1psNVhzYmNRcFhLQ1p5aDlaODM0NjM4SFlCbzY0YXdsVkNKajVReURmWlIzYVpHOVdSYWVFMTh1MTFHSENpcFQ2NWJCV0lLeEFaa1FyUnB0TjI4SlR1c3J6cFpvNGdQQ080RVA3QmdfZGNGeG5sQ2xybGJ1S3NuczY1SHpkRDBYMmM2bXM5eHpGNDJyMlJPby1iUjh4OQ?oc=5",
-   "date": "2026-12-30T05:04:00+05:00",
-   "lat": 56.6181,
-   "lng": 57.7713,
    "cat": "аварии",
    "district": null
   },
@@ -726,28 +649,6 @@
    "lat": 57.6597,
    "lng": 59.6535,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности",
-   "text": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности    URA.RU",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YbWwyTzZNQmRtUk9OVjNaLU51SXZjSlZYejNqc2ZBWExLSlk4NEJWejJKdnA3WW0yUkFfUXE2MFVidFJ6ZzJv?oc=5",
-   "date": "2026-12-29T20:04:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "Беременная уралочка разбилась в аварии на федеральной трассе: её легковушка врезалась в грузовик",
-   "text": "Беременная уралочка разбилась в аварии на федеральной трассе: её легковушка врезалась в грузовик    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40cmdscE9FNGExY3dlOUNtM24yaUxMdmlZN3p0M1hzN1UzWk1PTWEyOVlyaDlkMmlSbFdQRk5oc1ZYcHJ3RXUzNjhwOTRGQk1CSDI1VGJRb3EyQ2tUU0Y5RUVhVQ?oc=5",
-   "date": "2026-12-29T18:06:13+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -850,17 +751,6 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
-   "title": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса",
-   "text": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса    КУ66",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcktNbUdMcmdzcjZ2OG9IaDBncEhfRENobDdwT0NWRzJTQVNNSkRURjRZZFhPYXFLTEdvY3ZLY2loWVQtZEFHTHRfN0p1NmVUMmIxcDhzNTFLaUl5YXF2OTk0QWV5djQyMmROdkl0WFRMS0h5NnFFcVFjbXVtQjRMU2gxZm1lLVZfTmliMnhtVXc?oc=5",
-   "date": "2026-12-29T11:13:13+05:00",
-   "lat": 56.415,
-   "lng": 60.773,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:Криминал",
    "title": "В Стерлитамаке мошенники представились сотрудниками пенсионного фонда",
    "text": "В Стерлитамаке мошенники представились сотрудниками пенсионного фонда    Молодёжная газета",
@@ -938,17 +828,6 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
-   "title": "Красный Крест расширил помощь пострадавшим от коммунальной аварии жителям Дудинки",
-   "text": "Красный Крест расширил помощь пострадавшим от коммунальной аварии жителям Дудинки    ФедералПресс",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9keHNFMlBZbG5JdkFaLWRBRUVCOUROcXNlZjZ6Y1NlNzlkblZnWm81UjRBVW1FVjNSMk1yaUktck5TLXZYWkhuamF1MVJZQ2FFVF9ZYjhR?oc=5",
-   "date": "2026-12-28T21:11:00+05:00",
-   "lat": 59.3203,
-   "lng": 60.2899,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:Криминал",
    "title": "«Газпромбанк» обязали вернуть клиенту 7,9 млн рублей, украденные мошенниками",
    "text": "«Газпромбанк» обязали вернуть клиенту 7,9 млн рублей, украденные мошенниками    Дзен",
@@ -1023,6 +902,28 @@
    "lat": 56.13945,
    "lng": 62.96875,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Суд обязал банк вернуть екатеринбуржцу украденные мошенниками миллионы",
+   "text": "Суд обязал банк вернуть екатеринбуржцу украденные мошенниками миллионы    Европейско-Азиатские Новости",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaDktd2FMOVZ1UTRjdDdOTVpid1pzVWRjNUhBbTM1R2tKMUVrcHl3YUU2dDk2TUdROWxNd2hlbTcwcFJJZXZCRjVWTHpXYVp4aHZ5ZTZVanRkZFNPQzdLMEhoWXBwVGFPdnFiZHFaSFBuZV9FSkNTeEt4Z0hhQ183dVN2SnNZTTQySWJyV2l2cjhXZHZFa2xkR0xkQ0k5VVNwRGtPeS1sclFYV2RBWTZJSVRRc0tMMHdPeGhr?oc=5",
+   "date": "2026-12-28T14:39:29+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Прапорщик свердловского УФСИН рассказал о пожаре, в котором погибла его семья",
+   "text": "Прапорщик свердловского УФСИН рассказал о пожаре, в котором погибла его семья    Европейско-Азиатские Новости",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVJvUm9UT3d1WEtrbEVTOF8zZ2N4eFVmWmd0MVJGMklZcVBUM0RKT3pqamY4OTNBZDdGSGtKLVY5Vzk2LWpKWGRqa09XSDBLS0ZoR3QyYzUxa3oyRGl4V1JiNmd4eksyQnlQbUtsbkFkVWRBNi1CbDN5Y2VaRzROVklFTmxpak1Yd3BoTTlqWVNRX0I2dG1ZeUI1UVdpWTZZYk5vam1SajFNVXRWZ3JPMENwR3MxSHVMWWxWcEtSSjZ3c3M?oc=5",
+   "date": "2026-12-28T13:55:35+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -1232,17 +1133,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "Под видом газовиков и соцработников: на Среднем Урале мошенники обкрадывают пенсионеров",
-   "text": "Под видом газовиков и соцработников: на Среднем Урале мошенники обкрадывают пенсионеров    Урал24",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWw2Sm9KUHZ2bzhNSTQyWTU3eVlSVGVvNzNWSjhEX3JnblZQbmVCeHFfdXpfRm9VRnl1QXNiY0xIRVIzSlc4b2FUaHc1MXZURmdfc3RqaERqc3Flcm5RS0g5b3lQUmw4VW9FMmQ4N3lHdlIySVF6SzNkODlFeUpNd1lFYWdhbDFNY2d6TTRtSzFQVW5qTmhxNkZPem1hSVZEcTBQREdxREVHU1hjV0ZIa1A0WQ?oc=5",
-   "date": "2026-12-26T18:16:38+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
-   "cat": "криминал",
    "district": null
   }
  ]
