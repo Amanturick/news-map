@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-02T15:07:39.055631+00:00",
- "count": 115,
+ "updated": "2027-01-02T16:00:07.160225+00:00",
+ "count": 114,
  "events": [
+  {
+   "source": "Google:ДТП",
+   "title": "Главное за день в Екатеринбурге 2 января: 53 ДТП и рейсы в Дубай вылетят позже",
+   "text": "Главное за день в Екатеринбурге 2 января: 53 ДТП и рейсы в Дубай вылетят позже    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94RnVMdkhpckN4VXVUZ1VUOHdYZGYzWGV6UlhVdG9TbGl3ZUd1MW5EZzdvc1drZmlwWjZLbFhiVUtseEZ3aUtDRVp5NmVPOHJxYmtlZXJndldBRUY0SENiemNuOEh4WmZySS1zLXNxYUo?oc=5",
+   "date": "2027-01-02T20:07:11+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
   {
    "source": "Google:ДТП",
    "title": "Госавтоинспекция зарегистрировала 53 ДТП в Свердловской области за сутки",
@@ -10,6 +21,17 @@
    "date": "2027-01-02T19:10:35+05:00",
    "lat": 56.1958,
    "lng": 58.3484,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Один человек погиб и шестеро пострадали в массовом ДТП под Нижним Тагилом | ОТВ - Новости",
+   "text": "Один человек погиб и шестеро пострадали в массовом ДТП под Нижним Тагилом | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0tJQjV4RFVkaTlacnBkX19MTmpuc19DZFpzRU5uWldtVlF6VWlsVFNKVEJKYU9PMUVZVXpScndlQ2UzNWpVNEI1QVdkYVAwQU55ZEhzZkMwOTFpRHp3eGpKU21oMWRSR3psTVl3dHl1RlNfSGt1Nnk2bkFaNmp2OUE0ZXFKaDd2MjVwSUE5YmEzc3VYQzNfWGoycGFnYW5EanJRMDZIbw?oc=5",
+   "date": "2027-01-02T18:59:37+05:00",
+   "lat": 57.91,
+   "lng": 59.982,
    "cat": "дтп",
    "district": null
   },
@@ -443,17 +465,6 @@
    "district": null
   },
   {
-   "source": "Google:Криминал",
-   "title": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты",
-   "text": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты    Реальный Тагил",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDNELUNTQXRMME02YWFjbkdjc1FmSjVUcWZCOUlEcEthM3lNbUgzWjRROXdIYWdjVGg4Uk9IX0FNSlMzT0hyMUFGVE1JeEtFZ3VlQnYza280V3AtY1dyRlNseldnS1dWODk4YlZuMWlwTWRvLWRKYnY2czhDaW5qSFdJRlplVk5ZTEhPdGstRWQ3Y1ZvaHVfd01pSk1JMkdya0kyaU9nSHVHclJGcXEtQVM3dXBSbUZOVWhJTGFIZFUwWGlvT1pzUTFCYnB4N3lZLXB4bVJOLW5aNk5GSHc?oc=5",
-   "date": "2026-12-31T12:27:38+05:00",
-   "lat": 57.91,
-   "lng": 59.982,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "Google:Аварии",
    "title": "Красный Крест выдаст продуктовые ваучеры пенсионерам Дудинки после коммунальной аварии",
    "text": "Красный Крест выдаст продуктовые ваучеры пенсионерам Дудинки после коммунальной аварии    ФедералПресс",
@@ -861,7 +872,7 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
+   "source": "Google:Аварии",
    "title": "СК расследует дело о прорыве трубы в квартире на Рощинской в Екатеринбурге",
    "text": "СК расследует дело о прорыве трубы в квартире на Рощинской в Екатеринбурге    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zX2xQZWpPN19IcWhKeWdUam96WFRwbnNMc3VVU2NxdDVrWUo0Rkp0QmdONkZtZV84djBEV0V1VUlQQk5pSzhGMEFCZkRaNHljUklwaUt5YXBMX3Y2UG9EUlJ3VzdQbE1PMkFERC1ic0E?oc=5",
@@ -1103,6 +1114,17 @@
    "district": null
   },
   {
+   "source": "Google:Криминал",
+   "title": "Курьера мошенников приговорили к четырем годам за попытку забрать монеты на 166 млн рублей",
+   "text": "Курьера мошенников приговорили к четырем годам за попытку забрать монеты на 166 млн рублей    ГИПОРТ",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaU1HWU1hOTdzTEZsbGJOZEFJR2lLZFVlZENMaGxxbDNwYzhrLVdHc1VSMFBMNERfME5ZT2tpMmFEQTZqTmV5QVVUcmYxZmpua2dXSlNMR2JvczI0aG5FVmVudDQ0eXNGZ2FORE5TbWNzNEhvOXZ3X1EwU1VHc0RLczAxNk9DckxpNjNmcF80OTNKNS1LdXRsMERmNk54aU42ZE5RaFpJYnFfa0V4UGcycjFVdHRBSWNCT3BQNTk4U0taZmlIT3c?oc=5",
+   "date": "2026-12-28T08:58:47+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "криминал",
+   "district": null
+  },
+  {
    "source": "Google:Пожары",
    "title": "В Екатеринбурге полсотни человек эвакуировали из девятиэтажки из-за пожара",
    "text": "В Екатеринбурге полсотни человек эвакуировали из девятиэтажки из-за пожара    Европейско-Азиатские Новости",
@@ -1133,17 +1155,6 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Массовое ДТП произошло в субботу на Серовском тракте",
-   "text": "Массовое ДТП произошло в субботу на Серовском тракте    nyagan.life",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzZCaFM1eklITnBhcEEwRWtkdU5qV3NXd0hKN2Q1Q3hLc3lBdE1UNXlSd2pRUUtFZDZOTXdhSHhoXzhnb1VKeHNRaTJIR3JjNlBTVmwwRVJPaGxWOTlyWUtMVkJ3MWpBN20yUjRUNjZkTXpXSE9Sa045UXg0M2d0TVhNSWJJSUNqbGc?oc=5",
-   "date": "2026-12-27T21:24:00+05:00",
-   "lat": 56.4118,
-   "lng": 60.903,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -1213,17 +1224,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Восемь домов на Уктусе в Екатеринбурге остались без света и отопления",
-   "text": "Восемь домов на Уктусе в Екатеринбурге остались без света и отопления    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYanNiME02aXVZMVFFam9MQ3dDdGZWeHdUbUtBWkg3Z1VkVGN1NjFzcURhOEtFQVp5NHo3Nm0wXzdZdlFHMnJzUmd4c2RzQVNxY3NqZWo3M2x5el9TVG9udW1KVDVBTV9fRGZjQWhSdkU?oc=5",
-   "date": "2026-12-27T09:34:05+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "аварии",
-   "district": null
-  },
-  {
    "source": "Google:Тревоги",
    "title": "Ракетная опасность объявлена в Тульской, Калужской и Орловской областях",
    "text": "Ракетная опасность объявлена в Тульской, Калужской и Орловской областях    prospect.com.ru",
@@ -1251,17 +1251,6 @@
    "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
    "date": "2026-12-27T01:47:42+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП",
-   "text": "Главное за день в Екатеринбурге 26 декабря: скорая попала в ДТП    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LLVh3Z0d3djhCM3ZNZ3BMYzZKVlF0Ny1KMk53eEVmVnV6TEpkNUJnLUJpYUJYUllfblQ0WVZzX0swZllTem05Y1hxUU1xaU1Zb3JfejZ6YWhTcHRUSjk4TElNX21LRkFEbENHSEhyOE0?oc=5",
-   "date": "2026-12-26T20:10:58+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
