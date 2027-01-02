@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T23:03:40.186532+00:00",
- "count": 118,
+ "updated": "2027-01-02T00:00:23.807527+00:00",
+ "count": 115,
  "events": [
   {
    "source": "Google:ДТП",
@@ -44,17 +44,6 @@
    "lat": 56.8205,
    "lng": 62.809,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате",
-   "text": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате    Невский городовой",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6TGVsZmNBRVVIdHdBdWtWZnBPdmJfNTVJMXpHTFlmM2FvM09ZdkFqSVZYdmYyYjRLWEhXd29GQXFoVEFDMUNPTk5iRXgwd1BFUWEw?oc=5",
-   "date": "2027-01-01T17:11:15+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -114,6 +103,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости",
+   "text": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnlfUkpqbHhJVG5fYWNHbVoyU3lRdWhYMjlyQ0g3S1l2RUtZcTNneTJ2RGdnbDJVTUtxV3lqVGNLbVliNEQ5d0UtUzVDMjBqdnFkcm1oU2QyT3V2X3Bud04xNWNRMEM2Y2QzSFVvcGM1dWY5S0xiZFNhWTNfNURQMk5HUERBM3ZBRjdwMUttRQ?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.13945,
+   "lng": 62.96875,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости",
    "text": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnlXRFhDQ3BSY0p5a3pwSUlpYVlDN01jdjRjNl9Nd1FIcDdYZUhrZkJqNWtVdXZyWnZWZHp1NGFkYnFyYXVEZ0FFRV9oZExFNlItREN1VjdJRTkzTlNOYndtUy04Y3pjTzI0SXlDMkpWbU15X2pWckpGTThBMjN3cFBSalFmSWtZUHR5MEdYdElDbWVGM3hxbGl3?oc=5",
@@ -131,28 +131,6 @@
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 57.24945,
    "lng": 60.34375,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Мотосообщество требует расследования ДТП, в котором пострадала мотоциклистка | ОТВ - Новости",
-   "text": "Мотосообщество требует расследования ДТП, в котором пострадала мотоциклистка | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWVBSnlZejdPRm5PNC1JVDNiY21YdWtNZkJSTUpVTFQ4R0JsV08zZ3Fab3NKVXRGZGVLX002N3ZwQWZ3WWsxZmdLa3JybVJfUjVZTlpmT2prR2YtRW1iSDh1NXNXSG5LYVdkMmlkNDZfVExZSVJ1cmZOdHVSSlpvM1RGM0d1cC02Y2NHT0JtejlScExQNS0xeENEUEdTRnNmR0h5UkJlOF9Ea0k?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 58.7823,
-   "lng": 61.8669,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
-   "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
@@ -311,17 +289,6 @@
    "district": null
   },
   {
-   "source": "Google:Криминал",
-   "title": "В Каменске-Уральском после кражи денег, сигарет и алкоголя из магазина задержали двух подростков",
-   "text": "В Каменске-Уральском после кражи денег, сигарет и алкоголя из магазина задержали двух подростков    КУ66",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2JDNnQyTkxHTGliQ0xTMG5Wa2M4X3QwQUNqSExaV3pBb3pGbWJGR2hyU2x5eHZmNzQ5Sm1mbGtXOUYyM1NHdUJDbWpHNFVSTUdwR1BsRVlTb1ppVnllWllndlN1VlFrSFZzc0Rib2N5MHRqU1RaOUZGSzlLSng1bzhhMmpJaEFYNjF6SmtGRnA4b0NNb3BFU1c3UUhuc0J0dFNZaHd4alJXTmxubFJBQnRoOFpIZkZLc1JV?oc=5",
-   "date": "2026-12-31T17:28:35+05:00",
-   "lat": 56.415,
-   "lng": 60.773,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "Google:Аварии",
    "title": "В Асбесте ликвидировали аварию на водопроводе",
    "text": "В Асбесте ликвидировали аварию на водопроводе    Областная газета | Свердловская область",
@@ -465,6 +432,17 @@
    "district": null
   },
   {
+   "source": "Google:ДТП",
+   "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
+   "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
+   "date": "2026-12-31T09:44:21+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
    "source": "Google:Пожары",
    "title": "Антитеррористическая комиссия области предупредила о мошенниках с подарками",
    "text": "Антитеррористическая комиссия области предупредила о мошенниках с подарками    Newsroom24",
@@ -484,17 +462,6 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "В Краснодарском крае объявлена ракетная опасность",
-   "text": "В Краснодарском крае объявлена ракетная опасность    BFM Кубань",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43SGVaZjM0bjhZLVJPNTBrQ0NKWl94Y3BTQVBLVzNSRC14QVQyUU5neEtRZk9WR1N0N2FvajJQaW5OZ1RhWmc?oc=5",
-   "date": "2026-12-31T00:16:27+05:00",
-   "lat": 56.2184,
-   "lng": 62.048,
-   "cat": "тревога",
    "district": null
   },
   {
@@ -704,6 +671,17 @@
    "lat": 57.91,
    "lng": 59.982,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру",
+   "text": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру    Е1.ру",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NZ3cydGh0dUdIVjg1YWcxaUpLLXBLR0RUczVvU3RZYzRDYWlqbkN6Y1MyMG1vM1RRSmNnNFhKZmcxTU9JT3FWY3Q0M2FFM3pOYzJEYzhTUmlaMm9tdjFCS3h3?oc=5",
+   "date": "2026-12-29T14:22:43+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -1037,6 +1015,17 @@
    "district": null
   },
   {
+   "source": "Google:Аварии",
+   "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
+   "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3k1VlFMVG5SVHBiSGxrWDhVRHpHc2YwZE9DSG10WkJhM3dPQjNkYTVackNGa0x5TklZSlJ1T3JJTnRvV0FGN0x3dGJ5OG9kMEVwVUlZRHNNMGJiTWl0ZVoycWR3emdjMVEwTzhLdF9Tdi03TmNEQ2ViZjFLWkdUbEw0QUc0S2NfLU5mbE4xcG03MFNwcS1yTWVPck1MMDVKNTN2d1AyV0hHSmNmSVlzZGFBcndZa0VqckRXbkZvY2VaM3JfeTZxdm5DUnY0cnhuR25R0gHYAUFVX3lxTFBsRHFIb0JJY0ZrUnBtSkI0ZkRlX2lMaFZka2luM2JWaXBYNzJfaTBXRFNiVDRaREU2YlJnQ3MzS24zeV9ONXdPbUh1b09vZDhTelJ2My1RRXRKaTBCSjg4UG9jdkJOdEhMNmRORE8yanVZRnREcGxYMVNnUW10WUhqVXJqeUhHVjJWanFkd01GSy1SOXgzQmRnTXFwbXhVRWliUUhkY3l6ZkMySkg2YjI0bU1aSEhwel9oeFVLQXRpa1VabzhPYWROUENIMW9Va3pmZ3dqQm05Vw?oc=5",
+   "date": "2026-12-27T14:18:39+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "аварии",
+   "district": null
+  },
+  {
    "source": "Google:ДТП",
    "title": "В Екатеринбурге выясняют обстоятельства ДТП с грузовиком на ЕКАД вечером 26 декабря",
    "text": "В Екатеринбурге выясняют обстоятельства ДТП с грузовиком на ЕКАД вечером 26 декабря    ural24.com",
@@ -1067,17 +1056,6 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "2 ДТП на Объездной: шесть участников | ОТВ - Новости",
-   "text": "2 ДТП на Объездной: шесть участников | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sS01BbVEta0VvYjFHVl9KbHc3V0h1OEtkdGIxTUszdU1zcTdkVVpzUy13UHdIa0RVUEN5OTBOWlJGMm00SWZhYk9HYmxSRmVvLXpkRDM5N21GbzYxazZ1c2tpZDhpbVYwb282Rktqcw?oc=5",
-   "date": "2026-12-27T11:00:00+05:00",
-   "lat": 56.84,
-   "lng": 60.72,
-   "cat": "дтп",
    "district": null
   },
   {
@@ -1254,17 +1232,6 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости",
-   "text": "Уголовное дело возбудили после ДТП с мотоциклисткой в Екатеринбурге | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUd0OGpodk5VR2I4c2NrcWhqd0doQXJYdDJJcF90YmpyT0N0c3pKWHV0RzRyX3hUOG8wV2x1blZkYkhncjRyUkNhbmtoa1VUU3RJY1Q0aDB0ZXoxd3BfQ3FRWHJ3NUFJUF8yZTNweXFOS2JsLWV6cVRINzJsbGY5ZEtCOFYwaW5iVy1YZEItWW15WXVjQkhCT0ZDdw?oc=5",
-   "date": "2026-12-26T11:00:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
    "district": null
   },
   {
