@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T11:58:59.932466+00:00",
- "count": 116,
+ "updated": "2027-01-02T12:44:47.548174+00:00",
+ "count": 113,
  "events": [
   {
    "source": "Google:Пожары",
@@ -91,17 +91,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Пожар вспыхнул в отеле Хургады при запуске фейерверков",
-   "text": "Пожар вспыхнул в отеле Хургады при запуске фейерверков    prospect.com.ru",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFVLYVpwbzBnWVBTR3FQWUpwNXk4Q2h5X0RPYjY4N0FGcG82ai1DR1lTdUc1aTU2a0JWYkNsZDlqXzFYd2Y3UjJNSEt4SmhBY3JaR0tTRUJNUkQtdTFYcUtXQm9zUEZjYU9JVzFMaGxnbkVfeHlGaEJ2eUg4czA3MFpyclRlQ3c5NUtMZ3BhelBiYnNJRUplTlZwVGU?oc=5",
-   "date": "2027-01-02T03:43:29+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "Пожары и ДТП в Свердловской области: один погибший и десятки спасенных",
    "text": "Пожары и ДТП в Свердловской области: один погибший и десятки спасенных    GOVP.info",
@@ -143,28 +132,6 @@
    "lat": 56.8205,
    "lng": 62.809,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате",
-   "text": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате    Невский городовой",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6TGVsZmNBRVVIdHdBdWtWZnBPdmJfNTVJMXpHTFlmM2FvM09ZdkFqSVZYdmYyYjRLWEhXd29GQXFoVEFDMUNPTk5iRXgwd1BFUWEw?oc=5",
-   "date": "2027-01-01T17:11:15+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "URA.RU",
-   "title": "Пригород Владивостока остался без электричества в первый день года",
-   "text": "Жители пригорода Владивостока столкнулись с аварийным отключением электричества 1 января.",
-   "url": "https://ura.news/news/1053158119",
-   "date": "2027-01-01T16:04:58+05:00",
-   "lat": 58.3408,
-   "lng": 60.8161,
-   "cat": "аварии",
    "district": null
   },
   {
@@ -271,6 +238,17 @@
    "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
    "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21SRFpRNGQwRUJSMXlzSm9wZGt6czhRcWJHUUtTbHBTb2ctTjdwVzlTQUo1aHNXMTRqU3BVcDVFVWFpa2lManVpZ0gtY3ZnOU11Y1Jjd1M4cGRCMVlFMUhacTdsYkl6VDdCd19fR0NNbU9adGZaeXhWdXgxcHFXSElZOGQxQ2c5NzZlNmFYTQ?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости",
+   "text": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VPeUdab1VfQ19UM3NQZUhnSFI0TGQtMEowbEZPUG02a2pRNnNFWkp6UUstTVVuNmZCNjE5NGx5VGdFQnlzbjRZMzJNLXZqSHpDSkFyRjZQV1ZtZ0ZLTkpmVGpITnpwVkgtdXNVZkV4UlNUSmhNb3ZJRFJDOGM4dGF1T0Vwbl9hRmI1cTRiU1lqVV9FcWVjVVRHcUdrdUk?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
@@ -439,6 +417,17 @@
    "date": "2026-12-31T13:34:24+05:00",
    "lat": 56.7277,
    "lng": 63.1341,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "В Ярославской области в пожаре пострадал подросток",
+   "text": "В Ярославской области в пожаре пострадал подросток    76.ru",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMk41dlNnc3R4Z0JGYTM2bjdEdHlibVNqd29GWnRFSTFTRmw4SU1uTkdnM2lhekpFZ2M2SHA4azNucVZXOUtYYmNyTVA4eU5tYkVaQjc3ek5TTzhfeXhyX3FOLW1TMUJTSlE?oc=5",
+   "date": "2026-12-31T13:17:01+05:00",
+   "lat": 57.7737,
+   "lng": 62.0755,
    "cat": "пожар",
    "district": null
   },
@@ -972,17 +961,6 @@
   },
   {
    "source": "Google:Криминал",
-   "title": "Источник: мошенники выманили у Джека Родуолда два миллиона рублей",
-   "text": "Источник: мошенники выманили у Джека Родуолда два миллиона рублей    Allhockey.ru",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVRyZHNja192cWJtbGsybUJUTVRGOGtSYnd1RGpqN2tiSlBvUVRjbUhNMVNCZTlSSTNRNGZrVFhLamxkVEp5dURjRjZIMGI5Znd2cTFpNXV2bmJUS0xnSmJBSmcwSzBxNVAzOWJLR1hUYm1MSkpYRVRVaXRmd09ya3NCLW94cGF0V3VLc3lxci1MTUxQRmprREw0SDBJWkdTZGpiM1BuM0vSAacBQVVfeXFMTUhZVHhOeW43YlpvblBJVFV0TEFJR0FzZ19tY0JGeDRlYTNGUXJKSV9MUWpNQmNJd1pYTjBQbUtlSjZ5ZEVPWEFFcnpfSTBoVk1oOUY4REJYVzZqdXZMZmRNYVE4NWN1LXNvcEp3RWdpNjhCMTg1cUFtdlBhZ2NqemlfN19nUlkycEFQYS1qNElwdVR1NXhVYUViQXdFOHVROUNtQUhfRTg?oc=5",
-   "date": "2026-12-28T18:03:00+05:00",
-   "lat": 56.9099,
-   "lng": 63.8477,
-   "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
    "title": "Ложные документы, видеосвязь, пароль: мошенники выманили у свердловского пенсионера миллион рублей",
    "text": "Ложные документы, видеосвязь, пароль: мошенники выманили у свердловского пенсионера миллион рублей    Областная газета | Свердловская область",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81RWpWMkJhWEx3UVpKM1NpMU50eFBDS3lNNUR5cGFFc2wwdzJWTFd2QXBTRFU5UlZaaGlyZjhoQ1d5ME1TekVyN0hvY3czYkN0M0dv?oc=5",
@@ -1081,7 +1059,7 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
+   "source": "Google:Пожары",
    "title": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек",
    "text": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWU3QtNnJYNFQ3aFpIWmVqTk95N2JYYzlEZXJ1d1NsQzJjdGpVRXVERGF4Ymt2NEpReDlmZXByT0N6dlZBbTkxVF9JajlFVXpoLUpJbHg0RlFJekVFc3dWWjBCTkYzYUxEb2t5NXJ0WVRsVjNq?oc=5",
@@ -1265,17 +1243,6 @@
    "lat": 57.6597,
    "lng": 59.6535,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления",
-   "text": "Из-за коммунальной аварии в Верхней Салде десятки домов остались без отопления    Правда УрФО",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYU5ScDNMdDVkRG9waXRsMTFCTjVFejJ5aUw3VXpnV0t4Tlg0bzM5LXhLblZNdEFDb2N5ZTVISmhja00xN2diYW51azlWTVllWlpXdEdDSHdoR3paWkZpbGRtSG44SEY4Rktncm9rSko1eG00b2hCV0ZZeHBLT3ZGWTladmV3N2hjdkFISC1fcWFRYkVuWmVPamhBWG5HN2dSRWg0?oc=5",
-   "date": "2026-12-26T17:32:29+05:00",
-   "lat": 56.905,
-   "lng": 59.945,
-   "cat": "аварии",
    "district": null
   }
  ]
