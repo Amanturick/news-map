@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T17:28:27.515778+00:00",
- "count": 117,
+ "updated": "2027-01-02T18:01:00.924881+00:00",
+ "count": 110,
  "events": [
   {
    "source": "Google:ДТП",
@@ -9,19 +9,19 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94RnVMdkhpckN4VXVUZ1VUOHdYZGYzWGV6UlhVdG9TbGl3ZUd1MW5EZzdvc1drZmlwWjZLbFhiVUtseEZ3aUtDRVp5NmVPOHJxYmtlZXJndldBRUY0SENiemNuOEh4WmZySS1zLXNxYUo?oc=5",
    "date": "2027-01-02T20:07:11+05:00",
    "cat": "дтп",
-   "lat": 56.6789487,
-   "lng": 60.4648024,
+   "lat": 56.9039806,
+   "lng": 60.446397,
    "district": null,
    "location_type": "address",
    "accuracy": "exact",
    "location_name": "Екатеринбург 2",
    "coordinates": [
-    60.4648,
-    56.67895
+    60.4464,
+    56.90398
    ]
   },
   {
-   "source": "Google:Аварии",
+   "source": "Google:ДТП",
    "title": "Ревда скорбит: горожане собрали мемориал на месте ДТП, где погибли дети | ОТВ - Новости",
    "text": "Ревда скорбит: горожане собрали мемориал на месте ДТП, где погибли дети | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0dKbmpfTDhkUlY1LXVvUnBwTjc5SzF5a1VHeDkxSDI2QUxwYXE5R0xKZzBzS2VoZVQwbU1TYVBVWjNMYVhfSElZMW9rSTZ5UU5ER2J6QVlkUm1oaTc0VFlWMGg2dWJJNU14OWtSaERXVnFBYmxTdFJWSWtScVhycGVmNWk0WG8wNFAyRUdoVmtWdw?oc=5",
@@ -229,24 +229,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Пожары и ДТП в Свердловской области: один погибший и десятки спасенных",
-   "text": "Пожары и ДТП в Свердловской области: один погибший и десятки спасенных    GOVP.info",
-   "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9WcWFTWnVpemNHUUlsVUkzZ0tWNmJ5RDFPV3ZYV2FoUDBzYTFod3dORDA2T3Q0eGphSV9nbw?oc=5",
-   "date": "2027-01-01T22:03:40+05:00",
-   "cat": "пожар",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "district": null,
-   "location_type": "settlement",
-   "accuracy": "approximate",
-   "location_name": "свердловск",
-   "coordinates": [
-    58.3484,
-    56.1958
-   ]
-  },
-  {
-   "source": "Google:ДТП",
    "title": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку",
    "text": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку    Новости Ульяновска. Смотреть онлайн",
    "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPWEtaWkFNUVZlTERQYnlvRWplb0RPcHV5cDlIeVVRblJDMDFoM3dRaUlvdk12bUg2V3BFZS1fempQRHRNWTF3T3ZRTmVNbGpRT19qN2gybExzU2RSNWFWTE8ybHl5b19uenlRS2VCNmpYNHl5VDFTSHEyYmh2WGxtR1NST19JdEtZbVd6MzVFSXY4eVNCYjlxOTlwRFU0T2ppX3ZXQkRxWkdXc1ZlNkJmZ0IxQW1GbkZCVWk0M29xVVU3V3NUM1Zldk9vVlFSc25VSC0wdkcwVTc3LVlIZGNVcGxXQzJwZEJBLUtMMUVFd2pLOXNOQ3BydEpRQXJmVDBGNkdQZ1RYTEdHSVFiNzBCQmpGX3A0X1BoM2pyYzhmYUJ3bVhWVnpuNHJ2OVNWbnU2OTlRaWI0em1CVUlQZlliX0dVRUExaU43cjR6YtIB0gJBVV95cUxQSU9NdjJndmNiQjd1bkMzeDBLNzRNOWlsYUE3V2diTlNkUmMtTm85QUs5UVJLYmxVNUZYVnJ1aTJhX3lIUzRzNWJiSnJfQllHUk81RlVjcTlsWnAyMHNfMHc1Y2xEa0kydzVhWXM3VWo5QVRDZFByWUUyMm9MYUhyNGNFZHZlN3FqQmloUkZDcmdGOS1LNUl6WlgteVpReUpVaDU1eHMzU0FabXhyblFrcFk0TjFnTngwbzlRejR1ZXd2V2FDRmI4QXhIdzlHWXZBekI0Nmw5dXZPaFZFWnVfVzc5NGF4OEUwQm5PUEZjdldUVm1qdEktRm5qQ1QwVldjUm0zb2tkTzBwbmRLSDZMUkZpTVdETmFmZ0pUS29VZXRoc1EyZGVjZ2hIUHdTSFc0VHRTY0w3dzRoV2p4QmtUR2hLNnFfd2owUzRfNkFZZTBrZw?oc=5",
@@ -277,24 +259,6 @@
    "accuracy": null,
    "location_name": null,
    "coordinates": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате",
-   "text": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате    Невский городовой",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6TGVsZmNBRVVIdHdBdWtWZnBPdmJfNTVJMXpHTFlmM2FvM09ZdkFqSVZYdmYyYjRLWEhXd29GQXFoVEFDMUNPTk5iRXgwd1BFUWEw?oc=5",
-   "date": "2027-01-01T17:11:15+05:00",
-   "cat": "дтп",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "district": null,
-   "location_type": "settlement",
-   "accuracy": "approximate",
-   "location_name": "екатеринбург",
-   "coordinates": [
-    60.5975,
-    56.8389
-   ]
   },
   {
    "source": "Google:ДТП",
@@ -615,24 +579,6 @@
    ]
   },
   {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки",
-   "text": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Jc3RPNTNvMzk4Nm9KTEx6aUdMWTFrZG5UUmRnbDg2MHJJVFV3b09HQS1JMHNjZEhsWDZsbU1HcEdFR1AxMVgwc05qVTh5THQ4ZHVfZUI2U2pJeXE0UkFWaGo3bEd6V1JhOXFXaWtMbG1fVUot?oc=5",
-   "date": "2026-12-31T23:30:50+05:00",
-   "cat": "криминал",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "district": null,
-   "location_type": "settlement",
-   "accuracy": "approximate",
-   "location_name": "екатеринбург",
-   "coordinates": [
-    60.5975,
-    56.8389
-   ]
-  },
-  {
    "source": "Google:Пожары",
    "title": "Главное за день в Екатеринбурге 31 декабря: пособие и пожар на комбинате",
    "text": "Главное за день в Екатеринбурге 31 декабря: пособие и пожар на комбинате    Newsroom24",
@@ -813,24 +759,6 @@
    ]
   },
   {
-   "source": "Google:Криминал",
-   "title": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты",
-   "text": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты    Реальный Тагил",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDNELUNTQXRMME02YWFjbkdjc1FmSjVUcWZCOUlEcEthM3lNbUgzWjRROXdIYWdjVGg4Uk9IX0FNSlMzT0hyMUFGVE1JeEtFZ3VlQnYza280V3AtY1dyRlNseldnS1dWODk4YlZuMWlwTWRvLWRKYnY2czhDaW5qSFdJRlplVk5ZTEhPdGstRWQ3Y1ZvaHVfd01pSk1JMkdya0kyaU9nSHVHclJGcXEtQVM3dXBSbUZOVWhJTGFIZFUwWGlvT1pzUTFCYnB4N3lZLXB4bVJOLW5aNk5GSHc?oc=5",
-   "date": "2026-12-31T12:27:38+05:00",
-   "lat": 57.91,
-   "lng": 59.982,
-   "cat": "криминал",
-   "district": null,
-   "location_type": "settlement",
-   "accuracy": "approximate",
-   "location_name": null,
-   "coordinates": [
-    59.982,
-    57.91
-   ]
-  },
-  {
    "source": "Google:Аварии",
    "title": "Красный Крест выдаст продуктовые ваучеры пенсионерам Дудинки после коммунальной аварии",
    "text": "Красный Крест выдаст продуктовые ваучеры пенсионерам Дудинки после коммунальной аварии    ФедералПресс",
@@ -887,16 +815,16 @@
    "text": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jSWUtMDlKQnBYWFRFaVBQQklZMzVQN2w5NFZCX2dqSHdKQWRjOXRKdEVjTzZmV2loN3AyT1ZDUXpWZEFIRk9PV3NNSzBHOTFqNFNGWWx1c3h0Rmg0NUZ5RjgzNU0tTDB0eS1sV1dmTUQxUWd3?oc=5",
    "date": "2026-12-31T09:48:55+05:00",
-   "lat": 56.99445,
-   "lng": 63.06375,
    "cat": "дтп",
+   "lat": 56.8001,
+   "lng": 59.9087,
    "district": null,
-   "location_type": "road",
+   "location_type": "settlement",
    "accuracy": "approximate",
-   "location_name": null,
+   "location_name": "ревда",
    "coordinates": [
-    63.06375,
-    56.99445
+    59.9087,
+    56.8001
    ]
   },
   {
@@ -946,24 +874,6 @@
    "accuracy": null,
    "location_name": null,
    "coordinates": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру",
-   "text": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lXzRuOXZjSlJvcjhsNEYzREFJSFBNUU1oZzZEUE1DUGpOMk1LdlN2NmpqRURmeUN0eUo5WVBkQUM3clpkT1dkb0g1ZUFaemFGeFJZRVJvY0dTMVZ0V1hsNnB6UQ?oc=5",
-   "date": "2026-12-31T02:36:00+05:00",
-   "cat": "дтп",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "district": null,
-   "location_type": "settlement",
-   "accuracy": "approximate",
-   "location_name": "екатеринбург",
-   "coordinates": [
-    60.5975,
-    56.8389
-   ]
   },
   {
    "source": "Google:Тревоги",
@@ -1354,21 +1264,6 @@
   },
   {
    "source": "Google:Криминал",
-   "title": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению",
-   "text": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NZ3cydGh0dUdIVjg1YWcxaUpLLXBLR0RUczVvU3RZYzRDYWlqbkN6Y1MyMG1vM1RRSmNnNFhKZmcxTU9JT3FWY3Q0M2FFM3pOYzJEYzhTUmlaMm9tdjFCS3h3?oc=5",
-   "date": "2026-12-29T14:22:43+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "криминал",
-   "district": null,
-   "location_type": null,
-   "accuracy": null,
-   "location_name": null,
-   "coordinates": null
-  },
-  {
-   "source": "Google:Криминал",
    "title": "В Миассе задержали мужчину за работу сим-боксов для мошенников",
    "text": "В Миассе задержали мужчину за работу сим-боксов для мошенников    Европейско-Азиатские Новости",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGpRX0VfVm4yWGxzT05TQU5iSWliZUpSNDA3ZGc0UjJiMWJWVHUyWWVTbk9qSXZXV1BiYVNJNWNWYkNWMXVKVGY2bk9wR2xMd2JmU0ZJOHQtZ2pyamp6S2NnMlJwc05KSmtfZ0pPaEtXeUQwS2dreHp1bnFNdnEyUXJCUEFMRTZhWXZLOURFWkt0T0gtekZJZ1FfUXRvMzVCSHMyQU9NdmxyeEowNG1VeWtn?oc=5",
@@ -1486,24 +1381,6 @@
    "accuracy": "district",
    "location_name": "урал",
    "coordinates": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса",
-   "text": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса    КУ66",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcktNbUdMcmdzcjZ2OG9IaDBncEhfRENobDdwT0NWRzJTQVNNSkRURjRZZFhPYXFLTEdvY3ZLY2loWVQtZEFHTHRfN0p1NmVUMmIxcDhzNTFLaUl5YXF2OTk0QWV5djQyMmROdkl0WFRMS0h5NnFFcVFjbXVtQjRMU2gxZm1lLVZfTmliMnhtVXc?oc=5",
-   "date": "2026-12-29T11:13:13+05:00",
-   "cat": "аварии",
-   "lat": 56.415,
-   "lng": 60.773,
-   "district": null,
-   "location_type": "settlement",
-   "accuracy": "approximate",
-   "location_name": "каменск-уральский",
-   "coordinates": [
-    60.773,
-    56.415
-   ]
   },
   {
    "source": "Google:Криминал",
