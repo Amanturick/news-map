@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T18:01:00.924881+00:00",
- "count": 110,
+ "updated": "2027-01-02T18:43:04.523259+00:00",
+ "count": 109,
  "events": [
   {
    "source": "Google:ДТП",
@@ -9,15 +9,15 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94RnVMdkhpckN4VXVUZ1VUOHdYZGYzWGV6UlhVdG9TbGl3ZUd1MW5EZzdvc1drZmlwWjZLbFhiVUtseEZ3aUtDRVp5NmVPOHJxYmtlZXJndldBRUY0SENiemNuOEh4WmZySS1zLXNxYUo?oc=5",
    "date": "2027-01-02T20:07:11+05:00",
    "cat": "дтп",
-   "lat": 56.9039806,
-   "lng": 60.446397,
+   "lat": 56.6789487,
+   "lng": 60.4648024,
    "district": null,
    "location_type": "address",
    "accuracy": "exact",
    "location_name": "Екатеринбург 2",
    "coordinates": [
-    60.4464,
-    56.90398
+    60.4648,
+    56.67895
    ]
   },
   {
@@ -367,24 +367,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости",
-   "text": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenZ4Tk9BbG9MWnpYUmFjMFJMU0xRdWdzQXNUaG1yUzRzejJ3Y01Rdy1hUkJBeS1tSjR1eS1lWU43TjMxWklDRFpHcWRCeFYwbTZCR3NDZ21wQ2NzZzJ2VVZ0Q3lRWklUdkQ1MDdiTUtWWER4bGVQdWtfMzh4VHhOUXdmQjhsdldxNHRRUkN6NA?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "cat": "дтп",
-   "lat": 57.059,
-   "lng": 64.6406,
-   "district": null,
-   "location_type": "settlement",
-   "accuracy": "approximate",
-   "location_name": "тугулым",
-   "coordinates": [
-    64.6406,
-    57.059
-   ]
-  },
-  {
-   "source": "Google:ДТП",
    "title": "Девятилетнего мальчика насмерть сбила машина на глазах у матери в Верхней Салде | ОТВ - Новости",
    "text": "Девятилетнего мальчика насмерть сбила машина на глазах у матери в Верхней Салде | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3JJenhiczNHZEVzZXJSQVpfWlZIT0tGQkpLT05tNENCNVJkYWFhaldLb3JKdVdHV0Z5MVVDeExiWlgtNmVzdjJIUzUxanlYbGd1ZGVrRk9OMXZyeTRTSUp4NTMzaTkwbTFvZ0NDdl90eFhINXpWRkE5RkEzcFdqNVdnTjBUeUlxS2VzM1V0czR4SkV0RzAwWEZDWmY4SUxTX2lEVC16VFdLZw?oc=5",
@@ -399,6 +381,24 @@
    "coordinates": [
     59.945,
     56.905
+   ]
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости",
+   "text": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenZ4Tk9BbG9MWnpYUmFjMFJMU0xRdWdzQXNUaG1yUzRzejJ3Y01Rdy1hUkJBeS1tSjR1eS1lWU43TjMxWklDRFpHcWRCeFYwbTZCR3NDZ21wQ2NzZzJ2VVZ0Q3lRWklUdkQ1MDdiTUtWWER4bGVQdWtfMzh4VHhOUXdmQjhsdldxNHRRUkN6NA?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "cat": "дтп",
+   "lat": 57.059,
+   "lng": 64.6406,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "тугулым",
+   "coordinates": [
+    64.6406,
+    57.059
    ]
   },
   {
@@ -558,24 +558,6 @@
    "coordinates": [
     62.048,
     56.2184
-   ]
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Полиция Екатеринбурга задержала похитителя семилетней девочки",
-   "text": "Полиция Екатеринбурга задержала похитителя семилетней девочки    evening-kazan",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzkwZTJjb0ptLWh4YmtxTXY0NUFfLUloZHRYVkNfUERidFlqWnppQXlRd0VJbEFGV0V0YW84WkltYl83Y3ZfNFNoNWRYbkI3MkhIdnd4cG82STZQcUdmRUFNMkk3VDliWEN5UlR5TlozRldyZGl4WkE0SFN6VWE1dEpSaTRiTWVIeEFlb3E0ako2U2NzRE1nSFJES21pSnQ3eEd1bzBMMWhmYUdtVXJDN25UZUdlUmNmbWfSAboBQVVfeXFMUG85MGUyY29KbS1oeGJrcU12NDVBXy1JaGR0WFZDX1BEYnRZalp6aUF5UXdFSWxBRldFdGFvOFpJbWJfN2N2XzRTaDVkWG5CNzJISHZ3eHBvNkk2UHFHZkVBTTJJN1Q5YlhDeVJUeU5aM0ZXcmRpeFpBNEhTelVhNXRKUmk0Yk1lSHhBZW9xNGpKNlNjc0RNZ0hSREttaUp0N3hHdW8wTDFoZmFHbVVyQzduVGVHZVJjZm1n?oc=5",
-   "date": "2027-01-01T00:30:00+05:00",
-   "cat": "криминал",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "district": null,
-   "location_type": "settlement",
-   "accuracy": "approximate",
-   "location_name": "екатеринбург",
-   "coordinates": [
-    60.5975,
-    56.8389
    ]
   },
   {
@@ -815,16 +797,16 @@
    "text": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jSWUtMDlKQnBYWFRFaVBQQklZMzVQN2w5NFZCX2dqSHdKQWRjOXRKdEVjTzZmV2loN3AyT1ZDUXpWZEFIRk9PV3NNSzBHOTFqNFNGWWx1c3h0Rmg0NUZ5RjgzNU0tTDB0eS1sV1dmTUQxUWd3?oc=5",
    "date": "2026-12-31T09:48:55+05:00",
+   "lat": 56.99445,
+   "lng": 63.06375,
    "cat": "дтп",
-   "lat": 56.8001,
-   "lng": 59.9087,
    "district": null,
-   "location_type": "settlement",
+   "location_type": "road",
    "accuracy": "approximate",
-   "location_name": "ревда",
+   "location_name": null,
    "coordinates": [
-    59.9087,
-    56.8001
+    63.06375,
+    56.99445
    ]
   },
   {
@@ -1049,16 +1031,16 @@
    "text": "ДТП с двумя пострадавшими произошло на ЕКАД    Вечерние ведомости",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRS1kb0t3a3V4VXhkdnNTckxpSmlyTmEyLVJvd1VPTjUyQmlGOVhQM0VOQVhuNTZUcmRzSkQ2SjhsU3YzRVg4QkVCZFRrdnkyUFpSNnNibUhzYTRLLW1Nc3ZETlZDc1Y1UEhtWXRCQktDUXJEQ2NMSHpnai0ta1RsZ3FtODJpZzZWQThwMmFaZWhvTk1vNFVLYzhFbTV5UFF0ZWU40gGoAUFVX3lxTE1reFlxaFRYTmtlUFhPRVJ1Z2ZsakM4Y0lJNi11Z1hJNlNCSkxXaDkyOG5oWVp1QUItM3hpNUp5NmJUNmp3OUxkWms0NXBYTG51U1ZOcloxSWRVVGlSdzFKRENmMC1nRXBPTlVKWnNxSnk5aVhzWDM3UWgtLTRtTHJXN2VPWG5RVVlTc3hwTnZ6Z1YzX0NOZlNWZGF5RTZVWHJsdzR1LU1law?oc=5",
    "date": "2026-12-30T09:38:33+05:00",
+   "lat": 56.91089,
+   "lng": 60.21744,
    "cat": "дтп",
-   "lat": 57.0141,
-   "lng": 61.4659,
    "district": null,
-   "location_type": "settlement",
+   "location_type": "road",
    "accuracy": "approximate",
-   "location_name": "асбест",
+   "location_name": null,
    "coordinates": [
-    61.4659,
-    57.0141
+    60.21744,
+    56.91089
    ]
   },
   {
@@ -1785,15 +1767,15 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2Y1THAzcWl2aXJfVmFDMWQ0UF9nWUt1UE53SUhveTRGS3B4Y3ZGdVI2VlJIZjNGUUtpZ1ZvQk1iZEFpRE0wbTFfNlE4aGdqbWJuTXBnc0hZSWV0aUNna0FZNTQ0SXlBSkwydW84NUc1NnBGTkpHdVN2VTNuZEgxV2phOTFrZmFHeGRIUjlsV2JPMWxoajVZN1lxZ0Q4MnFPY1dqUlRkRDV3UQ?oc=5",
    "date": "2026-12-27T11:31:00+05:00",
    "cat": "аварии",
-   "lat": 56.1958,
-   "lng": 58.3484,
+   "lat": 56.8389,
+   "lng": 60.5975,
    "district": null,
    "location_type": "settlement",
    "accuracy": "approximate",
-   "location_name": "свердловск",
+   "location_name": "екатеринбург",
    "coordinates": [
-    58.3484,
-    56.1958
+    60.5975,
+    56.8389
    ]
   },
   {
