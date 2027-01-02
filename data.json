@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-02T14:30:04.992432+00:00",
- "count": 114,
+ "updated": "2027-01-02T15:07:39.055631+00:00",
+ "count": 115,
  "events": [
+  {
+   "source": "Google:ДТП",
+   "title": "Госавтоинспекция зарегистрировала 53 ДТП в Свердловской области за сутки",
+   "text": "Госавтоинспекция зарегистрировала 53 ДТП в Свердловской области за сутки    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MZ3JZTHZTVlJyRGh5bzdZTzVzb3ZDYTVGMUYxX3JubUVjMDVBcVA5a2wzYzNVTHRwU0JlLW9TLUZoOWI5ZU1vNlEwVlg1Z3FfVDFPdEp3RXFTX1BJcWRBc3Roc1gxY3BJOGNyYzVPUTAtMkpJ?oc=5",
+   "date": "2027-01-02T19:10:35+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "дтп",
+   "district": null
+  },
   {
    "source": "Google:Пожары",
    "title": "МЧС сообщило о десятках пожаров в Свердловской области за сутки",
@@ -120,17 +131,6 @@
    "date": "2027-01-01T19:16:39+05:00",
    "lat": 57.9723,
    "lng": 65.7077,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "URA.RU",
-   "title": "Что мы вдыхаем после салюта на Новый год: эколог Безруков рассказал челябинцам, чем снаряжают фейерверки",
-   "text": "Дым от запуска фейерверков содержит соединения металлов и мелкие частицы, опасные для здоровья человека.",
-   "url": "https://ura.news/news/1053153442",
-   "date": "2027-01-01T17:28:00+05:00",
-   "lat": 56.8205,
-   "lng": 62.809,
    "cat": "пожар",
    "district": null
   },
@@ -770,6 +770,17 @@
    "lat": 57.6597,
    "lng": 59.6535,
    "cat": "аварии",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Свежий “Глобус”: на НТВ обсудили серовский пожар, нужна помощь 4-летнему Марку",
+   "text": "Свежий “Глобус”: на НТВ обсудили серовский пожар, нужна помощь 4-летнему Марку    serovglobus.ru",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUnpLeWhJTzZ3NlNhc2dZUDV6WDdDdWMtc3hpczczNExSS0JaSnVXN3pTN2lWVVQ3LVQ0b2xKdjRnUlJIajVtWl9yV3hudnBVX3RtY0hYZE9mSFlGZ2JQS1U0aUtnOWVlSmxQOXg4M0JyWFJ0QU82UUxYTmczVFhLNjBaZHYwcnBqOVNVSldlVGN6UmZQY21oQkdoMm5HT0VDeEZRV0VhbDBaLTZEaXJqUtIBtgFBVV95cUxQZ3NkMFNmSjJYMHJpZE9kNTd1Z1NtZUU0V3owQ09NRFNRQWdVZjB0Rm5vZS1GUXNFazN3OUFpbWN0MVFxcGR4UTlTVklJeGFWQ0JVN0pSVjRFSmJhTjZKNVF1SlV6VDZxRjgwRF9JaGRyaGc5cUNsZ3N4OVpjcmp1Y29QWjR6TjRrckx2R1ppQkF4dlVCTHc4Sy0tazduVWtGMTJTckxTd04yeFFTemxsMUc5anZvdw?oc=5",
+   "date": "2026-12-29T16:43:22+05:00",
+   "lat": 57.66,
+   "lng": 60.09,
+   "cat": "пожар",
    "district": null
   },
   {
