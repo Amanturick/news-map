@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T10:29:09.470216+00:00",
- "count": 120,
+ "updated": "2027-01-02T11:05:25.331002+00:00",
+ "count": 117,
  "events": [
   {
    "source": "Google:Пожары",
@@ -47,6 +47,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "Беспилотная опасность действует в районах Краснодарского края",
+   "text": "Беспилотная опасность действует в районах Краснодарского края    BFM Кубань",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ab0JCNFhHWWxORlVKMFlZUUQwazhwWTNZNVJzMmxNRG5VdEhRRm91M2NCeXJIeTBiSlpZSnhLcUkxTmZlcVE?oc=5",
+   "date": "2027-01-02T11:24:38+05:00",
+   "lat": 56.2184,
+   "lng": 62.048,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "URA.RU",
    "title": "Пожары, дроны и Дед Мороз Крюгер: что произошло в новогоднюю ночь в регионах России",
    "text": "Празднование Нового 2027 года в российских регионах сопровождалось пожарами, дорожно-транспортными происшествиями и случаями травмирования людей.",
@@ -66,17 +77,6 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "Беспилотная опасность действует в районах Краснодарского края",
-   "text": "Беспилотная опасность действует в районах Краснодарского края    BFM Кубань",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ab0JCNFhHWWxORlVKMFlZUUQwazhwWTNZNVJzMmxNRG5VdEhRRm91M2NCeXJIeTBiSlpZSnhLcUkxTmZlcVE?oc=5",
-   "date": "2027-01-02T09:34:49+05:00",
-   "lat": 56.2184,
-   "lng": 62.048,
-   "cat": "тревога",
    "district": null
   },
   {
@@ -245,17 +245,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
-   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "Google:Пожары",
    "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
    "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
@@ -329,17 +318,6 @@
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "БПЛА попали в дома: что делать",
-   "text": "БПЛА попали в дома: что делать    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2k3d3JzNEhQUzBpN3VIRVA4NFB0b1lkd2RZNGhwbnYzcE9RcmFEYi1rekxJRUVtUUFGSTExTHNoRE1oLXRiUG10NkhjODViYU9qVEZreEVIdURLUmcyOHRtM05rZ0pKRE13Q2k0Sk9GRGpWenJTNDNvQk5tNnlwVGZpdEVOVmc?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": null,
-   "lng": null,
    "cat": "тревога",
    "district": null
   },
@@ -807,6 +785,17 @@
   },
   {
    "source": "Google:Криминал",
+   "title": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру",
+   "text": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру    Е1.ру",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NZ3cydGh0dUdIVjg1YWcxaUpLLXBLR0RUczVvU3RZYzRDYWlqbkN6Y1MyMG1vM1RRSmNnNFhKZmcxTU9JT3FWY3Q0M2FFM3pOYzJEYzhTUmlaMm9tdjFCS3h3?oc=5",
+   "date": "2026-12-29T14:22:43+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Криминал",
    "title": "В Миассе задержали мужчину за работу сим-боксов для мошенников",
    "text": "В Миассе задержали мужчину за работу сим-боксов для мошенников    Европейско-Азиатские Новости",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGpRX0VfVm4yWGxzT05TQU5iSWliZUpSNDA3ZGc0UjJiMWJWVHUyWWVTbk9qSXZXV1BiYVNJNWNWYkNWMXVKVGY2bk9wR2xMd2JmU0ZJOHQtZ2pyamp6S2NnMlJwc05KSmtfZ0pPaEtXeUQwS2dreHp1bnFNdnEyUXJCUEFMRTZhWXZLOURFWkt0T0gtekZJZ1FfUXRvMzVCSHMyQU9NdmxyeEowNG1VeWtn?oc=5",
@@ -994,17 +983,6 @@
   },
   {
    "source": "Google:Криминал",
-   "title": "Источник: мошенники выманили у Джека Родуолда два миллиона рублей",
-   "text": "Источник: мошенники выманили у Джека Родуолда два миллиона рублей    Allhockey.ru",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVRyZHNja192cWJtbGsybUJUTVRGOGtSYnd1RGpqN2tiSlBvUVRjbUhNMVNCZTlSSTNRNGZrVFhLamxkVEp5dURjRjZIMGI5Znd2cTFpNXV2bmJUS0xnSmJBSmcwSzBxNVAzOWJLR1hUYm1MSkpYRVRVaXRmd09ya3NCLW94cGF0V3VLc3lxci1MTUxQRmprREw0SDBJWkdTZGpiM1BuM0vSAacBQVVfeXFMTUhZVHhOeW43YlpvblBJVFV0TEFJR0FzZ19tY0JGeDRlYTNGUXJKSV9MUWpNQmNJd1pYTjBQbUtlSjZ5ZEVPWEFFcnpfSTBoVk1oOUY4REJYVzZqdXZMZmRNYVE4NWN1LXNvcEp3RWdpNjhCMTg1cUFtdlBhZ2NqemlfN19nUlkycEFQYS1qNElwdVR1NXhVYUViQXdFOHVROUNtQUhfRTg?oc=5",
-   "date": "2026-12-28T18:03:00+05:00",
-   "lat": 56.9099,
-   "lng": 63.8477,
-   "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
    "title": "Ложные документы, видеосвязь, пароль: мошенники выманили у свердловского пенсионера миллион рублей",
    "text": "Ложные документы, видеосвязь, пароль: мошенники выманили у свердловского пенсионера миллион рублей    Областная газета | Свердловская область",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81RWpWMkJhWEx3UVpKM1NpMU50eFBDS3lNNUR5cGFFc2wwdzJWTFd2QXBTRFU5UlZaaGlyZjhoQ1d5ME1TekVyN0hvY3czYkN0M0dv?oc=5",
@@ -1103,7 +1081,7 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
+   "source": "Google:ДТП",
    "title": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек",
    "text": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWU3QtNnJYNFQ3aFpIWmVqTk95N2JYYzlEZXJ1d1NsQzJjdGpVRXVERGF4Ymt2NEpReDlmZXByT0N6dlZBbTkxVF9JajlFVXpoLUpJbHg0RlFJekVFc3dWWjBCTkYzYUxEb2t5NXJ0WVRsVjNq?oc=5",
@@ -1171,7 +1149,7 @@
   {
    "source": "Google:ДТП",
    "title": "Два ДТП с четырьмя машинами произошли под Екатеринбургом",
-   "text": "Два ДТП с четырьмя машинами произошли под Екатеринбургом    TagilCity.ru",
+   "text": "Два ДТП с четырьмя машинами произошли под Екатеринбургом    tagilcity.ru",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQnpMa2ZHdmVfYlpycFo0eWNqV3hXWTRnYnFGaWszZTRLem13R29LUm5zZVFIRGh1MnFRNVpFc0tOYXlWOGw1enZramlFUUZIZUQ0M0U0bklic04zYllhUmJzdHF0R3ZHekw0TGpGdmJISWN2My1FTXZnSWJHS2MtYWt2SnpDMHp2OWtpY1lTUmM3TWJaRk43QW5heWZFcUczUi1rX2QxWQ?oc=5",
    "date": "2026-12-27T16:03:11+05:00",
    "lat": 56.8389,
@@ -1309,17 +1287,6 @@
    "lat": 56.846,
    "lng": 62.712,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "В Верхней Салде 38 домов остались без отопления и горячей воды из-за аварии на теплосетях",
-   "text": "В Верхней Салде 38 домов остались без отопления и горячей воды из-за аварии на теплосетях    Областная газета | Свердловская область",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KbFc0NllEdFpRaDh6SkFleEhiMXlKSXE1a0xwMUJvVUtSWlUtbDJDajBxYWVQLVJLbXpDc29yU1NkZHVmSXF1eHpjRW1ydmNWQ1dN?oc=5",
-   "date": "2026-12-26T15:34:26+05:00",
-   "lat": 56.905,
-   "lng": 59.945,
-   "cat": "аварии",
    "district": null
   }
  ]
