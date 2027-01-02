@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T19:33:49.817439+00:00",
- "count": 109,
+ "updated": "2027-01-02T20:28:16.786549+00:00",
+ "count": 110,
  "events": [
   {
    "source": "Google:ДТП",
@@ -9,15 +9,15 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94RnVMdkhpckN4VXVUZ1VUOHdYZGYzWGV6UlhVdG9TbGl3ZUd1MW5EZzdvc1drZmlwWjZLbFhiVUtseEZ3aUtDRVp5NmVPOHJxYmtlZXJndldBRUY0SENiemNuOEh4WmZySS1zLXNxYUo?oc=5",
    "date": "2027-01-02T20:07:11+05:00",
    "cat": "дтп",
-   "lat": 56.9039806,
-   "lng": 60.446397,
+   "lat": 56.6789487,
+   "lng": 60.4648024,
    "district": null,
    "location_type": "address",
    "accuracy": "exact",
    "location_name": "Екатеринбург 2",
    "coordinates": [
-    60.4464,
-    56.90398
+    60.4648,
+    56.67895
    ]
   },
   {
@@ -36,6 +36,24 @@
    "coordinates": [
     59.9087,
     56.8001
+   ]
+  },
+  {
+   "source": "Google:Аварии",
+   "title": "Смертельное ДТП под Режом: столкнулись автобус и «Приора» | ОТВ - Новости",
+   "text": "Смертельное ДТП под Режом: столкнулись автобус и «Приора» | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjdTM3ktMWlMY0NCbkh2NDhjcnFiVmpuaUtZcnFYQXpSelpBMVlXWHJDVlRwRjRxWUZ5cEhSbHpYY1kwSFZnSTk2ejFQelFaVDIycER6NDRaQ0VJdDZYQW54NXA4UTBuS0kwLXpwcTVhLU5FWFd2YnRnT01yR3pzZTM3WlFYNVE?oc=5",
+   "date": "2027-01-02T19:27:00+05:00",
+   "lat": 57.3706,
+   "lng": 61.4043,
+   "cat": "дтп",
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    61.4043,
+    57.3706
    ]
   },
   {
@@ -567,15 +585,15 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GOV9scWdsUE5WN2s4T3M1M3FWejJkMmxFX2VNeV9VcnNVdlltU1MtWXlPZy11WXVDa2lkNzlUOWZ2V0tQNU84VEhkZWxuYndIOFRESVp6V0w3Vi0xOWZ0T0tjMk9zLWg0MHZNZVphd2U?oc=5",
    "date": "2026-12-31T20:05:38+05:00",
    "cat": "пожар",
-   "lat": 56.7914444,
-   "lng": 60.4672478,
+   "lat": 56.7896597,
+   "lng": 60.4756151,
    "district": null,
    "location_type": "address",
    "accuracy": "exact",
    "location_name": "Екатеринбург 31",
    "coordinates": [
-    60.46725,
-    56.79144
+    60.47562,
+    56.78966
    ]
   },
   {
