@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T03:40:55.804878+00:00",
- "count": 117,
+ "updated": "2027-01-02T04:41:31.341527+00:00",
+ "count": 118,
  "events": [
   {
    "source": "Google:ДТП",
@@ -168,17 +168,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
-   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "Google:Пожары",
    "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
    "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
@@ -194,6 +183,17 @@
    "title": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости",
    "text": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VPeUdab1VfQ19UM3NQZUhnSFI0TGQtMEowbEZPUG02a2pRNnNFWkp6UUstTVVuNmZCNjE5NGx5VGdFQnlzbjRZMzJNLXZqSHpDSkFyRjZQV1ZtZ0ZLTkpmVGpITnpwVkgtdXNVZkV4UlNUSmhNb3ZJRFJDOGM4dGF1T0Vwbl9hRmI1cTRiU1lqVV9FcWVjVVRHcUdrdUk?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Крупный пожар в Екатеринбурге: горит 23-этажка на Белинского | ОТВ - Новости",
+   "text": "Крупный пожар в Екатеринбурге: горит 23-этажка на Белинского | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVG5TM0lqdU44Ty1XdkIwdU5Vc0l5YUdkd2I0clgweHJwc0RuRnMxdVFZaU1FazFsX0lCZ1ZVYlR4YWE3RHNpam9VbEtjTloyYUlOVGVyRWpPRUR4cDd3NzdaeHNyVmxoVUstWW9qRmgwaEx2VGJDNlh3WlRVLTdDRVJWSllKQ1BVQklTNFlJZU1fdw?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
@@ -231,6 +231,17 @@
    "lat": 58.4395,
    "lng": 64.8785,
    "cat": "криминал",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
+   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "тревога",
    "district": null
   },
   {
@@ -421,6 +432,17 @@
    "district": null
   },
   {
+   "source": "Google:Пожары",
+   "title": "На Урале пожар в 2000 «квадратов» произошел на деревообрабатывающем комбинате",
+   "text": "На Урале пожар в 2000 «квадратов» произошел на деревообрабатывающем комбинате    https://www.gazeta.press/",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96NVFJcngzTS00cjQtTVJtZWtWNlpuMkk1Nkt4d0sza1FVSWJ3eUhudWMtTlBQdmxtaTlUSDlYU3BxTUJfdnZjREtfZWRmTFFYcGRhc3lUX2VMMUFvQktIa3dpZGVMeWpxdi1pQmtYdw?oc=5",
+   "date": "2026-12-31T10:56:55+05:00",
+   "lat": 57.6597,
+   "lng": 59.6535,
+   "cat": "пожар",
+   "district": null
+  },
+  {
    "source": "Google:ДТП",
    "title": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода",
    "text": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода    Newsroom24",
@@ -454,7 +476,7 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
+   "source": "Google:Криминал",
    "title": "Антитеррористическая комиссия области предупредила о мошенниках с подарками",
    "text": "Антитеррористическая комиссия области предупредила о мошенниках с подарками    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55dGpFRnU0MHl4cnhwOFczbWx0OF9ZSFVnQWsyYUZ2cEt1cnlmay1DZ1lSVDYweDNrcWtFcjlQdVZpMlVEOUVTNmV2dmVWMm9nOFd1T2pjUDNCenZ1WHJBbGg2ZUJrRjZ1NnVyejR5QmY?oc=5",
@@ -938,17 +960,6 @@
    "district": null
   },
   {
-   "source": "Google:Криминал",
-   "title": "Суд в Екатеринбурге обязал банк вернуть клиенту украденные мошенниками 7,9 млн рублей",
-   "text": "Суд в Екатеринбурге обязал банк вернуть клиенту украденные мошенниками 7,9 млн рублей    JustMedia.ru",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSjFaRU1JNXRVOTFNRmlhSVgxMmE0cHlLNW1FaUd6VGhQVGNuOFZVbG1FaS1EUVRRQkVXYVpZcnlHZEhjdWlaek01UWlVMVhSMnZHdnd5UEQ1WmRkR01NMjNiX0h5SmlrYzdGNjNmTGFWTDdjTzB2OGZSelJCb1RZUDZrZ3NlVk9EUGRnTG1uWkNHT2FNel9TMTJpR0xNSGJDV3VjRjg0R3NrQVI2MUtJMjdXbUt3RF8zOW5ScjZkTWtzdw?oc=5",
-   "date": "2026-12-28T15:06:40+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
-  },
-  {
    "source": "Google:Пожары",
    "title": "Прапорщик ФСИН из Свердловской области рассказал о пожаре, в котором погибла его семья",
    "text": "Прапорщик ФСИН из Свердловской области рассказал о пожаре, в котором погибла его семья    Uralweb",
@@ -1034,6 +1045,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Аварии",
+   "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
+   "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3k1VlFMVG5SVHBiSGxrWDhVRHpHc2YwZE9DSG10WkJhM3dPQjNkYTVackNGa0x5TklZSlJ1T3JJTnRvV0FGN0x3dGJ5OG9kMEVwVUlZRHNNMGJiTWl0ZVoycWR3emdjMVEwTzhLdF9Tdi03TmNEQ2ViZjFLWkdUbEw0QUc0S2NfLU5mbE4xcG03MFNwcS1yTWVPck1MMDVKNTN2d1AyV0hHSmNmSVlzZGFBcndZa0VqckRXbkZvY2VaM3JfeTZxdm5DUnY0cnhuR25R0gHYAUFVX3lxTFBsRHFIb0JJY0ZrUnBtSkI0ZkRlX2lMaFZka2luM2JWaXBYNzJfaTBXRFNiVDRaREU2YlJnQ3MzS24zeV9ONXdPbUh1b09vZDhTelJ2My1RRXRKaTBCSjg4UG9jdkJOdEhMNmRORE8yanVZRnREcGxYMVNnUW10WUhqVXJqeUhHVjJWanFkd01GSy1SOXgzQmRnTXFwbXhVRWliUUhkY3l6ZkMySkg2YjI0bU1aSEhwel9oeFVLQXRpa1VabzhPYWROUENIMW9Va3pmZ3dqQm05Vw?oc=5",
+   "date": "2026-12-27T14:18:39+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "аварии",
    "district": null
   },
   {
@@ -1253,17 +1275,6 @@
    "date": "2026-12-26T11:03:36+05:00",
    "lat": null,
    "lng": null,
-   "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
-   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
-   "date": "2026-12-26T11:00:00+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
    "cat": "тревога",
    "district": null
   },
