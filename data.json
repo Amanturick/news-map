@@ -1,7 +1,29 @@
 {
- "updated": "2027-01-02T04:41:31.341527+00:00",
- "count": 118,
+ "updated": "2027-01-02T05:37:55.491014+00:00",
+ "count": 121,
  "events": [
+  {
+   "source": "URA.RU",
+   "title": "Пожары, дроны и Дед Мороз Крюгер: что произошло в новогоднюю ночь в регионах России",
+   "text": "Празднование Нового 2027 года в российских регионах сопровождалось пожарами, дорожно-транспортными происшествиями и случаями травмирования людей.",
+   "url": "https://ura.news/articles/1053158217",
+   "date": "2027-01-02T10:08:41+05:00",
+   "lat": 57.6476,
+   "lng": 63.1102,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Беспилотная опасность действует в районах Краснодарского края",
+   "text": "Беспилотная опасность действует в районах Краснодарского края    BFM Кубань",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ab0JCNFhHWWxORlVKMFlZUUQwazhwWTNZNVJzMmxNRG5VdEhRRm91M2NCeXJIeTBiSlpZSnhLcUkxTmZlcVE?oc=5",
+   "date": "2027-01-02T09:34:49+05:00",
+   "lat": 56.2184,
+   "lng": 62.048,
+   "cat": "тревога",
+   "district": null
+  },
   {
    "source": "Google:ДТП",
    "title": "Пожары и ДТП в Свердловской области: один погибший и десятки спасенных",
@@ -114,23 +136,23 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости",
+   "text": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnlfUkpqbHhJVG5fYWNHbVoyU3lRdWhYMjlyQ0g3S1l2RUtZcTNneTJ2RGdnbDJVTUtxV3lqVGNLbVliNEQ5d0UtUzVDMjBqdnFkcm1oU2QyT3V2X3Bud04xNWNRMEM2Y2QzSFVvcGM1dWY5S0xiZFNhWTNfNURQMk5HUERBM3ZBRjdwMUttRQ?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.13945,
+   "lng": 62.96875,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости",
    "text": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnlXRFhDQ3BSY0p5a3pwSUlpYVlDN01jdjRjNl9Nd1FIcDdYZUhrZkJqNWtVdXZyWnZWZHp1NGFkYnFyYXVEZ0FFRV9oZExFNlItREN1VjdJRTkzTlNOYndtUy04Y3pjTzI0SXlDMkpWbU15X2pWckpGTThBMjN3cFBSalFmSWtZUHR5MEdYdElDbWVGM3hxbGl3?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.99445,
    "lng": 63.06375,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "На трассе «Екатеринбург – Серов» ввели реверсивное движение из-за ДТП | ОТВ - Новости",
-   "text": "На трассе «Екатеринбург – Серов» ввели реверсивное движение из-за ДТП | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmFvd1FiZ3dJZ2JIMkc1TXB6bkJNMWs4S1RDa1Y0bUVtT19tUml4YmFzdkQtZVNCWkFBZHZSTW9nNjdYQjFXal9lUTdmVjhwcWZkTFBabmR0NkloUkxLSUU4S2J0QkpiMFpOMG9lMFpITm5GZ0l0UVZqaVhrVElvMWg3SzJwYmhQdXBJb3MwcF9rNko3VEpiSw?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 57.24945,
-   "lng": 60.34375,
    "cat": "дтп",
    "district": null
   },
@@ -153,6 +175,17 @@
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости",
+   "text": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenZ4Tk9BbG9MWnpYUmFjMFJMU0xRdWdzQXNUaG1yUzRzejJ3Y01Rdy1hUkJBeS1tSjR1eS1lWU43TjMxWklDRFpHcWRCeFYwbTZCR3NDZ21wQ2NzZzJ2VVZ0Q3lRWklUdkQ1MDdiTUtWWER4bGVQdWtfMzh4VHhOUXdmQjhsdldxNHRRUkN6NA?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 57.059,
+   "lng": 64.6406,
    "cat": "дтп",
    "district": null
   },
@@ -231,17 +264,6 @@
    "lat": 58.4395,
    "lng": 64.8785,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
-   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "тревога",
    "district": null
   },
   {
@@ -498,6 +520,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "В Краснодарском крае объявлена ракетная опасность",
+   "text": "В Краснодарском крае объявлена ракетная опасность    BFM Кубань",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43SGVaZjM0bjhZLVJPNTBrQ0NKWl94Y3BTQVBLVzNSRC14QVQyUU5neEtRZk9WR1N0N2FvajJQaW5OZ1RhWmc?oc=5",
+   "date": "2026-12-31T00:16:27+05:00",
+   "lat": 56.2184,
+   "lng": 62.048,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "Google:Аварии",
    "title": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом",
    "text": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом    Newsroom24",
@@ -646,6 +679,17 @@
    "text": "Сразу в нескольких регионах РФ объявлена ракетная опасность    URA.RU",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94WlVzTXM1SEtrZ3JvUm02Q1JFUXZzTGZzaVNvbHlzcmZaajFGYjhkaHdGd0JBNTlpRDkwM0RKeW1UQzktLUhv?oc=5",
    "date": "2026-12-30T01:41:00+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "В Волгоградской области объявлена ракетная опасность в ночь на 30 декабря",
+   "text": "В Волгоградской области объявлена ракетная опасность в ночь на 30 декабря    Новости Волгограда и Волгоградской области",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTjh5N1BtclJSZWtlZWgwOTc2Mk45a0ZmdVljZHhhMm1nSHpmNnQ5UERzV09pVTUtaDJNcjhkUGt5Xy1mSHRtWlRzNExfWE1hbDRfMExIbnlUb1FJWHR4R2lWZnA?oc=5",
+   "date": "2026-12-30T00:54:08+05:00",
    "lat": null,
    "lng": null,
    "cat": "тревога",
@@ -1092,17 +1136,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "2 ДТП на Объездной: шесть участников | ОТВ - Новости",
-   "text": "2 ДТП на Объездной: шесть участников | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sS01BbVEta0VvYjFHVl9KbHc3V0h1OEtkdGIxTUszdU1zcTdkVVpzUy13UHdIa0RVUEN5OTBOWlJGMm00SWZhYk9HYmxSRmVvLXpkRDM5N21GbzYxazZ1c2tpZDhpbVYwb282Rktqcw?oc=5",
-   "date": "2026-12-27T11:00:00+05:00",
-   "lat": 56.84,
-   "lng": 60.72,
-   "cat": "дтп",
-   "district": null
-  },
-  {
    "source": "Google:Пожары",
    "title": "Три человека погибли при пожарах в Свердловской области за сутки",
    "text": "Три человека погибли при пожарах в Свердловской области за сутки    TagilCity.ru",
@@ -1280,23 +1313,23 @@
   },
   {
    "source": "Google:Тревоги",
+   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
+   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
+   "date": "2026-12-26T11:00:00+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
    "title": "Россия отразила массированную ночную атаку БПЛА 26 декабря: что известно",
    "text": "Россия отразила массированную ночную атаку БПЛА 26 декабря: что известно    rosbalt.ru",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmJCNVdXalhJcWJubEl0aXJ1Uy03YzdXZ0VwMlc0MG9UNGdna0FNU2MzcndpZHlvVTRpMGJkTkVpclM4aUZIdnFiR0syOVc3N1I3RlM0TjlOSnZwaWJwRmdyWGliZ2ZKZnl1UVdNQ2tQNk9leFkxd1YwVlkybXlXcnVHZ3ZGb2dZTXRWQXluUF93MG00RDdJOXFRQUV6bzBVclk2bS00YkNzWVBqeFRsZ3BYMDFha0Zic3VNT1RQOUZVZw?oc=5",
    "date": "2026-12-26T10:54:24+05:00",
    "lat": null,
    "lng": null,
-   "cat": "тревога",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "В Екатеринбурге завыли сирены. Объявлена ракетная опасность: видео",
-   "text": "В Екатеринбурге завыли сирены. Объявлена ракетная опасность: видео    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Fd3l5WGpVTkFhMi1hc1J6MWdtQ0dsU0M1QjdRakFnVVJhTENudkQtQW1fb1E1Q3E0YVFoTng0dEdERERxTkpZa3htekFKdWJDeDRuQThjdEprMzJmOVE?oc=5",
-   "date": "2026-12-26T10:03:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "тревога",
    "district": null
   }
