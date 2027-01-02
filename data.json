@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T00:56:31.542560+00:00",
- "count": 109,
+ "updated": "2027-01-02T01:52:17.751935+00:00",
+ "count": 114,
  "events": [
   {
    "source": "Google:ДТП",
@@ -103,6 +103,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости",
+   "text": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnlfUkpqbHhJVG5fYWNHbVoyU3lRdWhYMjlyQ0g3S1l2RUtZcTNneTJ2RGdnbDJVTUtxV3lqVGNLbVliNEQ5d0UtUzVDMjBqdnFkcm1oU2QyT3V2X3Bud04xNWNRMEM2Y2QzSFVvcGM1dWY5S0xiZFNhWTNfNURQMk5HUERBM3ZBRjdwMUttRQ?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.13945,
+   "lng": 62.96875,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости",
    "text": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnlXRFhDQ3BSY0p5a3pwSUlpYVlDN01jdjRjNl9Nd1FIcDdYZUhrZkJqNWtVdXZyWnZWZHp1NGFkYnFyYXVEZ0FFRV9oZExFNlItREN1VjdJRTkzTlNOYndtUy04Y3pjTzI0SXlDMkpWbU15X2pWckpGTThBMjN3cFBSalFmSWtZUHR5MEdYdElDbWVGM3hxbGl3?oc=5",
@@ -125,12 +136,12 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
-   "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
+   "title": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости",
+   "text": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenZ4Tk9BbG9MWnpYUmFjMFJMU0xRdWdzQXNUaG1yUzRzejJ3Y01Rdy1hUkJBeS1tSjR1eS1lWU43TjMxWklDRFpHcWRCeFYwbTZCR3NDZ21wQ2NzZzJ2VVZ0Q3lRWklUdkQ1MDdiTUtWWER4bGVQdWtfMzh4VHhOUXdmQjhsdldxNHRRUkN6NA?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
+   "lat": 57.059,
+   "lng": 64.6406,
    "cat": "дтп",
    "district": null
   },
@@ -146,14 +157,36 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
-   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
+   "source": "Google:Пожары",
+   "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
+   "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21SRFpRNGQwRUJSMXlzSm9wZGt6czhRcWJHUUtTbHBTb2ctTjdwVzlTQUo1aHNXMTRqU3BVcDVFVWFpa2lManVpZ0gtY3ZnOU11Y1Jjd1M4cGRCMVlFMUhacTdsYkl6VDdCd19fR0NNbU9adGZaeXhWdXgxcHFXSElZOGQxQ2c5NzZlNmFYTQ?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "криминал",
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости",
+   "text": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VPeUdab1VfQ19UM3NQZUhnSFI0TGQtMEowbEZPUG02a2pRNnNFWkp6UUstTVVuNmZCNjE5NGx5VGdFQnlzbjRZMzJNLXZqSHpDSkFyRjZQV1ZtZ0ZLTkpmVGpITnpwVkgtdXNVZkV4UlNUSmhNb3ZJRFJDOGM4dGF1T0Vwbl9hRmI1cTRiU1lqVV9FcWVjVVRHcUdrdUk?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожар на свалке: в районе «Сима-ленда» вспыхнул строительный мусор | ОТВ - Новости",
+   "text": "Пожар на свалке: в районе «Сима-ленда» вспыхнул строительный мусор | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXJhelVNXzlaYVprcW1iZzktSXhFU3dIZkU3dmZkZy1zNnNBQ3VSQTg2ODhwSl9JdDB4bUNqUTBXd24xY0N6VzhlZElhVWhHdFR1TXhxZU1EcHZzZ3dLMWVqOHJZRThKVDhfUk90QV9jZG5jUGFFcUk3dGJ2V2pWaFgyMTV4T2pWU2h1Q3dRdzBqT1Z1YkE?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "пожар",
    "district": null
   },
   {
@@ -197,17 +230,6 @@
    "date": "2027-01-01T09:01:35+05:00",
    "lat": 58.7937,
    "lng": 59.7159,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "URA.RU",
-   "title": "В Москве новогодняя елка сгорела дотла из-за фейерверка",
-   "text": "В городе Московский, расположенном в Новомосковском административном округе столицы, новогодняя елка сгорела дотла.",
-   "url": "https://ura.news/news/1053158023",
-   "date": "2027-01-01T00:47:53+05:00",
-   "lat": 56.8034,
-   "lng": 60.5021,
    "cat": "пожар",
    "district": null
   },
@@ -384,6 +406,39 @@
    "date": "2026-12-31T09:48:55+05:00",
    "lat": 56.99445,
    "lng": 63.06375,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости",
+   "text": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmluWkdTb3kyUXJyeFpCRTNhTVFlYW1wWkF0Mjh4RjY3c3pIVEtmeHZvYUt0LWRoQUltbWtiTkUtZUF6S3V3R253dXFQRDJ4SXhPQW1KMzY1eDU5Uk1HcTY1Nnp6Q01CVlNid3JDUlpEZEZKbnlTUXpEWW5hbXY5dmVkeW9naTVsQjYwckhrV0NSZTRMMUIwZFNB?oc=5",
+   "date": "2026-12-31T09:47:10+05:00",
+   "lat": 56.785,
+   "lng": 60.516,
+   "cat": "пожар",
+   "district": "Академический"
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости",
+   "text": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0F4dFY0SmF3MFNITUNzQmJhRE01MTdGbkNGUm04NHRPenVQRWVacXRLQktCbkhQU0FJZGFsN0x1am1WbnRtQzI4cDZydGFBR0VDR04zV21ZdnlVNFJUZWZkOXBmd3VKNFNGWXNQZE5GcWVuU0w0Ul9JWURyMmx6NjNDMVIwRjl5NHVsbUpXaTBFeUlwOXo1STVQZVF5UQ?oc=5",
+   "date": "2026-12-31T09:44:58+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
+   "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
+   "date": "2026-12-31T09:44:21+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
    "cat": "дтп",
    "district": null
   },
@@ -938,6 +993,17 @@
    "district": null
   },
   {
+   "source": "Google:Аварии",
+   "title": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни",
+   "text": "В Свердловской области усилят контроль на дорогах из-за высокой аварийности в новогодние дни    Вечерние ведомости",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3k1VlFMVG5SVHBiSGxrWDhVRHpHc2YwZE9DSG10WkJhM3dPQjNkYTVackNGa0x5TklZSlJ1T3JJTnRvV0FGN0x3dGJ5OG9kMEVwVUlZRHNNMGJiTWl0ZVoycWR3emdjMVEwTzhLdF9Tdi03TmNEQ2ViZjFLWkdUbEw0QUc0S2NfLU5mbE4xcG03MFNwcS1yTWVPck1MMDVKNTN2d1AyV0hHSmNmSVlzZGFBcndZa0VqckRXbkZvY2VaM3JfeTZxdm5DUnY0cnhuR25R0gHYAUFVX3lxTFBsRHFIb0JJY0ZrUnBtSkI0ZkRlX2lMaFZka2luM2JWaXBYNzJfaTBXRFNiVDRaREU2YlJnQ3MzS24zeV9ONXdPbUh1b09vZDhTelJ2My1RRXRKaTBCSjg4UG9jdkJOdEhMNmRORE8yanVZRnREcGxYMVNnUW10WUhqVXJqeUhHVjJWanFkd01GSy1SOXgzQmRnTXFwbXhVRWliUUhkY3l6ZkMySkg2YjI0bU1aSEhwel9oeFVLQXRpa1VabzhPYWROUENIMW9Va3pmZ3dqQm05Vw?oc=5",
+   "date": "2026-12-27T14:18:39+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "аварии",
+   "district": null
+  },
+  {
    "source": "Google:ДТП",
    "title": "В Екатеринбурге выясняют обстоятельства ДТП с грузовиком на ЕКАД вечером 26 декабря",
    "text": "В Екатеринбурге выясняют обстоятельства ДТП с грузовиком на ЕКАД вечером 26 декабря    ural24.com",
@@ -968,17 +1034,6 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "2 ДТП на Объездной: шесть участников | ОТВ - Новости",
-   "text": "2 ДТП на Объездной: шесть участников | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sS01BbVEta0VvYjFHVl9KbHc3V0h1OEtkdGIxTUszdU1zcTdkVVpzUy13UHdIa0RVUEN5OTBOWlJGMm00SWZhYk9HYmxSRmVvLXpkRDM5N21GbzYxazZ1c2tpZDhpbVYwb282Rktqcw?oc=5",
-   "date": "2026-12-27T11:00:00+05:00",
-   "lat": 56.84,
-   "lng": 60.72,
-   "cat": "дтп",
    "district": null
   },
   {
