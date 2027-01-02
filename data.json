@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T16:00:07.160225+00:00",
- "count": 114,
+ "updated": "2027-01-02T16:38:41.427246+00:00",
+ "count": 115,
  "events": [
   {
    "source": "Google:ДТП",
@@ -8,10 +8,17 @@
    "text": "Главное за день в Екатеринбурге 2 января: 53 ДТП и рейсы в Дубай вылетят позже    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94RnVMdkhpckN4VXVUZ1VUOHdYZGYzWGV6UlhVdG9TbGl3ZUd1MW5EZzdvc1drZmlwWjZLbFhiVUtseEZ3aUtDRVp5NmVPOHJxYmtlZXJndldBRUY0SENiemNuOEh4WmZySS1zLXNxYUo?oc=5",
    "date": "2027-01-02T20:07:11+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "дтп",
-   "district": null
+   "lat": 56.6789487,
+   "lng": 60.4648024,
+   "district": null,
+   "location_type": "address",
+   "accuracy": "exact",
+   "location_name": "Екатеринбург 2",
+   "coordinates": [
+    60.4648,
+    56.67895
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -19,10 +26,17 @@
    "text": "Госавтоинспекция зарегистрировала 53 ДТП в Свердловской области за сутки    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MZ3JZTHZTVlJyRGh5bzdZTzVzb3ZDYTVGMUYxX3JubUVjMDVBcVA5a2wzYzNVTHRwU0JlLW9TLUZoOWI5ZU1vNlEwVlg1Z3FfVDFPdEp3RXFTX1BJcWRBc3Roc1gxY3BJOGNyYzVPUTAtMkpJ?oc=5",
    "date": "2027-01-02T19:10:35+05:00",
+   "cat": "дтп",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -33,7 +47,32 @@
    "lat": 57.91,
    "lng": 59.982,
    "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    59.982,
+    57.91
+   ]
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Человек погиб в ДТП с грузовиками на трассе под Екатеринбургом | ОТВ - Новости",
+   "text": "Человек погиб в ДТП с грузовиками на трассе под Екатеринбургом | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWgtZFNHVTdnMGJVTk0wWVU5a0txVEpZU19VMzBzdDgwWkYwQTI5RDFTZlJpNGtWSUVBMFBuVXBrbnEwZFprc2lvQjNCUE1ZWjFkZGRQeTF2YV9Md2huaVU3ck82ZDJpRFIwcjUzRnpScjVYcEg5MFZQYVQ2b3JfNTJfN3c4bFB3cTRsRVloSmNpcm43dnc?oc=5",
+   "date": "2027-01-02T18:52:31+05:00",
+   "cat": "дтп",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -41,10 +80,17 @@
    "text": "МЧС сообщило о десятках пожаров в Свердловской области за сутки    АБН24",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUFvQ3dVMkJuMThJcGdqV3pHdFh3LTU4aVFTdVh2TDByUWVPbFpIb0JqV0owbmFGY0ZZRjFhM2ptVkhOeHBSNGcyTHFJbXgtXzlKY3JEbnZTbFNXSXE3UDF2YjA3Y1pGMjFSWHBJekVnbWdnNEZST3Z4RlowMnNOOXhxYW1faWpFTkFxaHdJMWN0dHljZDNUdkJaMzI2dHZaeXBzYVdMdFN1YkVvZ2xmV3UzU0lUOUNuVmc?oc=5",
    "date": "2027-01-02T15:18:00+05:00",
+   "cat": "пожар",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "URA.RU",
@@ -52,10 +98,17 @@
    "text": "Нападение медведя в Уренгое, пожар в частном доме в окружной столице, взрыв газа в новоуренгойской многоэтажке.",
    "url": "https://ura.news/news/1053157173",
    "date": "2027-01-02T14:00:00+05:00",
+   "cat": "пожар",
    "lat": 56.5076,
    "lng": 60.8714,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "школьн",
+   "coordinates": [
+    60.8714,
+    56.5076
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -63,10 +116,17 @@
    "text": "Пожарные в Верхней Салде нашли тело мужчины в горящем гаражном боксе    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZOVBFWlBtS0xrOTZ3NnBVQVVlbHZ2QWtKbHFRdDA3Z2RYUmVlV2drM2J4RDJsOXNSb2VyeFdtU3I5NXBIdXpSRjFuQ1RrZV9tOENVSFIzRVZfdkFXV1FYamZxTVdhRXp4cXN1OG1hTkpWYlRj?oc=5",
    "date": "2027-01-02T13:21:12+05:00",
+   "cat": "пожар",
    "lat": 56.905,
    "lng": 59.945,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "салда",
+   "coordinates": [
+    59.945,
+    56.905
+   ]
   },
   {
    "source": "URA.RU",
@@ -74,10 +134,17 @@
    "text": "Следственные органы возбудили уголовное дело по статье «Причинение смерти по неосторожности двум и более лицам». Поводом стала гибель матери и семи ее детей во время пожара в поселке Заря Калачевского района Волгоградской области.",
    "url": "https://ura.news/news/1053158241",
    "date": "2027-01-02T12:33:00+05:00",
+   "cat": "пожар",
    "lat": 57.8702,
    "lng": 61.7319,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "заря",
+   "coordinates": [
+    61.7319,
+    57.8702
+   ]
   },
   {
    "source": "Google:Тревоги",
@@ -85,10 +152,17 @@
    "text": "Беспилотная опасность действует в районах Краснодарского края    BFM Кубань",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ab0JCNFhHWWxORlVKMFlZUUQwazhwWTNZNVJzMmxNRG5VdEhRRm91M2NCeXJIeTBiSlpZSnhLcUkxTmZlcVE?oc=5",
    "date": "2027-01-02T11:24:38+05:00",
+   "cat": "тревога",
    "lat": 56.2184,
    "lng": 62.048,
-   "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "крайчикова",
+   "coordinates": [
+    62.048,
+    56.2184
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -99,7 +173,11 @@
    "lat": null,
    "lng": null,
    "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Тревоги",
@@ -110,7 +188,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Пожары",
@@ -121,7 +203,11 @@
    "lat": null,
    "lng": null,
    "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:ДТП",
@@ -129,10 +215,17 @@
    "text": "Пожары и ДТП в Свердловской области: один погибший и десятки спасенных    GOVP.info",
    "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9WcWFTWnVpemNHUUlsVUkzZ0tWNmJ5RDFPV3ZYV2FoUDBzYTFod3dORDA2T3Q0eGphSV9nbw?oc=5",
    "date": "2027-01-01T22:03:40+05:00",
+   "cat": "пожар",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -140,10 +233,17 @@
    "text": "Застали со спущенными штанами: в Екатеринбурге задержали «Деда Мороза», похитившего семилетнюю девочку    Новости Ульяновска. Смотреть онлайн",
    "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPWEtaWkFNUVZlTERQYnlvRWplb0RPcHV5cDlIeVVRblJDMDFoM3dRaUlvdk12bUg2V3BFZS1fempQRHRNWTF3T3ZRTmVNbGpRT19qN2gybExzU2RSNWFWTE8ybHl5b19uenlRS2VCNmpYNHl5VDFTSHEyYmh2WGxtR1NST19JdEtZbVd6MzVFSXY4eVNCYjlxOTlwRFU0T2ppX3ZXQkRxWkdXc1ZlNkJmZ0IxQW1GbkZCVWk0M29xVVU3V3NUM1Zldk9vVlFSc25VSC0wdkcwVTc3LVlIZGNVcGxXQzJwZEJBLUtMMUVFd2pLOXNOQ3BydEpRQXJmVDBGNkdQZ1RYTEdHSVFiNzBCQmpGX3A0X1BoM2pyYzhmYUJ3bVhWVnpuNHJ2OVNWbnU2OTlRaWI0em1CVUlQZlliX0dVRUExaU43cjR6YtIB0gJBVV95cUxQSU9NdjJndmNiQjd1bkMzeDBLNzRNOWlsYUE3V2diTlNkUmMtTm85QUs5UVJLYmxVNUZYVnJ1aTJhX3lIUzRzNWJiSnJfQllHUk81RlVjcTlsWnAyMHNfMHc1Y2xEa0kydzVhWXM3VWo5QVRDZFByWUUyMm9MYUhyNGNFZHZlN3FqQmloUkZDcmdGOS1LNUl6WlgteVpReUpVaDU1eHMzU0FabXhyblFrcFk0TjFnTngwbzlRejR1ZXd2V2FDRmI4QXhIdzlHWXZBekI0Nmw5dXZPaFZFWnVfVzc5NGF4OEUwQm5PUEZjdldUVm1qdEktRm5qQ1QwVldjUm0zb2tkTzBwbmRLSDZMUkZpTVdETmFmZ0pUS29VZXRoc1EyZGVjZ2hIUHdTSFc0VHRTY0w3dzRoV2p4QmtUR2hLNnFfd2owUzRfNkFZZTBrZw?oc=5",
    "date": "2027-01-01T20:03:07+05:00",
+   "cat": "криминал",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "URA.RU",
@@ -151,10 +251,17 @@
    "text": "Одиннадцать собак погибли при пожаре в приюте для животных в деревне Гузеево Бокситогорского района Ленинградской области.",
    "url": "https://ura.news/news/1053158153",
    "date": "2027-01-01T19:16:39+05:00",
+   "cat": "пожар",
    "lat": 57.9723,
    "lng": 65.7077,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "гузеево",
+   "coordinates": [
+    65.7077,
+    57.9723
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -162,10 +269,17 @@
    "text": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате    Невский городовой",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6TGVsZmNBRVVIdHdBdWtWZnBPdmJfNTVJMXpHTFlmM2FvM09ZdkFqSVZYdmYyYjRLWEhXd29GQXFoVEFDMUNPTk5iRXgwd1BFUWEw?oc=5",
    "date": "2027-01-01T17:11:15+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -173,10 +287,17 @@
    "text": "Первое ДТП года: утром первого января на улице Розы Люксембург в Ульяновске произошла жесткая авария    Новости Ульяновска. Смотреть онлайн",
    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOTmlrd3R2Q3gwTG5iRnJ6SmlGYWtKbWlMMUYyRDdlZTIzYndoRndybzItNG9HU3FBT25YY0ZEM3lKTk1zRFQ1MkVRUXpwOFBMMTB4TnBNZ3FZc2p2M3pKVEE5aXBkWE5JREMweVJST0tTcExhUGZDNFR3VExDSXh0bGlNa0lVQkdoMjExVjhkMUJ0Y0hxcUk5djdJT19XOUc0WE5EZlE2UXB2V0EyOU1aNFg2SVpjeWpRRGwwSTltRERJZU1NWktjRDlnVzM0TEh5U3pIaWJyYTRhMU5CM3JpMFcxMHNLeFQ5cG9DeV9pLWZueklNTFdnSjNuckhRclpJZHluNnBoekN3dnZqMEdjMUxOT2dMUlVaSExrWXFMYk5Ld2NpQjRZWjlVRXVvaWZ5WnVJTEJQT0p0U2dfdW1RS0twaHh1YVBMUjFrMVpn0gHTAkFVX3lxTE5nUVVQamdvUjV1ckU5Wi1iMXplNjRjQmpfbzRhRGhPOUVvc04wVTBCNElBWURVRVFYdWlrMU83c2NIcXViWlhmN0prb2djWE5UcUNOakhhd1ZBRHBzcUxDQjZEaVk4Y0dyTlZEN3NCM3dHcHNKOXBSWEhiUmxrbEt1ZHpRNW1ISVMtQWJvbmctd25tLVk0blNybzVGbkpWY0xlZDQ5MEkya0M2OXBJaUZxSUpaODdWUjhWd2lPV3FXMVotb0NSMjNRSUUzQi02eHB5WUZJNHJSbHhQemEzdG9TaUkyRkVyR0xRZDVIT3ZXcFJYMExhNTZkOW9vNFNsaVBXREdFMmx4RXJjamN1VXctTmJaTzBBSjFsak81Q0w3cDM3UVB0X050OE9oSkRqZlBrLTlmdi1sQ1BjekxYSTJubG9mVzRNbk9kbkVfVi1HUlJaRQ?oc=5",
    "date": "2027-01-01T13:59:35+05:00",
+   "cat": "дтп",
    "lat": 58.3408,
    "lng": 60.8161,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "первый",
+   "coordinates": [
+    60.8161,
+    58.3408
+   ]
   },
   {
    "source": "Google:Аварии",
@@ -187,7 +308,11 @@
    "lat": null,
    "lng": null,
    "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:ДТП",
@@ -195,10 +320,17 @@
    "text": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnlfUkpqbHhJVG5fYWNHbVoyU3lRdWhYMjlyQ0g3S1l2RUtZcTNneTJ2RGdnbDJVTUtxV3lqVGNLbVliNEQ5d0UtUzVDMjBqdnFkcm1oU2QyT3V2X3Bud04xNWNRMEM2Y2QzSFVvcGM1dWY5S0xiZFNhWTNfNURQMk5HUERBM3ZBRjdwMUttRQ?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.13945,
-   "lng": 62.96875,
    "cat": "дтп",
-   "district": null
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -206,10 +338,17 @@
    "text": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnlXRFhDQ3BSY0p5a3pwSUlpYVlDN01jdjRjNl9Nd1FIcDdYZUhrZkJqNWtVdXZyWnZWZHp1NGFkYnFyYXVEZ0FFRV9oZExFNlItREN1VjdJRTkzTlNOYndtUy04Y3pjTzI0SXlDMkpWbU15X2pWckpGTThBMjN3cFBSalFmSWtZUHR5MEdYdElDbWVGM3hxbGl3?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.99445,
-   "lng": 63.06375,
    "cat": "дтп",
-   "district": null
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -217,10 +356,17 @@
    "text": "Мотосообщество требует расследования ДТП, в котором пострадала мотоциклистка | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWVBSnlZejdPRm5PNC1JVDNiY21YdWtNZkJSTUpVTFQ4R0JsV08zZ3Fab3NKVXRGZGVLX002N3ZwQWZ3WWsxZmdLa3JybVJfUjVZTlpmT2prR2YtRW1iSDh1NXNXSG5LYVdkMmlkNDZfVExZSVJ1cmZOdHVSSlpvM1RGM0d1cC02Y2NHT0JtejlScExQNS0xeENEUEdTRnNmR0h5UkJlOF9Ea0k?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "дтп",
    "lat": 58.7823,
    "lng": 61.8669,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "расс",
+   "coordinates": [
+    61.8669,
+    58.7823
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -228,10 +374,17 @@
    "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -239,10 +392,17 @@
    "text": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenZ4Tk9BbG9MWnpYUmFjMFJMU0xRdWdzQXNUaG1yUzRzejJ3Y01Rdy1hUkJBeS1tSjR1eS1lWU43TjMxWklDRFpHcWRCeFYwbTZCR3NDZ21wQ2NzZzJ2VVZ0Q3lRWklUdkQ1MDdiTUtWWER4bGVQdWtfMzh4VHhOUXdmQjhsdldxNHRRUkN6NA?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "дтп",
    "lat": 57.059,
    "lng": 64.6406,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "тугулым",
+   "coordinates": [
+    64.6406,
+    57.059
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -250,10 +410,17 @@
    "text": "Девятилетнего мальчика насмерть сбила машина на глазах у матери в Верхней Салде | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3JJenhiczNHZEVzZXJSQVpfWlZIT0tGQkpLT05tNENCNVJkYWFhaldLb3JKdVdHV0Z5MVVDeExiWlgtNmVzdjJIUzUxanlYbGd1ZGVrRk9OMXZyeTRTSUp4NTMzaTkwbTFvZ0NDdl90eFhINXpWRkE5RkEzcFdqNVdnTjBUeUlxS2VzM1V0czR4SkV0RzAwWEZDWmY4SUxTX2lEVC16VFdLZw?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "дтп",
    "lat": 56.905,
    "lng": 59.945,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "салда",
+   "coordinates": [
+    59.945,
+    56.905
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -261,10 +428,17 @@
    "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "криминал",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -272,10 +446,17 @@
    "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21SRFpRNGQwRUJSMXlzSm9wZGt6czhRcWJHUUtTbHBTb2ctTjdwVzlTQUo1aHNXMTRqU3BVcDVFVWFpa2lManVpZ0gtY3ZnOU11Y1Jjd1M4cGRCMVlFMUhacTdsYkl6VDdCd19fR0NNbU9adGZaeXhWdXgxcHFXSElZOGQxQ2c5NzZlNmFYTQ?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "пожар",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -283,10 +464,17 @@
    "text": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VPeUdab1VfQ19UM3NQZUhnSFI0TGQtMEowbEZPUG02a2pRNnNFWkp6UUstTVVuNmZCNjE5NGx5VGdFQnlzbjRZMzJNLXZqSHpDSkFyRjZQV1ZtZ0ZLTkpmVGpITnpwVkgtdXNVZkV4UlNUSmhNb3ZJRFJDOGM4dGF1T0Vwbl9hRmI1cTRiU1lqVV9FcWVjVVRHcUdrdUk?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "пожар",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -294,10 +482,17 @@
    "text": "Крупный пожар в Екатеринбурге: горит 23-этажка на Белинского | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVG5TM0lqdU44Ty1XdkIwdU5Vc0l5YUdkd2I0clgweHJwc0RuRnMxdVFZaU1FazFsX0lCZ1ZVYlR4YWE3RHNpam9VbEtjTloyYUlOVGVyRWpPRUR4cDd3NzdaeHNyVmxoVUstWW9qRmgwaEx2VGJDNlh3WlRVLTdDRVJWSllKQ1BVQklTNFlJZU1fdw?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "пожар",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -308,7 +503,11 @@
    "lat": null,
    "lng": null,
    "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -316,10 +515,17 @@
    "text": "ФСБ пресекла деятельность телефонных мошенников в Екатеринбурге | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOGxtTlo0dmNoVnFwYjRnS05vaUNsSWd2ajVvWHExYnJrbUVuSUw5RF8zS211VjhmSS1NODZXUWFlbzhaWTZFY1lNN1BhMGhSTWtXZE1EZ2dBc2lORGVaWEFZcmc2MzJpLWI3VHFmdnNhRWJCNy1fZ0NPQ0xONWRxX01ncGx3UFN3amdHZVMweElVX2hDUUE?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "криминал",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -327,10 +533,17 @@
    "text": "Жена мэра свердловского города стала жертвой мошенников | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWR0d1NlbmRyMXVueTUtTjU3d19OZVFaX2lVOHJ1UjBZd0ZYTzJFdXU4LU8zQkltdm9hWm4yOE4tMGNIVThTZll6eHU3cnN4WjV0dlAtSzFTR3JUeExwcHhRaEZqb2RwNDhzZ3lvM3ZOTmV0aHJBUDZLRU0tT2E5eXVWUHc4V1VlOE1Nag?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "криминал",
    "lat": 58.4395,
    "lng": 64.8785,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "город",
+   "coordinates": [
+    64.8785,
+    58.4395
+   ]
   },
   {
    "source": "Google:Тревоги",
@@ -338,10 +551,17 @@
    "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
+   "cat": "тревога",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:Тревоги",
@@ -349,10 +569,17 @@
    "text": "26 самолетов задерживаются в Пашковском из-за ограничений на полеты. Беспилотная опасность продолжает действовать в Краснодарском крае    Живая Кубань",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaWNHRXlzM1h4WmJxbi1hajhRVnFfS2I4eWxJVFhQaTBXM1FlOHVwdWJVcjRBUlZ0YnFRSU04N2k2TmlNNXM2YVV5WWVpUXoxSXZkY2Y2TVN5TVplVU1aRUtVamRkMDVWVUVYZGk2bnJ1dFQxVlFjNXByUUlIaWs3bUhPWTZZR09USUUycHVYa3NVUkQ2ZWhpWFZUVlZCb3dVLUI3MU5OZHNnTXYtMzNYam1vYlRPMHVxQjZ4R2Q3Yzg4d3o4U2J1S0dDcks2VlFYcVkzWC1odmNZQjZ1YkFCNnJ4aWxvWmRHRjlnT05HRVJIbm1KUVpnbXhfUlp3NlhkVlE3cw?oc=5",
    "date": "2027-01-01T09:01:24+05:00",
+   "cat": "тревога",
    "lat": 56.2184,
    "lng": 62.048,
-   "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "крайчикова",
+   "coordinates": [
+    62.048,
+    56.2184
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -360,10 +587,35 @@
    "text": "Полиция Екатеринбурга задержала похитителя семилетней девочки    evening-kazan",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzkwZTJjb0ptLWh4YmtxTXY0NUFfLUloZHRYVkNfUERidFlqWnppQXlRd0VJbEFGV0V0YW84WkltYl83Y3ZfNFNoNWRYbkI3MkhIdnd4cG82STZQcUdmRUFNMkk3VDliWEN5UlR5TlozRldyZGl4WkE0SFN6VWE1dEpSaTRiTWVIeEFlb3E0ako2U2NzRE1nSFJES21pSnQ3eEd1bzBMMWhmYUdtVXJDN25UZUdlUmNmbWfSAboBQVVfeXFMUG85MGUyY29KbS1oeGJrcU12NDVBXy1JaGR0WFZDX1BEYnRZalp6aUF5UXdFSWxBRldFdGFvOFpJbWJfN2N2XzRTaDVkWG5CNzJISHZ3eHBvNkk2UHFHZkVBTTJJN1Q5YlhDeVJUeU5aM0ZXcmRpeFpBNEhTelVhNXRKUmk0Yk1lSHhBZW9xNGpKNlNjc0RNZ0hSREttaUp0N3hHdW8wTDFoZmFHbVVyQzduVGVHZVJjZm1n?oc=5",
    "date": "2027-01-01T00:30:00+05:00",
+   "cat": "криминал",
    "lat": 56.8389,
    "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки",
+   "text": "В Екатеринбурге задержали подозреваемого в похищении 7-летней девочки    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Jc3RPNTNvMzk4Nm9KTEx6aUdMWTFrZG5UUmRnbDg2MHJJVFV3b09HQS1JMHNjZEhsWDZsbU1HcEdFR1AxMVgwc05qVTh5THQ4ZHVfZUI2U2pJeXE0UkFWaGo3bEd6V1JhOXFXaWtMbG1fVUot?oc=5",
+   "date": "2026-12-31T23:30:50+05:00",
    "cat": "криминал",
-   "district": null
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -371,10 +623,17 @@
    "text": "Главное за день в Екатеринбурге 31 декабря: пособие и пожар на комбинате    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GOV9scWdsUE5WN2s4T3M1M3FWejJkMmxFX2VNeV9VcnNVdlltU1MtWXlPZy11WXVDa2lkNzlUOWZ2V0tQNU84VEhkZWxuYndIOFRESVp6V0w3Vi0xOWZ0T0tjMk9zLWg0MHZNZVphd2U?oc=5",
    "date": "2026-12-31T20:05:38+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
    "cat": "пожар",
-   "district": null
+   "lat": 56.7896597,
+   "lng": 60.4756151,
+   "district": null,
+   "location_type": "address",
+   "accuracy": "exact",
+   "location_name": "Екатеринбург 31",
+   "coordinates": [
+    60.47562,
+    56.78966
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -382,10 +641,17 @@
    "text": "В Свердловской области сгорел комбинат жены генерала Суровикина    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WQXJYZkkxWkotVkx2d3Q0cEU0OVU4c0ZLM3ZYbTJLcWlsbGpCVTNUNkZUYzFsOXlEOGpRTUZQUExwSFRvT3lEUElud0tfenNjQzhBcmtvWnR0c2xvWm5feThuVnhZaG1qaEVBaWVONnJWdWlL?oc=5",
    "date": "2026-12-31T18:45:06+05:00",
+   "cat": "пожар",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:Аварии",
@@ -393,10 +659,17 @@
    "text": "В Асбесте ликвидировали аварию на водопроводе    Областная газета | Свердловская область",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DT05FLU93WFFYQVJFSTZvMC1HY3V3WjQxMTZ2TmtDc1BEbnZRd25yNkQ5OEs3UnhEUG0yZURtU1F0cWU3cDJfMXRONExzZ2VzaXNR?oc=5",
    "date": "2026-12-31T15:25:54+05:00",
+   "cat": "аварии",
    "lat": 57.0141,
    "lng": 61.4659,
-   "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "асбест",
+   "coordinates": [
+    61.4659,
+    57.0141
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -404,10 +677,17 @@
    "text": "В Свердловской области за сутки в 161 ДТП погибли два человека    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnOWJRR3BJdzIxTUdtc3BsWUVsZVNhVHl6TnZ1aDMtYVkyU0poaGItczNmN2szclc3T3RmUzhRU0RVQUJkc0N4eGlhWUprc2UwaDgtdDdaMThreU1vN3NUVlZzYXVyN0Z0dGlObFdtX2Z4bTFJ?oc=5",
    "date": "2026-12-31T14:32:01+05:00",
+   "cat": "дтп",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -415,10 +695,17 @@
    "text": "В общежитии на Донбасской в Екатеринбурге потушили пожар на восьмом этаже    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90a0NrQXFtMVJ6amowbFI5aElVVDY4OU9nMUhNMkhyTEVQVXllV3B0XzVvR21GUGZTdUFmTmRKakR1UGxVSEd6czNRZHZLVmZPZVh2OWhuQVJTVXVvWHNydktYSU1aRUJoa244MWFLN1duNTJU?oc=5",
    "date": "2026-12-31T14:07:25+05:00",
+   "cat": "пожар",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -426,10 +713,17 @@
    "text": "«У него были золотые руки». Стало известно, кто погиб в ДТП на трассе под Екатеринбургом    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wR0VhZUYzZEVDVXlod2dJQXpBclk3bHM3VUVyYXJqakxKdTYxSGxabjYyeUpKeHMycGoyZGxvVmhjU183Rzgtc0dqeFJjSTJlek9YSEZLMVJaWEhXUFlZRm11NA?oc=5",
    "date": "2026-12-31T13:50:00+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -437,10 +731,17 @@
    "text": "Стало известно, кто погиб в ДТП на трассе под Екатеринбургом    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iRUdVQWszNG85S194RnJjRWE2azhCeU5lSzFzRUZLcWxzdVhKYWNYV1RXSDdTbF9TbGVpQUZHNll3NU9zd3FOd29jaWFBc2JVa3dfcGxDYjQtcGY1ZVNaTmdwbm1McTJpa1haaGJFdw?oc=5",
    "date": "2026-12-31T13:50:00+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -451,7 +752,14 @@
    "lat": 56.7277,
    "lng": 63.1341,
    "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    63.1341,
+    56.7277
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -459,10 +767,35 @@
    "text": "В Ярославской области в пожаре пострадал подросток    76.ru",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMk41dlNnc3R4Z0JGYTM2bjdEdHlibVNqd29GWnRFSTFTRmw4SU1uTkdnM2lhekpFZ2M2SHA4azNucVZXOUtYYmNyTVA4eU5tYkVaQjc3ek5TTzhfeXhyX3FOLW1TMUJTSlE?oc=5",
    "date": "2026-12-31T13:17:01+05:00",
+   "cat": "пожар",
    "lat": 57.7737,
    "lng": 62.0755,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "ярославск",
+   "coordinates": [
+    62.0755,
+    57.7737
+   ]
+  },
+  {
+   "source": "Google:Криминал",
+   "title": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты",
+   "text": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты    Реальный Тагил",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDNELUNTQXRMME02YWFjbkdjc1FmSjVUcWZCOUlEcEthM3lNbUgzWjRROXdIYWdjVGg4Uk9IX0FNSlMzT0hyMUFGVE1JeEtFZ3VlQnYza280V3AtY1dyRlNseldnS1dWODk4YlZuMWlwTWRvLWRKYnY2czhDaW5qSFdJRlplVk5ZTEhPdGstRWQ3Y1ZvaHVfd01pSk1JMkdya0kyaU9nSHVHclJGcXEtQVM3dXBSbUZOVWhJTGFIZFUwWGlvT1pzUTFCYnB4N3lZLXB4bVJOLW5aNk5GSHc?oc=5",
+   "date": "2026-12-31T12:27:38+05:00",
+   "lat": 57.91,
+   "lng": 59.982,
+   "cat": "криминал",
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    59.982,
+    57.91
+   ]
   },
   {
    "source": "Google:Аварии",
@@ -473,7 +806,14 @@
    "lat": 59.3203,
    "lng": 60.2899,
    "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    60.2899,
+    59.3203
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -481,10 +821,17 @@
    "text": "В Свердловской области водитель Kia насмерть сбил 63-летнего пешехода    АБН24",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGZ3Rm9scDBtakhQajlpZTJhb2JYRVdOa1NBWUxvc2VJQmd4R1NacUtQTDhINjM0QWs1YmRRaXJNNGZJc3BhTFI3MVVuZlplRUVvOUlWd3VNTGdkMUU2T1oteklKeUh3dEdVczI1WjRLekRaYTdodDJTOWg1VGxobV8tOEM2Wk4yZ3k5M0V4OVZEczU1TXNCbTNKN3VRcGZkYU9zV1Y3bms3akVtREl0MDV5RG5VS244LVp2Tw?oc=5",
    "date": "2026-12-31T11:17:40+05:00",
+   "cat": "дтп",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -492,10 +839,14 @@
    "text": "Пламя на три этажа: Крупный пожар вспыхнул на деревообрабатывающем комбинате на Урале    Life.ru",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeENjOE44M2RrdHVaOFJMSkZCcGVIbjg4UjJ5TjZOb2tyc2tGMDFOMG5SaDgyekVTems3UUxQbXlfQWpfVm1UOVB0LV9EdGUyMmFlbVFSWldzT2dqS0wyMDF1Sm9MU1czb3NOMG5tOUhwMG5CUDlDeUd1UExyRHVsSlhndjdMUG52WVR4ckFSSE5FaW8?oc=5",
    "date": "2026-12-31T11:09:52+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
    "cat": "пожар",
-   "district": null
+   "lat": null,
+   "lng": null,
+   "district": "Орджоникидзевский",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "урал",
+   "coordinates": null
   },
   {
    "source": "Google:ДТП",
@@ -503,10 +854,17 @@
    "text": "На трассе Екатеринбург — Тюмень автомобиль насмерть сбил пешехода    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jSWUtMDlKQnBYWFRFaVBQQklZMzVQN2w5NFZCX2dqSHdKQWRjOXRKdEVjTzZmV2loN3AyT1ZDUXpWZEFIRk9PV3NNSzBHOTFqNFNGWWx1c3h0Rmg0NUZ5RjgzNU0tTDB0eS1sV1dmTUQxUWd3?oc=5",
    "date": "2026-12-31T09:48:55+05:00",
-   "lat": 56.99445,
-   "lng": 63.06375,
    "cat": "дтп",
-   "district": null
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -514,10 +872,14 @@
    "text": "Пожарные спасли из горящего дома в Академическом 34 человека | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmluWkdTb3kyUXJyeFpCRTNhTVFlYW1wWkF0Mjh4RjY3c3pIVEtmeHZvYUt0LWRoQUltbWtiTkUtZUF6S3V3R253dXFQRDJ4SXhPQW1KMzY1eDU5Uk1HcTY1Nnp6Q01CVlNid3JDUlpEZEZKbnlTUXpEWW5hbXY5dmVkeW9naTVsQjYwckhrV0NSZTRMMUIwZFNB?oc=5",
    "date": "2026-12-31T09:47:10+05:00",
-   "lat": 56.785,
-   "lng": 60.516,
    "cat": "пожар",
-   "district": "Академический"
+   "lat": null,
+   "lng": null,
+   "district": "Академический",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "академический",
+   "coordinates": null
   },
   {
    "source": "Google:Пожары",
@@ -525,10 +887,17 @@
    "text": "Крупный пожар на Сибирском тракте тушили этой ночью в Екатеринбурге | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0F4dFY0SmF3MFNITUNzQmJhRE01MTdGbkNGUm04NHRPenVQRWVacXRLQktCbkhQU0FJZGFsN0x1am1WbnRtQzI4cDZydGFBR0VDR04zV21ZdnlVNFJUZWZkOXBmd3VKNFNGWXNQZE5GcWVuU0w0Ul9JWURyMmx6NjNDMVIwRjl5NHVsbUpXaTBFeUlwOXo1STVQZVF5UQ?oc=5",
    "date": "2026-12-31T09:44:58+05:00",
+   "cat": "пожар",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -539,7 +908,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:ДТП",
@@ -547,10 +920,17 @@
    "text": "Уралец в темноте перебегал Тюменский тракт — иномарка сбила его насмерть - 31 декабря 2026 | Е1.ру    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lXzRuOXZjSlJvcjhsNEYzREFJSFBNUU1oZzZEUE1DUGpOMk1LdlN2NmpqRURmeUN0eUo5WVBkQUM3clpkT1dkb0g1ZUFaemFGeFJZRVJvY0dTMVZ0V1hsNnB6UQ?oc=5",
    "date": "2026-12-31T02:36:00+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Тревоги",
@@ -558,10 +938,17 @@
    "text": "В Краснодарском крае объявлена ракетная опасность    BFM Кубань",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43SGVaZjM0bjhZLVJPNTBrQ0NKWl94Y3BTQVBLVzNSRC14QVQyUU5neEtRZk9WR1N0N2FvajJQaW5OZ1RhWmc?oc=5",
    "date": "2026-12-31T00:16:27+05:00",
+   "cat": "тревога",
    "lat": 56.2184,
    "lng": 62.048,
-   "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "крайчикова",
+   "coordinates": [
+    62.048,
+    56.2184
+   ]
   },
   {
    "source": "Google:Тревоги",
@@ -572,7 +959,11 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Аварии",
@@ -580,10 +971,17 @@
    "text": "В Свердловской области автомобиль насмерть сбил мужчину, стоявшего рядом    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YVDB6d05YNXBsdVZsUGRPRFY4dGxzeXItMl9mTHFWcE5hVHF5aHA4NlB2WEpQcGNzYmk3ajdoWWNSaFYzZnF2VTNoVExiSzZmMjBLejZ3QW1VU2dEalpKZ1NyVGkyTElEX1hQQWZWU2U4VWxo?oc=5",
    "date": "2026-12-30T22:37:29+05:00",
+   "cat": "дтп",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:Тревоги",
@@ -594,7 +992,14 @@
    "lat": 57.3706,
    "lng": 61.4043,
    "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    61.4043,
+    57.3706
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -602,10 +1007,17 @@
    "text": "В Асбесте коммунальная авария оставила без холодной воды сотни жильцов    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5obWFCcW1lR2pxM2JwU191ZEs3dDZkdzhranZTUlRfZnFqS2RRZEV4UXRsbFl1ZzlaNDdaOUdyY285YzZoZDc2amQ5X19VRC1odHJsTmF5di1laHhoLUpGYUZUclRGYW5EdG01NEdGQ0s?oc=5",
    "date": "2026-12-30T21:31:18+05:00",
+   "cat": "аварии",
    "lat": 57.0141,
    "lng": 61.4659,
-   "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "асбест",
+   "coordinates": [
+    61.4659,
+    57.0141
+   ]
   },
   {
    "source": "Google:Тревоги",
@@ -616,7 +1028,11 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Пожары",
@@ -624,10 +1040,17 @@
    "text": "В свердловском поселке на пожаре погиб мужчина    РИА Новый День",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1akVaTi1Ob2E3eW1KU3czT3B4NGU4SlBVeF9wSVVLLUhqRjlHVWtuelBpQ2hSN0dOYXNjUGl3UjhLamRpdzB4M0NsVjQxVi1nUElOUUFRT0JNQQ?oc=5",
    "date": "2026-12-30T13:53:32+05:00",
+   "cat": "пожар",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -635,10 +1058,14 @@
    "text": "На Урале беременная женщина попала в страшное ДТП – как врачи спасали ребенка    VSE42.Ru",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE45YTVydmhIU3N0VzhXOFlOenh2ZDdJNVNsS1JLak00dWlpVHJvbkNmY09Vby1qelo4N0NJYklfZm1na1dN0gFKQVVfeXFMUExuQUd6M2FVaE9scV96X2dab245MldmNTRhUlN0V3VtNWN4SEpUNFR6SUxNcU9QZkFIeTYxTFpGWTh1RFFJeC1PT1E?oc=5",
    "date": "2026-12-30T11:44:50+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
    "cat": "дтп",
-   "district": null
+   "lat": null,
+   "lng": null,
+   "district": "Орджоникидзевский",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "урал",
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -649,7 +1076,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Пожары",
@@ -657,10 +1088,17 @@
    "text": "В Свердловской области при пожаре в частном доме погиб человек    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44bmpldWY4ek1nTFFGdUVFekthcEl1eWU3MUpaN1h3RjhBRWJ0WUJIMW9xeWRVYVVBMHRWcEZBcXZmU3FvVGZRZkF4S3l0bHRGZ3M3MGdoOFlhWXBnQmxGa0xWczhydzFjdEpPbDRDTzZZNHpE?oc=5",
    "date": "2026-12-30T09:59:15+05:00",
+   "cat": "пожар",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -668,10 +1106,17 @@
    "text": "ДТП с двумя пострадавшими произошло на ЕКАД    Вечерние ведомости",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRS1kb0t3a3V4VXhkdnNTckxpSmlyTmEyLVJvd1VPTjUyQmlGOVhQM0VOQVhuNTZUcmRzSkQ2SjhsU3YzRVg4QkVCZFRrdnkyUFpSNnNibUhzYTRLLW1Nc3ZETlZDc1Y1UEhtWXRCQktDUXJEQ2NMSHpnai0ta1RsZ3FtODJpZzZWQThwMmFaZWhvTk1vNFVLYzhFbTV5UFF0ZWU40gGoAUFVX3lxTE1reFlxaFRYTmtlUFhPRVJ1Z2ZsakM4Y0lJNi11Z1hJNlNCSkxXaDkyOG5oWVp1QUItM3hpNUp5NmJUNmp3OUxkWms0NXBYTG51U1ZOcloxSWRVVGlSdzFKRENmMC1nRXBPTlVKWnNxSnk5aVhzWDM3UWgtLTRtTHJXN2VPWG5RVVlTc3hwTnZ6Z1YzX0NOZlNWZGF5RTZVWHJsdzR1LU1law?oc=5",
    "date": "2026-12-30T09:38:33+05:00",
-   "lat": 56.91089,
-   "lng": 60.21744,
    "cat": "дтп",
-   "district": null
+   "lat": 57.0141,
+   "lng": 61.4659,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "асбест",
+   "coordinates": [
+    61.4659,
+    57.0141
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -679,10 +1124,17 @@
    "text": "Два человека пострадали в ДТП с автобусом на ЕКАД    Ведомости Урал",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2cwSlBiUTR4NElyNzEwRmJ3UnhDTHB2Um02Uk5MNmpoV29pemphcXl6dTUzV2Q1MjRxaFBOOGx2blZOZkZSTHY1T2UwUENJdi1BNDVIOG9qUHhYQTJybWlmUFVtUDBwdmpUdGJ4X0hYLWQ1Ny1IR25rcWs5c0pWcWFVZG8wNm1X?oc=5",
    "date": "2026-12-30T09:31:22+05:00",
-   "lat": 56.7065,
-   "lng": 60.27629,
    "cat": "дтп",
-   "district": null
+   "lat": 57.0141,
+   "lng": 61.4659,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "асбест",
+   "coordinates": [
+    61.4659,
+    57.0141
+   ]
   },
   {
    "source": "Google:Аварии",
@@ -690,10 +1142,17 @@
    "text": "В Каменске-Уральском 30 декабря и 5 января пройдут отключения света и воды    КУ66",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmZ2WWx6NVV0YUkyVHNmbVBLeUQ5S3FVX3VHTERKQl8yaE5PdDRQTlJiQ2lCb0J2b3VfVC1pN0ZsNS0xLUU3Y3U5TVhYMl9Lc2I0MWlOalg3cDhzTUFrampiXzFMTEdMU01zOXVRMEtwV3d3NVlWT2JCcmd1YmxOR2tWTzlUZV8za3ZWUVRUNVlsZW9YMGFGUF9UUnRYY0F3T1E?oc=5",
    "date": "2026-12-30T09:02:51+05:00",
+   "cat": "аварии",
    "lat": 56.415,
    "lng": 60.773,
-   "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "каменске-уральский",
+   "coordinates": [
+    60.773,
+    56.415
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -701,10 +1160,17 @@
    "text": "Отбросило прямо на пешехода! Появилось видео момента аварии с двумя BMW в Екатеринбурге    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGeVdmQ3kyd01acXIxTEI1OGU1d3FnbDlwZnpUQlVjYjF6ek5yTmI3S3owbmZXcmxRc215Wm1EVzgtaExqQ2Z4WlQyM3lvOEswYkRxdVpOWWNjUjJjYTlEVjVUOA?oc=5",
    "date": "2026-12-30T08:05:00+05:00",
+   "cat": "аварии",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Аварии",
@@ -715,7 +1181,14 @@
    "lat": 56.6181,
    "lng": 57.7713,
    "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    57.7713,
+    56.6181
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -726,7 +1199,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Тревоги",
@@ -737,7 +1214,11 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Тревоги",
@@ -748,7 +1229,11 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -756,10 +1241,14 @@
    "text": "У жителя Миасса изъяли тысячу сим-карт для мошенников    Ведомости Урал",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYm1sdWM2VXhlOVlQM1dTbENkVFhSTzJtNU9zLURRX2w2S19TMU5GTTBMTXJ4eFp4b1d1OU1TLUlFQ1JwdjgyeWU4VDJuTUdtU3ZvVWF3dDJzMEhQQzRHYk9sRW9JWW1PSW9ZdF8ySWxSOHlaRjJIMHQwSUhyaE1lWHVpYmJORFFlT0Y0SXJrQTlZbHJR?oc=5",
    "date": "2026-12-29T21:46:10+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
    "cat": "криминал",
-   "district": null
+   "lat": null,
+   "lng": null,
+   "district": "Орджоникидзевский",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "урал",
+   "coordinates": null
   },
   {
    "source": "Google:Аварии",
@@ -767,10 +1256,17 @@
    "text": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности    URA.RU",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YbWwyTzZNQmRtUk9OVjNaLU51SXZjSlZYejNqc2ZBWExLSlk4NEJWejJKdnA3WW0yUkFfUXE2MFVidFJ6ZzJv?oc=5",
    "date": "2026-12-29T20:04:00+05:00",
+   "cat": "аварии",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Аварии",
@@ -778,10 +1274,14 @@
    "text": "Беременная уралочка разбилась в аварии на федеральной трассе: её легковушка врезалась в грузовик    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40cmdscE9FNGExY3dlOUNtM24yaUxMdmlZN3p0M1hzN1UzWk1PTWEyOVlyaDlkMmlSbFdQRk5oc1ZYcHJ3RXUzNjhwOTRGQk1CSDI1VGJRb3EyQ2tUU0Y5RUVhVQ?oc=5",
    "date": "2026-12-29T18:06:13+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
    "cat": "аварии",
-   "district": null
+   "lat": null,
+   "lng": null,
+   "district": "Орджоникидзевский",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "урал",
+   "coordinates": null
   },
   {
    "source": "Google:Пожары",
@@ -789,21 +1289,17 @@
    "text": "Свежий “Глобус”: на НТВ обсудили серовский пожар, нужна помощь 4-летнему Марку    serovglobus.ru",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUnpLeWhJTzZ3NlNhc2dZUDV6WDdDdWMtc3hpczczNExSS0JaSnVXN3pTN2lWVVQ3LVQ0b2xKdjRnUlJIajVtWl9yV3hudnBVX3RtY0hYZE9mSFlGZ2JQS1U0aUtnOWVlSmxQOXg4M0JyWFJ0QU82UUxYTmczVFhLNjBaZHYwcnBqOVNVSldlVGN6UmZQY21oQkdoMm5HT0VDeEZRV0VhbDBaLTZEaXJqUtIBtgFBVV95cUxQZ3NkMFNmSjJYMHJpZE9kNTd1Z1NtZUU0V3owQ09NRFNRQWdVZjB0Rm5vZS1GUXNFazN3OUFpbWN0MVFxcGR4UTlTVklJeGFWQ0JVN0pSVjRFSmJhTjZKNVF1SlV6VDZxRjgwRF9JaGRyaGc5cUNsZ3N4OVpjcmp1Y29QWjR6TjRrckx2R1ppQkF4dlVCTHc4Sy0tazduVWtGMTJTckxTd04yeFFTemxsMUc5anZvdw?oc=5",
    "date": "2026-12-29T16:43:22+05:00",
+   "cat": "пожар",
    "lat": 57.66,
    "lng": 60.09,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "В Таиланде задержали свердловчанина по делу о телефонных мошенниках",
-   "text": "В Таиланде задержали свердловчанина по делу о телефонных мошенниках    Европейско-Азиатские Новости",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVjg3UllTVllqT1BZVTcxNkV4eExwTWtCZk5YUmRfaWxOUFBvUVVpX3VBWTJmMVROV0I5RDl0WExEX3Y5c3pZMW9LR0xmWEY2b0d2Nk81SXY4dGNHcm9nYzRhMnJRSHA3ZGFJV1lRQlB1bmNXNjhxLXkzMmYtQVNjLTFnMVZacmswTmx4akJxaFhiRXo2Nk9nY1RwM0JDSjJwd3JPVzRYRl9ObjdiMHRGeFZhYUJOTU0?oc=5",
-   "date": "2026-12-29T15:39:02+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "серов",
+   "coordinates": [
+    60.09,
+    57.66
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -814,7 +1310,14 @@
    "lat": 57.91,
    "lng": 59.982,
    "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    59.982,
+    57.91
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -825,7 +1328,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -833,10 +1340,17 @@
    "text": "Столяр из Екатеринбурга оказался в тайской банде телефонных мошенников — парня задержали на Пхукете по подозрению в обналичивании денег    Подоляка",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb0hVOFR4YzNxQUZ6dkM1dGdZMl92WDQ3ajQyMWZ3TmRLN0Zfd3ZLeTZ1S05kTzNVVFhVVFd3R2JaRzRxQlBfSzAtYmNfTUdsYXdsSTdSNmZESEhnajRRTDNZaXg2aDlXeTBIN3pFS3FhNDdBSFVOdFN2N0w4dmt5UWlZdFBrbGlPdTNLcDRJcnNZOHloblAwTGl5SmRjcmVuZjkzVFlrdWhBOWF4Z04yOEdPRWFxVG9iZnhDWEtXTWsyTEJfR0pDOWdnaWk3el9HazN3eTN2eU5ERWozakZ4LXZteGE0elM5SXdNMFJWbWpTWXZu?oc=5",
    "date": "2026-12-29T13:38:12+05:00",
+   "cat": "криминал",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -847,7 +1361,14 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -855,10 +1376,17 @@
    "text": "Курьера телефонных мошенников задержали в Тюмени при попытке забрать у пенсионерки 5,5 млн рублей    Наша Газета - Тюмень",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMVlENHQzTUlIbGZHenh3T0x2bzE1Y21Eb2h5bzRlQ01CbjQxcVQ4cDFMY0YtU2VnVjRBNGlTVldXa2puWGZwVExQdk5JS2NFRnFZcVh5OW9KV1BScklWV1hfZGF6dkZmV0o3RWRnUWI0UnhCYWlMeUlYS012ZkdBdEZXczEweDh2QjkxdnY5cXRLbFVhbTlqWDNlZmRKbHVHUFlUUEVXeU5lWXVxR3NMYUlnNUIzQTdDV1h4b0lDUzUxUURfQ3N3?oc=5",
    "date": "2026-12-29T13:00:32+05:00",
+   "cat": "криминал",
    "lat": 56.4612,
    "lng": 61.1075,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "газета",
+   "coordinates": [
+    61.1075,
+    56.4612
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -866,10 +1394,17 @@
    "text": "В Екатеринбурге водитель Mercedes на скорости влетел в грузовик: видео момента ДТП    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOb19qeUxnSndjTTdWMl9fTnNBbnk0d1d0SDQtMWs2RXVKN0FRMFlOUE5zMTI0T2VobzFtZ2tYUllIMlRtTUtQWS1HcjNRYXdfQjdlLXQxYXpqaG5TNVJSWlpYZw?oc=5",
    "date": "2026-12-29T12:46:02+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Аварии",
@@ -877,10 +1412,17 @@
    "text": "СК расследует дело о прорыве трубы в квартире на Рощинской в Екатеринбурге    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zX2xQZWpPN19IcWhKeWdUam96WFRwbnNMc3VVU2NxdDVrWUo0Rkp0QmdONkZtZV84djBEV0V1VUlQQk5pSzhGMEFCZkRaNHljUklwaUt5YXBMX3Y2UG9EUlJ3VzdQbE1PMkFERC1ic0E?oc=5",
    "date": "2026-12-29T11:58:28+05:00",
+   "cat": "аварии",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -888,10 +1430,14 @@
    "text": "Наломал дров на Пхукете: Уральский столяр оказался членом тайской банды мошенников    Life.ru",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUVhTdU5jMHUxVDlUWG1ZRmo0VHk2OTBPRnp4cUxyVl9iVHMxdEZ5X2ltWDNvVS1lM0E4Z0JFQzZ4cFBFMXFKbGF0WW5KdWhXaGFQLVJRTk1iazExMWRjLVZzYnU0QXlsMHhLM295VU9CcEN3YzFqTUhhbS16eU40eVYwM3UwbHpWZFZKbUZuSE9PNGRJ?oc=5",
    "date": "2026-12-29T11:46:23+05:00",
-   "lat": 56.6743,
-   "lng": 61.0806,
    "cat": "криминал",
-   "district": null
+   "lat": null,
+   "lng": null,
+   "district": "Орджоникидзевский",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "урал",
+   "coordinates": null
   },
   {
    "source": "Google:Аварии",
@@ -899,10 +1445,17 @@
    "text": "Отключения Каменск-Уральский 29 декабря 2026: свет, тепло, адреса    КУ66",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcktNbUdMcmdzcjZ2OG9IaDBncEhfRENobDdwT0NWRzJTQVNNSkRURjRZZFhPYXFLTEdvY3ZLY2loWVQtZEFHTHRfN0p1NmVUMmIxcDhzNTFLaUl5YXF2OTk0QWV5djQyMmROdkl0WFRMS0h5NnFFcVFjbXVtQjRMU2gxZm1lLVZfTmliMnhtVXc?oc=5",
    "date": "2026-12-29T11:13:13+05:00",
+   "cat": "аварии",
    "lat": 56.415,
    "lng": 60.773,
-   "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "каменск-уральский",
+   "coordinates": [
+    60.773,
+    56.415
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -910,10 +1463,17 @@
    "text": "В Стерлитамаке мошенники представились сотрудниками пенсионного фонда    Молодёжная газета",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTM2TUk5THhybmVIY25mdFBoSmRmQTFFbUh2Y2hNNTJabE82VjZEOGVvWXBLSm1GOF82YzVTUFVGUzN3dmd4eURRdEVQMkdxLVQ5SDZNcGF4cXg2VXJ1NWR5bUh3NlVLVTZUa05MbGEwQW1rejFTUWJIUE5sbFlSbXJhYjBIb1lHWUk5aDFQbDdITG5MaTQ1a2QzdF84djE0TWlER2xGakwwZUdNbTNhS0l2aHJsd1poNEdxUmdB?oc=5",
    "date": "2026-12-29T11:06:00+05:00",
+   "cat": "криминал",
    "lat": 56.4612,
    "lng": 61.1075,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "газета",
+   "coordinates": [
+    61.1075,
+    56.4612
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -921,10 +1481,14 @@
    "text": "Была сильная метель. Появились подробности аварии на уральской трассе, где погиб водитель BMW    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnZWNzTHhyN0ozV0I0dUYxUDNzMXdRQnc4MXBvcDBNMXdVOTk2ZzAtM3E0ZUZodDRwaXJlV01vNUtjZ0RONHRCcWtxdFNWQk9EelRxazR3SFdhN0tIWXBmQzdaYw?oc=5",
    "date": "2026-12-29T11:01:58+05:00",
-   "lat": 56.6743,
-   "lng": 61.0806,
    "cat": "аварии",
-   "district": null
+   "lat": null,
+   "lng": null,
+   "district": "Орджоникидзевский",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "урал",
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -932,10 +1496,17 @@
    "text": "Столяра из Екатеринбурга заподозрили в работе на телефонных мошенников в Таиланде    radio1.ru",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVDNPNG1DRUNieC1TdHVzWGJvVU5QLTdJZlV6VUNGek9jZW9kZkFxWUpMX1pOV2RFTzVVZWJDaExYRjVrZHdFU2NqUXhTVllYODZfTHBrUE9mT1Ezd3p3NEZSRl94YVpRamp5dXNVZWo4ZzdQNVBSX2xHazVteFNPanRFUzZNTlRBN3Qwa2kxZ09zeUtIVmJqT3ZZcEJ1UHNueFFQNkp2YkVxWGt3alZGbXdOWk5fRmtHTFNCTXk0MA?oc=5",
    "date": "2026-12-29T10:40:11+05:00",
+   "cat": "криминал",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -946,7 +1517,11 @@
    "lat": null,
    "lng": null,
    "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:ДТП",
@@ -954,10 +1529,17 @@
    "text": "На Уктусе крепкие парни заковали в наручники водителя легковушки Новости Екатеринбурга, Н.Тагила и области прямо сейчас: ЧП, ДТП, БПЛА, бензин... 2026    ВКонтакте",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wU00tTnhZak04QlhzaklPMVhiSWNUYU95RnF2bWtQWktoNmN0V0JhUTNMd1FWajhlLWtqU3BJczBpZ0NSN0VMbkV3?oc=5",
    "date": "2026-12-28T22:35:40+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -965,10 +1547,14 @@
    "text": "«Газпромбанк» расплатится за преступление мошенников против уральца    Вечерние ведомости",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRm5GSlZYX19qUXgyWVpGN0JDR1dVYl91X3VSZU5DQ24yNVlJdFA3M1ZwNWNYSkM4Z0lxZl9Nb3lWZUpxeUhrWVlXNzE0TTl4NzRBaGpqYUZBU0dBZU5oZTJFLTl4UXZTWkpVd1o1N2JmU085c3B6NHZtNXJ1RkJPb1hLbHNpVGh1emRJZm5ucW9xczZtTDljeHFrdDBPQ1pVbUhSdWJmWXlyc0NLNVo1cUJoRW9VazFW0gG-AUFVX3lxTE8wenAzZWhpSzFNSUNlRG5nNWZXX05zM21ZSmhWUUlYZGtvZ3BybGd0YmhUNHloNWd2c1NCaVhzRE9MZ2pyR3JzSk5hcTNoWmxvN1V4Z3ZncmhpemVCVTBiQ0UteEJVbnhIT3V1b3J6b0Y5cV9UdXFRMGNEMllRY0dEcXlvMHBsVk5DdWs3cFd3OENxbU9jdzRXaTdwTWJ2dFk1WEJvaXc0Mko2SklWZ1ZTazRIYWg1NGM0aEpwOHc?oc=5",
    "date": "2026-12-28T22:35:07+05:00",
-   "lat": 57.6597,
-   "lng": 59.6535,
    "cat": "криминал",
-   "district": null
+   "lat": null,
+   "lng": null,
+   "district": "Орджоникидзевский",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "урал",
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -979,7 +1565,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Аварии",
@@ -990,7 +1580,14 @@
    "lat": 59.3203,
    "lng": 60.2899,
    "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    60.2899,
+    59.3203
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -1001,7 +1598,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -1009,10 +1610,17 @@
    "text": "Ложные документы, видеосвязь, пароль: мошенники выманили у свердловского пенсионера миллион рублей    Областная газета | Свердловская область",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81RWpWMkJhWEx3UVpKM1NpMU50eFBDS3lNNUR5cGFFc2wwdzJWTFd2QXBTRFU5UlZaaGlyZjhoQ1d5ME1TekVyN0hvY3czYkN0M0dv?oc=5",
    "date": "2026-12-28T17:40:21+05:00",
+   "cat": "криминал",
    "lat": 56.4612,
    "lng": 61.1075,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "газета",
+   "coordinates": [
+    61.1075,
+    56.4612
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -1023,7 +1631,11 @@
    "lat": null,
    "lng": null,
    "cat": "аварии",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -1031,10 +1643,17 @@
    "text": "В Екатеринбурге банк обязали вернуть 7 млн клиенту, обманутому мошенниками    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13VFg1WGRmek5VMFIyZjc4cFdzUjZ3WENCS0NiMUNkRkdNOEFBTEhZd2JUWWp1VDZkS05aTnN0N3hMbm9tejF3X05JbWl5YzVHd0VRc0UybzVoZWVZazJMVGVicUE3NGo3TjRlaEhB?oc=5",
    "date": "2026-12-28T16:11:40+05:00",
+   "cat": "криминал",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Криминал",
@@ -1045,7 +1664,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -1056,7 +1679,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:ДТП",
@@ -1064,10 +1691,17 @@
    "text": "На трассе Екатеринбург — Курган из-за ДТП ограничили движение    URA.RU",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oelpjYTJYNkNDX3gySFNSQnpzVEtnNTRCbmFDV1IzWmdWeTV5Mml6R21EWnR1OHhNbkQ5ZWM2b2hjNXhzV2c4?oc=5",
    "date": "2026-12-28T15:19:00+05:00",
-   "lat": 56.13945,
-   "lng": 62.96875,
    "cat": "дтп",
-   "district": null
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -1075,10 +1709,17 @@
    "text": "Прапорщик ФСИН из Свердловской области рассказал о пожаре, в котором погибла его семья    Uralweb",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMlN6WlNRSU5UREVVTTluWmFxMWV5Z2lDeHRJc1ZyRHp5UEQwelZjY0xCZWhOYjdlSDJCTG1qZ3BDM2VkU25YYTkyanhydmRSbm9nX19kazdNbG5FLWVYelRFVkVGU0syMEo5cjkwZnlJYzhtcF9wM0EwT0Vlcnk3MEV3NzA5aFZKWWEyeG9TLXFTc2tHN0M5bkFpUDAzcklHSm1rR2VuNEp3bEJreXlDQk85dnNIVnZlcWlmM0hJN2xwdTFnbVNnUEF6YWlQTzQ?oc=5",
    "date": "2026-12-28T13:40:00+05:00",
+   "cat": "пожар",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -1086,10 +1727,14 @@
    "text": "Водитель на люксовой иномарке разбился на уральской трассе — кадры ДТП    Е1.ру",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxblgwSzRwUlptRFR5dEhBYU9ISXB0SFFLTV9SQ284NlRRblozakxjSGFWWS14WDM3bWJsNzlNeFlDN3d4dkg1MHBfX2dIQXFaUEpHTGFzMW1hOHhORFBkRURGSQ?oc=5",
    "date": "2026-12-28T12:23:51+05:00",
-   "lat": 56.6743,
-   "lng": 61.0806,
    "cat": "дтп",
-   "district": null
+   "lat": null,
+   "lng": null,
+   "district": "Орджоникидзевский",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "урал",
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -1100,7 +1745,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Пожары",
@@ -1108,21 +1757,17 @@
    "text": "В Екатеринбурге при пожаре в девятиэтажке самостоятельно вышли 50 человек    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWU3QtNnJYNFQ3aFpIWmVqTk95N2JYYzlEZXJ1d1NsQzJjdGpVRXVERGF4Ymt2NEpReDlmZXByT0N6dlZBbTkxVF9JajlFVXpoLUpJbHg0RlFJekVFc3dWWjBCTkYzYUxEb2t5NXJ0WVRsVjNq?oc=5",
    "date": "2026-12-28T09:11:07+05:00",
+   "cat": "пожар",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "Курьера мошенников приговорили к четырем годам за попытку забрать монеты на 166 млн рублей",
-   "text": "Курьера мошенников приговорили к четырем годам за попытку забрать монеты на 166 млн рублей    ГИПОРТ",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaU1HWU1hOTdzTEZsbGJOZEFJR2lLZFVlZENMaGxxbDNwYzhrLVdHc1VSMFBMNERfME5ZT2tpMmFEQTZqTmV5QVVUcmYxZmpua2dXSlNMR2JvczI0aG5FVmVudDQ0eXNGZ2FORE5TbWNzNEhvOXZ3X1EwU1VHc0RLczAxNk9DckxpNjNmcF80OTNKNS1LdXRsMERmNk54aU42ZE5RaFpJYnFfa0V4UGcycjFVdHRBSWNCT3BQNTk4U0taZmlIT3c?oc=5",
-   "date": "2026-12-28T08:58:47+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -1130,10 +1775,17 @@
    "text": "В Екатеринбурге полсотни человек эвакуировали из девятиэтажки из-за пожара    Европейско-Азиатские Новости",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXQzZ2VsZE5Rbzdub3dhMUIzNFBpRFlRQ2JXTGh5SE1xU0JocHhZZVlOd1hyc1pVa0ZJY3JYTTdvOWNZejcwUzQ3cV8zNFlaelY3c01KSmJKRFJmaHBNMXNta3VVUWVYR0dJUWVuNjVoYmdtU1Yzb1ZIVERqWmNZcXZOS0ZVMGlPMzJ6MzhIdkNoRVVZdjRkOU9SX0Q1N203bDJsTi1LOHNqdXg4eDEwOUw3M3pudUdiODdNRXctbG02UQ?oc=5",
    "date": "2026-12-28T08:07:52+05:00",
+   "cat": "пожар",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -1141,10 +1793,14 @@
    "text": "50 человек эвакуировались из девятиэтажки на Сортировке из-за пожара · EIA    eia.media",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1kwblFBOTk4RmhEQWxKZl9ySWxqdjdBV3BhSjJMc19hYTFJNGZheGlFc1hhRVE4a1VkMmtfYlJKOHJQNEJqb2t4Q1VEWnlNbVA0elI4dFhzREhUamoyeS1vRm5sNTZKc2YtUk13dS1ldElENkJGUU5hN212bHNkTXRiZlI1SnQ3Ml9BTXhZY2lTbldPa3IyOE5FNW1ncHg2NWMzSE9SdVo5c2M?oc=5",
    "date": "2026-12-28T06:45:10+05:00",
-   "lat": 56.8724,
-   "lng": 60.5286,
    "cat": "пожар",
-   "district": "Железнодорожный"
+   "lat": null,
+   "lng": null,
+   "district": "Железнодорожный",
+   "location_type": "district",
+   "accuracy": "district",
+   "location_name": "сортировка",
+   "coordinates": null
   },
   {
    "source": "Google:Тревоги",
@@ -1155,7 +1811,11 @@
    "lat": null,
    "lng": null,
    "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:Криминал",
@@ -1166,7 +1826,11 @@
    "lat": null,
    "lng": null,
    "cat": "криминал",
-   "district": null
+   "district": null,
+   "location_type": null,
+   "accuracy": null,
+   "location_name": null,
+   "coordinates": null
   },
   {
    "source": "Google:ДТП",
@@ -1174,10 +1838,17 @@
    "text": "Два ДТП с четырьмя машинами произошли под Екатеринбургом    tagilcity.ru",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQnpMa2ZHdmVfYlpycFo0eWNqV3hXWTRnYnFGaWszZTRLem13R29LUm5zZVFIRGh1MnFRNVpFc0tOYXlWOGw1enZramlFUUZIZUQ0M0U0bklic04zYllhUmJzdHF0R3ZHekw0TGpGdmJISWN2My1FTXZnSWJHS2MtYWt2SnpDMHp2OWtpY1lTUmM3TWJaRk43QW5heWZFcUczUi1rX2QxWQ?oc=5",
    "date": "2026-12-27T16:03:11+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -1188,7 +1859,14 @@
    "lat": 56.86876,
    "lng": 60.19902,
    "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "road",
+   "accuracy": "approximate",
+   "location_name": null,
+   "coordinates": [
+    60.19902,
+    56.86876
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -1196,10 +1874,17 @@
    "text": "Две аварии произошли на 19-м километре Серовского тракта вечером 26 декабря    Тагил Лайф",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2Y1THAzcWl2aXJfVmFDMWQ0UF9nWUt1UE53SUhveTRGS3B4Y3ZGdVI2VlJIZjNGUUtpZ1ZvQk1iZEFpRE0wbTFfNlE4aGdqbWJuTXBnc0hZSWV0aUNna0FZNTQ0SXlBSkwydW84NUc1NnBGTkpHdVN2VTNuZEgxV2phOTFrZmFHeGRIUjlsV2JPMWxoajVZN1lxZ0Q4MnFPY1dqUlRkRDV3UQ?oc=5",
    "date": "2026-12-27T11:31:00+05:00",
-   "lat": 56.98719,
-   "lng": 60.44121,
    "cat": "аварии",
-   "district": null
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:Пожары",
@@ -1207,10 +1892,17 @@
    "text": "В Свердловской области при пожаре погибла семья сотрудника СИЗО-4    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NTzM3cFRPekE2R3duVGZYbFlzay0xNE1BaU5yY0FRdWxXZFdlMzZTLWJCUGJwV2hiUUUwV2FFdjRqUGhJcGJ4Tjg2dHJQRnV6ZkVBUUNoRlpSeW0zT0xKSWZMNlVCUXVmV1RkRUctRXI0OW15?oc=5",
    "date": "2026-12-27T11:26:31+05:00",
+   "cat": "пожар",
    "lat": 56.1958,
    "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "свердловск",
+   "coordinates": [
+    58.3484,
+    56.1958
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -1218,10 +1910,17 @@
    "text": "На Серовском тракте под Екатеринбургом произошло массовое ДТП    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WUEVPekhSUnN1bUpYYkdfVFdQSFQwVDZ5N3RoMUVUNzBZWUJoUGxPMHRGTXVleVE3YjBKVVVaTUlJME1LM0RQYU16dFAyckprSm0yWW1zNXhDczc2Zlo4R25xU2pDaEFyTjNRbk5zMl9tU0Ra?oc=5",
    "date": "2026-12-27T09:34:46+05:00",
-   "lat": 57.24945,
-   "lng": 60.34375,
    "cat": "дтп",
-   "district": null
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:Тревоги",
@@ -1229,10 +1928,17 @@
    "text": "Ракетная опасность объявлена в Тульской, Калужской и Орловской областях    prospect.com.ru",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdCOVhFYkF2dEhZQ1VWS1E4MXRvS0Y0Vk4wQ2luaE1ZTWgzUHlJNlhRMGRuUmRaREtXUFczdXVzU3dRUnpabjBTNWk3cVBFTmJmX0x6ejlvZE1Zd1pTeWdxaGRUSUl0THBKTnlSSW9zaFQtcFZSRHcwam9BWXdQcGpvUkhJZEZ6eFoteW9ZcVE5ckpobS1TVXd6cnN5VjZacDlYSlU1cHFEQXV1a2FDb1d3?oc=5",
    "date": "2026-12-27T07:13:26+05:00",
+   "cat": "тревога",
    "lat": 56.7633,
    "lng": 61.745,
-   "cat": "тревога",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "орлов",
+   "coordinates": [
+    61.745,
+    56.7633
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -1240,10 +1946,17 @@
    "text": "На 19-м километре дороги «Екатеринбург – Нижний Тагил – Серов» произошло два ДТП    eia.media",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkQ0YloyYkx3MFBaaU9HSi1ZcHRjTUIwOE93VDdpclF2bTNqX3BCclZVNlBQUU9zbW5DVm9RV3ppQjJxX2JRN0FLRUNCcWRfNFQzY1gxOHFJeWF1SkpUSXJEbjQ2V3pqSDRHUXFKbHNSd19zc0RTRGFpWmw5TFFSUmplZXpnZXAzOFlBNmZXQ3BRVGMxTXh0QjB4azJsaENyTERpekpDQVVCYXZWeVhMOTBB?oc=5",
    "date": "2026-12-27T07:12:46+05:00",
-   "lat": 56.98719,
-   "lng": 60.44121,
    "cat": "дтп",
-   "district": null
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   },
   {
    "source": "Google:ДТП",
@@ -1251,10 +1964,17 @@
    "text": "Шестилетний ребёнок пострадал в тройном ДТП в Екатеринбурге · EIA    eia.media",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JKaGxmZl9OQ21hUzYzOTJ3cXcwM29jZ240a2Fwcnl3eEVaVGE0UkRQNUtEazhhaUJXU3FLYmwyYl9wc01lWC1DaTQzeVpXeTRyNFByMklHWDMxbENxbmtPN0Z2Nl9HMkUwbmVDRm9sSTZMOEFwUFcwbnYwcDVVeXJBZVZZcnEwR0R4QkhMN1JKNW9vRVhqbTFxY2JOSjZtamc?oc=5",
    "date": "2026-12-27T01:47:42+05:00",
+   "cat": "дтп",
    "lat": 56.8389,
    "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
+   "district": null,
+   "location_type": "settlement",
+   "accuracy": "approximate",
+   "location_name": "екатеринбург",
+   "coordinates": [
+    60.5975,
+    56.8389
+   ]
   }
  ]
 }
