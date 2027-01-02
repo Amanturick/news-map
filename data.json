@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T02:41:47.217173+00:00",
- "count": 114,
+ "updated": "2027-01-02T03:40:55.804878+00:00",
+ "count": 117,
  "events": [
   {
    "source": "Google:ДТП",
@@ -191,6 +191,17 @@
   },
   {
    "source": "Google:Пожары",
+   "title": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости",
+   "text": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VPeUdab1VfQ19UM3NQZUhnSFI0TGQtMEowbEZPUG02a2pRNnNFWkp6UUstTVVuNmZCNjE5NGx5VGdFQnlzbjRZMzJNLXZqSHpDSkFyRjZQV1ZtZ0ZLTkpmVGpITnpwVkgtdXNVZkV4UlNUSmhNb3ZJRFJDOGM4dGF1T0Vwbl9hRmI1cTRiU1lqVV9FcWVjVVRHcUdrdUk?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
    "title": "Пожар на свалке: в районе «Сима-ленда» вспыхнул строительный мусор | ОТВ - Новости",
    "text": "Пожар на свалке: в районе «Сима-ленда» вспыхнул строительный мусор | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXJhelVNXzlaYVprcW1iZzktSXhFU3dIZkU3dmZkZy1zNnNBQ3VSQTg2ODhwSl9JdDB4bUNqUTBXd24xY0N6VzhlZElhVWhHdFR1TXhxZU1EcHZzZ3dLMWVqOHJZRThKVDhfUk90QV9jZG5jUGFFcUk3dGJ2V2pWaFgyMTV4T2pWU2h1Q3dRdzBqT1Z1YkE?oc=5",
@@ -220,17 +231,6 @@
    "lat": 58.4395,
    "lng": 64.8785,
    "cat": "криминал",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
-   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "тревога",
    "district": null
   },
   {
@@ -498,6 +498,17 @@
    "district": null
   },
   {
+   "source": "Google:Тревоги",
+   "title": "Ракетная опасность на Кубани 30 декабря: что делать жителям — инструкция МЧС",
+   "text": "Ракетная опасность на Кубани 30 декабря: что делать жителям — инструкция МЧС    BFM Кубань",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PN0pDQWhMa3dBZ05XTmhUY0RQVzd3QmhwS3plc3pCMlhaUHdLTm9zTXowVVVRdXlZN1VnRGNxamZDR1dkVGc?oc=5",
+   "date": "2026-12-30T17:07:31+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
    "source": "Google:Пожары",
    "title": "В свердловском поселке на пожаре погиб мужчина",
    "text": "В свердловском поселке на пожаре погиб мужчина    РИА Новый День",
@@ -729,7 +740,7 @@
    "district": null
   },
   {
-   "source": "Google:Аварии",
+   "source": "Google:ДТП",
    "title": "СК расследует дело о прорыве трубы в квартире на Рощинской в Екатеринбурге",
    "text": "СК расследует дело о прорыве трубы в квартире на Рощинской в Екатеринбурге    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zX2xQZWpPN19IcWhKeWdUam96WFRwbnNMc3VVU2NxdDVrWUo0Rkp0QmdONkZtZV84djBEV0V1VUlQQk5pSzhGMEFCZkRaNHljUklwaUt5YXBMX3Y2UG9EUlJ3VzdQbE1PMkFERC1ic0E?oc=5",
@@ -938,6 +949,17 @@
    "district": null
   },
   {
+   "source": "Google:Пожары",
+   "title": "Прапорщик ФСИН из Свердловской области рассказал о пожаре, в котором погибла его семья",
+   "text": "Прапорщик ФСИН из Свердловской области рассказал о пожаре, в котором погибла его семья    Uralweb",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMlN6WlNRSU5UREVVTTluWmFxMWV5Z2lDeHRJc1ZyRHp5UEQwelZjY0xCZWhOYjdlSDJCTG1qZ3BDM2VkU25YYTkyanhydmRSbm9nX19kazdNbG5FLWVYelRFVkVGU0syMEo5cjkwZnlJYzhtcF9wM0EwT0Vlcnk3MEV3NzA5aFZKWWEyeG9TLXFTc2tHN0M5bkFpUDAzcklHSm1rR2VuNEp3bEJreXlDQk85dnNIVnZlcWlmM0hJN2xwdTFnbVNnUEF6YWlQTzQ?oc=5",
+   "date": "2026-12-28T13:40:00+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "пожар",
+   "district": null
+  },
+  {
    "source": "Google:ДТП",
    "title": "Водитель на люксовой иномарке разбился на уральской трассе — кадры ДТП",
    "text": "Водитель на люксовой иномарке разбился на уральской трассе — кадры ДТП    Е1.ру",
@@ -1006,7 +1028,7 @@
   {
    "source": "Google:ДТП",
    "title": "Два ДТП с четырьмя машинами произошли под Екатеринбургом",
-   "text": "Два ДТП с четырьмя машинами произошли под Екатеринбургом    tagilcity.ru",
+   "text": "Два ДТП с четырьмя машинами произошли под Екатеринбургом    TagilCity.ru",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQnpMa2ZHdmVfYlpycFo0eWNqV3hXWTRnYnFGaWszZTRLem13R29LUm5zZVFIRGh1MnFRNVpFc0tOYXlWOGw1enZramlFUUZIZUQ0M0U0bklic04zYllhUmJzdHF0R3ZHekw0TGpGdmJISWN2My1FTXZnSWJHS2MtYWt2SnpDMHp2OWtpY1lTUmM3TWJaRk43QW5heWZFcUczUi1rX2QxWQ?oc=5",
    "date": "2026-12-27T16:03:11+05:00",
    "lat": 56.8389,
@@ -1061,7 +1083,7 @@
   {
    "source": "Google:Пожары",
    "title": "Три человека погибли при пожарах в Свердловской области за сутки",
-   "text": "Три человека погибли при пожарах в Свердловской области за сутки    tagilcity.ru",
+   "text": "Три человека погибли при пожарах в Свердловской области за сутки    TagilCity.ru",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1BmQ3Jsb1F0TE5jQ2hKUzVLaElfX0hvWk1KMU5iSS1iSElTWE55SkhWRkItTnRIQjdMWTlWLUp1bjNtMDYxLS1ob0oyRmJkdHFyb3h3NnRTVk5CWkxuLUh0LXlnNTZ6RXlNM1Brbm1KeWtsMGlQcEhKa1dUMUFpdVBGUEpQazhHMG45OUNQc3JvRlB2STJnY3dqakl2Ql81NXVpUk0zd3V6ZGRrc1RHMQ?oc=5",
    "date": "2026-12-27T10:34:30+05:00",
    "lat": 56.1958,
@@ -1231,6 +1253,17 @@
    "date": "2026-12-26T11:03:36+05:00",
    "lat": null,
    "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
+   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
+   "date": "2026-12-26T11:00:00+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
    "cat": "тревога",
    "district": null
   },
