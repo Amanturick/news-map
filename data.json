@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T07:47:47.581835+00:00",
- "count": 122,
+ "updated": "2027-01-02T08:38:22.114385+00:00",
+ "count": 120,
  "events": [
   {
    "source": "URA.RU",
@@ -91,17 +91,6 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
-   "title": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате",
-   "text": "В Екатеринбурге водитель автомобиля сбил курьера на электросамокате    Невский городовой",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6TGVsZmNBRVVIdHdBdWtWZnBPdmJfNTVJMXpHTFlmM2FvM09ZdkFqSVZYdmYyYjRLWEhXd29GQXFoVEFDMUNPTk5iRXgwd1BFUWEw?oc=5",
-   "date": "2027-01-01T17:11:15+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
    "source": "URA.RU",
    "title": "Пригород Владивостока остался без электричества в первый день года",
    "text": "Жители пригорода Владивостока столкнулись с аварийным отключением электричества 1 января.",
@@ -180,28 +169,6 @@
   },
   {
    "source": "Google:ДТП",
-   "title": "Мотосообщество требует расследования ДТП, в котором пострадала мотоциклистка | ОТВ - Новости",
-   "text": "Мотосообщество требует расследования ДТП, в котором пострадала мотоциклистка | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWVBSnlZejdPRm5PNC1JVDNiY21YdWtNZkJSTUpVTFQ4R0JsV08zZ3Fab3NKVXRGZGVLX002N3ZwQWZ3WWsxZmdLa3JybVJfUjVZTlpmT2prR2YtRW1iSDh1NXNXSG5LYVdkMmlkNDZfVExZSVJ1cmZOdHVSSlpvM1RGM0d1cC02Y2NHT0JtejlScExQNS0xeENEUEdTRnNmR0h5UkJlOF9Ea0k?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 58.7823,
-   "lng": 61.8669,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
-   "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
    "title": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости",
    "text": "Водитель в Тугулыме устроил ДТП при попытке скрыться от ДПС | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenZ4Tk9BbG9MWnpYUmFjMFJMU0xRdWdzQXNUaG1yUzRzejJ3Y01Rdy1hUkJBeS1tSjR1eS1lWU43TjMxWklDRFpHcWRCeFYwbTZCR3NDZ21wQ2NzZzJ2VVZ0Q3lRWklUdkQ1MDdiTUtWWER4bGVQdWtfMzh4VHhOUXdmQjhsdldxNHRRUkN6NA?oc=5",
@@ -220,6 +187,17 @@
    "lat": 56.905,
    "lng": 59.945,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
+   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "криминал",
    "district": null
   },
   {
@@ -421,6 +399,17 @@
    "district": null
   },
   {
+   "source": "Google:Пожары",
+   "title": "В Ярославской области в пожаре пострадал подросток",
+   "text": "В Ярославской области в пожаре пострадал подросток    76.ru",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMk41dlNnc3R4Z0JGYTM2bjdEdHlibVNqd29GWnRFSTFTRmw4SU1uTkdnM2lhekpFZ2M2SHA4azNucVZXOUtYYmNyTVA4eU5tYkVaQjc3ek5TTzhfeXhyX3FOLW1TMUJTSlE?oc=5",
+   "date": "2026-12-31T13:17:01+05:00",
+   "lat": 57.7737,
+   "lng": 62.0755,
+   "cat": "пожар",
+   "district": null
+  },
+  {
    "source": "Google:Криминал",
    "title": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты",
    "text": "Мошенники рассылают поддельные уведомления о штрафах от имени Госуслуг и ФССП для кражи данных электронной почты    Реальный Тагил",
@@ -506,6 +495,17 @@
    "lat": 56.8389,
    "lng": 60.5975,
    "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
+   "title": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости",
+   "text": "Страшное ДТП на Тюменском тракте: погибли пятеро, в том числе дети | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzZwdVlGcmZXU3p1bzNlcUZiR1ZRWWVwVVJJbUxpLV9GUGhQeHZzR1ZSVUFnOVhoS2UyYnVDQU5WMW5MUm5Mc1U3SldHWWtxYUlmWW5PSkpwM1l2cFNaVGRPR1BzMHRiOXl6VjNJaFVpNlc5S0t5LWlkbENJTmJWVU9ZWjV0aGE3VDdCR2Y4VDBJT3hyeFlxdEtscw?oc=5",
+   "date": "2026-12-31T09:44:21+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "дтп",
    "district": null
   },
   {
@@ -719,6 +719,17 @@
   },
   {
    "source": "Google:Тревоги",
+   "title": "Угроза атаки беспилотных воздушных судов объявлена в Марий Эл",
+   "text": "Угроза атаки беспилотных воздушных судов объявлена в Марий Эл    ФедералПресс",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Eem9FMjgxQm5va0I3b0Zmd1NDZ1U3U0t0VGJRclZZQWpWUDJYbTNHRlBwUVd0d3NXNjFCbTZfRVNDWnc3aXRqMDVHbGlwdHVYS3djOThB?oc=5",
+   "date": "2026-12-30T01:20:00+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
    "title": "В Волгоградской области объявлена ракетная опасность в ночь на 30 декабря",
    "text": "В Волгоградской области объявлена ракетная опасность в ночь на 30 декабря    Новости Волгограда и Волгоградской области",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTjh5N1BtclJSZWtlZWgwOTc2Mk45a0ZmdVljZHhhMm1nSHpmNnQ5UERzV09pVTUtaDJNcjhkUGt5Xy1mSHRtWlRzNExfWE1hbDRfMExIbnlUb1FJWHR4R2lWZnA?oc=5",
@@ -759,17 +770,6 @@
    "lat": 57.6597,
    "lng": 59.6535,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "Житель Екатеринбурга через суд обязал банк вернуть ему 7,9 млн рублей, украденные мошенниками",
-   "text": "Житель Екатеринбурга через суд обязал банк вернуть ему 7,9 млн рублей, украденные мошенниками    Uralweb",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWDgtVDF6dWNqMzBYV2JnQjVSaVRreTgyelk5a183VGxTZXB2dzBPRmdleXV4SHpJMW9kZXNNMmZuZENDcUJ6MG9sZzBXRlVoNWZHbTdHYnpSSENncldMMXFxV0thanJOdzZKUnVfLXRxR2VYUGVkZE80UDZQb0NfamJXTlE2SklvZkk5VkpSc1RpNXhNMzMwYUtWaG1POWhRcEJ0S3htSlZBS3c2bmVEMGFnODN1M0k0dTR2bnZhTjJQZ2ZHMDdxdDk3bkkxdV9yNEhwSlFnWQ?oc=5",
-   "date": "2026-12-29T17:17:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
    "district": null
   },
   {
@@ -1191,17 +1191,6 @@
    "district": null
   },
   {
-   "source": "Google:Пожары",
-   "title": "Три человека погибли при пожарах в Свердловской области за сутки",
-   "text": "Три человека погибли при пожарах в Свердловской области за сутки    TagilCity.ru",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1BmQ3Jsb1F0TE5jQ2hKUzVLaElfX0hvWk1KMU5iSS1iSElTWE55SkhWRkItTnRIQjdMWTlWLUp1bjNtMDYxLS1ob0oyRmJkdHFyb3h3NnRTVk5CWkxuLUh0LXlnNTZ6RXlNM1Brbm1KeWtsMGlQcEhKa1dUMUFpdVBGUEpQazhHMG45OUNQc3JvRlB2STJnY3dqakl2Ql81NXVpUk0zd3V6ZGRrc1RHMQ?oc=5",
-   "date": "2026-12-27T10:34:30+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
-  },
-  {
    "source": "Google:ДТП",
    "title": "На Серовском тракте под Екатеринбургом произошло массовое ДТП",
    "text": "На Серовском тракте под Екатеринбургом произошло массовое ДТП    Newsroom24",
@@ -1331,17 +1320,6 @@
    "lat": 56.905,
    "lng": 59.945,
    "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Тревоги",
-   "title": "1,5 часа сохранялась ракетная опасность в Свердловской области",
-   "text": "1,5 часа сохранялась ракетная опасность в Свердловской области    Открытый Лесной",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9INjYyS3hSUzlCZDlhRGdnRUphdkc1eUhTLS1KWFNobmRpOU1LdGdOZGxrT2hKVG5OWTl4cU1hWEhlZw?oc=5",
-   "date": "2026-12-26T12:57:32+05:00",
-   "lat": 58.6364,
-   "lng": 59.7897,
-   "cat": "тревога",
    "district": null
   }
  ]
