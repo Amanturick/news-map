@@ -53,6 +53,24 @@ DISTRICTS = {
 }
 
 
+# Приблизительные центры районов — только чтобы событие «в Уралмаше»
+# имело кандидата; на карте точка для district-уровня не ставится.
+DISTRICT_CENTERS = {
+    "лиственн": (56.770, 60.520), "хрустальн": (56.800, 60.600),
+    "перегон": (56.830, 60.680), "заречн": (56.810, 60.630),
+    "вокзальн": (56.840, 60.620), "горнозаводск": (56.830, 60.650),
+    "палкино": (56.860, 60.660), "втуз": (56.850, 60.650),
+    "изоплит": (56.820, 60.620), "калиновск": (56.800, 60.580),
+    "жби": (56.810, 60.600), "комсомольск": (56.820, 60.660),
+    "пионерск": (56.800, 60.680), "шарташ": (56.790, 60.660),
+    "компрессорн": (56.840, 60.560), "малый исток": (56.860, 60.600),
+    "синие камни": (56.870, 60.580), "глубокое": (56.880, 60.620),
+    "мостовка": (56.850, 60.550), "уралмаш": (56.870, 60.650),
+    "эльмаш": (56.890, 60.630), "козловск": (56.830, 60.530),
+    "ягодн": (56.860, 60.570),
+}
+
+
 @dataclass(frozen=True)
 class Entry:
     name: str          # нормальная форма (ключ справочника)
@@ -70,6 +88,8 @@ class Directory:
             self.entries[name] = Entry(name, lat, lng, district)
         for name, (lat, lng) in SETTLEMENTS.items():
             self.entries.setdefault(name, Entry(name, lat, lng, None))
+        for name, (lat, lng) in DISTRICT_CENTERS.items():
+            self.entries.setdefault(name, Entry(name, lat, lng, DISTRICTS.get(name)))
         # индексы для ускорения: первая буква -> имена
         self._by_first: dict[str, list[str]] = {}
         for n in self.entries:
@@ -100,3 +120,7 @@ class Directory:
             if name.startswith(key) or key.startswith(name):
                 return dist
         return None
+
+    def is_district(self, name: str) -> bool:
+        """Имя — внутрегородской район/микрорайон (не населённый пункт)?"""
+        return self.district_of(name) is not None

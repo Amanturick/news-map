@@ -64,6 +64,37 @@ class TestResolve(unittest.TestCase):
         self.assertGreaterEqual(r.confidence, 0.0)
         self.assertLessEqual(r.confidence, 1.0)
 
+    def test_district_accuracy(self):
+        # только район — случайную точку не ставим
+        r = geo.resolve("Пожар в Уралмаше, эвакуировали жителей")
+        self.assertIsNotNone(r)
+        self.assertEqual(r.accuracy, "district")
+        self.assertIsNone(r.lat)
+        self.assertEqual(r.district, "Орджоникидзевский")
+        self.assertEqual(r.coordinates, None)
+
+    def test_approximate_accuracy(self):
+        r = geo.resolve("Авария в Пышме, без электроэнергии")
+        self.assertIsNotNone(r)
+        self.assertEqual(r.accuracy, "approximate")
+        self.assertIsNotNone(r.lat)
+
+    def test_exact_house_number(self):
+        # exact требует Nominatim; без сети допустим approximate
+        r = geo.resolve("ДТП на улице Малышева, 22")
+        self.assertIsNotNone(r)
+        self.assertIn(r.accuracy, ("exact", "approximate"))
+        if r.accuracy == "exact":
+            # Малышева 22 — Ленинский район, центр (~56.83, 60.59)
+            self.assertAlmostEqual(r.lat, 56.83, delta=0.05)
+            self.assertAlmostEqual(r.lng, 60.59, delta=0.05)
+
+    def test_street_normalized(self):
+        # падежи улиц нормализуются в именительный для Nominatim
+        self.assertEqual(geo._nom_street("хмелевской"), "Хмелевская")
+        self.assertEqual(geo._nom_street("урицкого"), "Урицкого")
+        self.assertEqual(geo._nom_street("мальцева"), "Мальцева")
+
 
 if __name__ == "__main__":
     unittest.main()

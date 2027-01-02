@@ -348,16 +348,20 @@ def main():
             seen.add(key)
             # Трасса Р-354 (Екатеринбург — Шадринск — Курган): точка на трассе
             # северо-восточнее города, конкретное место неизвестно
+            road_flag = "settlement"
             if "р-354" in low:
                 latlng, district = (56.95, 60.70), None
+                road_flag = "road"
             else:
                 km = km_point(low, it["title"])
                 if km:
                     latlng, district = km, None
+                    road_flag = "road"
                 else:
                     hw = highway_point(low)
                     if hw:
                         latlng, district = hw, None
+                        road_flag = "road"
                     else:
                         res = geo_mod.resolve(low, source_local=local) if USE_GEO else None
                         if res:
@@ -366,12 +370,20 @@ def main():
                             latlng, district = geocode(low)
                             if not latlng:
                                 latlng = nom_search(low, gcache)
-            if latlng:
+            if res and USE_GEO:
+                it.update(cat=cat, **res.to_event_fields())
+            elif latlng:
                 it.update(lat=round(latlng[0], 5), lng=round(latlng[1], 5),
-                          cat=cat, district=district)
+                          cat=cat, district=district,
+                          location_type=road_flag,
+                          accuracy="approximate",
+                          location_name=None,
+                          coordinates=[round(latlng[1], 5), round(latlng[0], 5)])
             else:
                 # Место определить не удалось: в списке будет, на карте точки нет
-                it.update(lat=None, lng=None, cat=cat, district=None)
+                it.update(lat=None, lng=None, cat=cat, district=None,
+                          location_type=None, accuracy=None,
+                          location_name=None, coordinates=None)
             events.append(it)
     events.sort(key=lambda e: e["date"], reverse=True)
     events = events[:200]
