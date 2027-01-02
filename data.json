@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-02T09:32:14.758241+00:00",
- "count": 121,
+ "updated": "2027-01-02T10:29:09.470216+00:00",
+ "count": 120,
  "events": [
+  {
+   "source": "Google:Пожары",
+   "title": "МЧС сообщило о десятках пожаров в Свердловской области за сутки",
+   "text": "МЧС сообщило о десятках пожаров в Свердловской области за сутки    АБН24",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUFvQ3dVMkJuMThJcGdqV3pHdFh3LTU4aVFTdVh2TDByUWVPbFpIb0JqV0owbmFGY0ZZRjFhM2ptVkhOeHBSNGcyTHFJbXgtXzlKY3JEbnZTbFNXSXE3UDF2YjA3Y1pGMjFSWHBJekVnbWdnNEZST3Z4RlowMnNOOXhxYW1faWpFTkFxaHdJMWN0dHljZDNUdkJaMzI2dHZaeXBzYVdMdFN1YkVvZ2xmV3UzU0lUOUNuVmc?oc=5",
+   "date": "2027-01-02T15:18:00+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "пожар",
+   "district": null
+  },
   {
    "source": "URA.RU",
    "title": "Многодетная семья погибла в пожаре, школьник прорывался на урок с ножом: резонансные ЧП в ЯНАО",
@@ -10,6 +21,17 @@
    "date": "2027-01-02T14:00:00+05:00",
    "lat": 56.5076,
    "lng": 60.8714,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожарные в Верхней Салде нашли тело мужчины в горящем гаражном боксе",
+   "text": "Пожарные в Верхней Салде нашли тело мужчины в горящем гаражном боксе    Newsroom24",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZOVBFWlBtS0xrOTZ3NnBVQVVlbHZ2QWtKbHFRdDA3Z2RYUmVlV2drM2J4RDJsOXNSb2VyeFdtU3I5NXBIdXpSRjFuQ1RrZV9tOENVSFIzRVZfdkFXV1FYamZxTVdhRXp4cXN1OG1hTkpWYlRj?oc=5",
+   "date": "2027-01-02T13:21:12+05:00",
+   "lat": 56.905,
+   "lng": 59.945,
    "cat": "пожар",
    "district": null
   },
@@ -238,6 +260,17 @@
    "title": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости",
    "text": "Крупный пожар на юге Екатеринбурга охватил 500 «квадратов» | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21SRFpRNGQwRUJSMXlzSm9wZGt6czhRcWJHUUtTbHBTb2ctTjdwVzlTQUo1aHNXMTRqU3BVcDVFVWFpa2lManVpZ0gtY3ZnOU11Y1Jjd1M4cGRCMVlFMUhacTdsYkl6VDdCd19fR0NNbU9adGZaeXhWdXgxcHFXSElZOGQxQ2c5NzZlNmFYTQ?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.8389,
+   "lng": 60.5975,
+   "cat": "пожар",
+   "district": null
+  },
+  {
+   "source": "Google:Пожары",
+   "title": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости",
+   "text": "Пожар в промзоне: в Екатеринбурге горит ангар с пластиковой продукцией | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VPeUdab1VfQ19UM3NQZUhnSFI0TGQtMEowbEZPUG02a2pRNnNFWkp6UUstTVVuNmZCNjE5NGx5VGdFQnlzbjRZMzJNLXZqSHpDSkFyRjZQV1ZtZ0ZLTkpmVGpITnpwVkgtdXNVZkV4UlNUSmhNb3ZJRFJDOGM4dGF1T0Vwbl9hRmI1cTRiU1lqVV9FcWVjVVRHcUdrdUk?oc=5",
    "date": "2027-01-01T10:30:00+05:00",
    "lat": 56.8389,
    "lng": 60.5975,
@@ -718,17 +751,6 @@
    "district": null
   },
   {
-   "source": "Google:Тревоги",
-   "title": "В Волгоградской области объявлена ракетная опасность в ночь на 30 декабря",
-   "text": "В Волгоградской области объявлена ракетная опасность в ночь на 30 декабря    Новости Волгограда и Волгоградской области",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTjh5N1BtclJSZWtlZWgwOTc2Mk45a0ZmdVljZHhhMm1nSHpmNnQ5UERzV09pVTUtaDJNcjhkUGt5Xy1mSHRtWlRzNExfWE1hbDRfMExIbnlUb1FJWHR4R2lWZnA?oc=5",
-   "date": "2026-12-30T00:54:08+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "тревога",
-   "district": null
-  },
-  {
    "source": "Google:Криминал",
    "title": "У жителя Миасса изъяли тысячу сим-карт для мошенников",
    "text": "У жителя Миасса изъяли тысячу сим-карт для мошенников    Ведомости Урал",
@@ -781,17 +803,6 @@
    "lat": 57.91,
    "lng": 59.982,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:Криминал",
-   "title": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру",
-   "text": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NZ3cydGh0dUdIVjg1YWcxaUpLLXBLR0RUczVvU3RZYzRDYWlqbkN6Y1MyMG1vM1RRSmNnNFhKZmcxTU9JT3FWY3Q0M2FFM3pOYzJEYzhTUmlaMm9tdjFCS3h3?oc=5",
-   "date": "2026-12-29T14:22:43+05:00",
-   "lat": null,
-   "lng": null,
-   "cat": "криминал",
    "district": null
   },
   {
@@ -1060,17 +1071,6 @@
   },
   {
    "source": "Google:Пожары",
-   "title": "Прапорщик свердловского УФСИН рассказал о пожаре, в котором погибла его семья",
-   "text": "Прапорщик свердловского УФСИН рассказал о пожаре, в котором погибла его семья    Европейско-Азиатские Новости",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVJvUm9UT3d1WEtrbEVTOF8zZ2N4eFVmWmd0MVJGMklZcVBUM0RKT3pqamY4OTNBZDdGSGtKLVY5Vzk2LWpKWGRqa09XSDBLS0ZoR3QyYzUxa3oyRGl4V1JiNmd4eksyQnlQbUtsbkFkVWRBNi1CbDN5Y2VaRzROVklFTmxpak1Yd3BoTTlqWVNRX0I2dG1ZeUI1UVdpWTZZYk5vam1SajFNVXRWZ3JPMENwR3MxSHVMWWxWcEtSSjZ3c3M?oc=5",
-   "date": "2026-12-28T13:55:35+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
    "title": "Прапорщик ФСИН из Свердловской области рассказал о пожаре, в котором погибла его семья",
    "text": "Прапорщик ФСИН из Свердловской области рассказал о пожаре, в котором погибла его семья    Uralweb",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMlN6WlNRSU5UREVVTTluWmFxMWV5Z2lDeHRJc1ZyRHp5UEQwelZjY0xCZWhOYjdlSDJCTG1qZ3BDM2VkU25YYTkyanhydmRSbm9nX19kazdNbG5FLWVYelRFVkVGU0syMEo5cjkwZnlJYzhtcF9wM0EwT0Vlcnk3MEV3NzA5aFZKWWEyeG9TLXFTc2tHN0M5bkFpUDAzcklHSm1rR2VuNEp3bEJreXlDQk85dnNIVnZlcWlmM0hJN2xwdTFnbVNnUEF6YWlQTzQ?oc=5",
@@ -1134,6 +1134,17 @@
    "lng": 60.5286,
    "cat": "пожар",
    "district": "Железнодорожный"
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "В аэропорту Сочи ввели ограничения на фоне угрозы атаки БПЛА",
+   "text": "В аэропорту Сочи ввели ограничения на фоне угрозы атаки БПЛА    ГИПОРТ",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0tiSi03NXZkU0RGV092eVdJbDNWU0ZwZ2JUa0tEZ2F1cHUzcGw2YnoxOWpMQm5oWmVadjVxX1lRWEtTUFJzWkhDa0hEbjBZNEo1UDZ5alRRMVMtNWRaWWJ5NG42ZTE4REM3T1dWX1FPQzBLSHNIM2FIbkZ1Z3luZExaLXUyNFlTa05QYjhZX1NKanVKNlIweE1EU1JFMlRoa0E?oc=5",
+   "date": "2026-12-28T04:19:39+05:00",
+   "lat": null,
+   "lng": null,
+   "cat": "тревога",
+   "district": null
   },
   {
    "source": "Google:ДТП",
@@ -1306,28 +1317,6 @@
    "text": "В Верхней Салде 38 домов остались без отопления и горячей воды из-за аварии на теплосетях    Областная газета | Свердловская область",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KbFc0NllEdFpRaDh6SkFleEhiMXlKSXE1a0xwMUJvVUtSWlUtbDJDajBxYWVQLVJLbXpDc29yU1NkZHVmSXF1eHpjRW1ydmNWQ1dN?oc=5",
    "date": "2026-12-26T15:34:26+05:00",
-   "lat": 56.905,
-   "lng": 59.945,
-   "cat": "аварии",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "При пожаре в жилом доме в Свердловской области погибли 4-летний ребёнок и двое взрослых",
-   "text": "При пожаре в жилом доме в Свердловской области погибли 4-летний ребёнок и двое взрослых    Вечерние ведомости",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRzQydG44MUEtbkUtc3JRU21pODJISVN5Vy1xT25QRklhWGdaN2daZnFiWmh0WnFJSzM5elVheU9IOEVWLThuMjU3NHBrNzdobDNCUWN1UnEtSDE4cEdGRDdRN0VVbHU5TTlUOTIwajhISERYdzU4WW9xazFNUVI3NEh5a2ZoVFZzLWZZVVNlZlhTVFp2ZWxWMkV1Q01vb0dtLWo5U3VHQ0UzYUZmSWczNHp1MlhqSWd3eGhoczJDZFVnQXBPRXN3eUtEbTY1M0lIa1QtWWl4elh5YXBs0gHiAUFVX3lxTE5qNXMyRTFJMGhDb1RBYVZlZ0JZQWpkbHFSdDV1aU5xZHhwcVVYWFNiYkMtNi1tM2pKMGFvYnVpSjRSYVlucmZ6OUhXMlItSXA2SVc0SGRVTGJEMkRJUmxjS0dFeFRNMDBvcFBEYmVFLWxBRXBOSENvdHpQcE9tb3cxSVFBaFNkOTJoajlTN1RvZWwyb2Yxdkd0emdKc3dYc2xoeTJDM3NacEhBeE9xMVVqVXhJcTFNekJDazdFQndzTTNnc0JOWHdYREw4alZKbDlqb0E2ZDFncENYU0taazV0YUE?oc=5",
-   "date": "2026-12-26T14:54:56+05:00",
-   "lat": 56.1958,
-   "lng": 58.3484,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Аварии",
-   "title": "В Верхней Салде авария на теплосетях оставила 38 домов без тепла",
-   "text": "В Верхней Салде авария на теплосетях оставила 38 домов без тепла    Newsroom24",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0V3NEbWdYdEVDbm1KbjBtMmtQbENjN1Jnc1U1Qm0xRnF6OTQ5SHZLcXl5ZEZ2U3QwVWVMcDZ2OEV4aEpCYjhBQjdyN2R5WkNYT1YtbXRGNENtWXgwS29mUnZTdEhaUUN0SjhHVHdKT04?oc=5",
-   "date": "2026-12-26T14:54:38+05:00",
    "lat": 56.905,
    "lng": 59.945,
    "cat": "аварии",
