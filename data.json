@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-02T06:45:04.023571+00:00",
- "count": 119,
+ "updated": "2027-01-02T07:47:47.581835+00:00",
+ "count": 122,
  "events": [
+  {
+   "source": "URA.RU",
+   "title": "Уголовное дело возбудили после гибели восьми человек в пожаре под Волгоградом",
+   "text": "Следственные органы возбудили уголовное дело по статье «Причинение смерти по неосторожности двум и более лицам». Поводом стала гибель матери и семи ее детей во время пожара в поселке Заря Калачевского района Волгоградской области.",
+   "url": "https://ura.news/news/1053158241",
+   "date": "2027-01-02T12:33:00+05:00",
+   "lat": 57.8702,
+   "lng": 61.7319,
+   "cat": "пожар",
+   "district": null
+  },
   {
    "source": "URA.RU",
    "title": "Пожары, дроны и Дед Мороз Крюгер: что произошло в новогоднюю ночь в регионах России",
@@ -147,6 +158,17 @@
   },
   {
    "source": "Google:ДТП",
+   "title": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости",
+   "text": "Массовое ДТП на трассе Екатеринбург-Курган: пострадали несовершеннолетние | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnlfUkpqbHhJVG5fYWNHbVoyU3lRdWhYMjlyQ0g3S1l2RUtZcTNneTJ2RGdnbDJVTUtxV3lqVGNLbVliNEQ5d0UtUzVDMjBqdnFkcm1oU2QyT3V2X3Bud04xNWNRMEM2Y2QzSFVvcGM1dWY5S0xiZFNhWTNfNURQMk5HUERBM3ZBRjdwMUttRQ?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.13945,
+   "lng": 62.96875,
+   "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:ДТП",
    "title": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости",
    "text": "ДТП на трассе Екатеринбург-Тюмень: двое погибли | ОТВ - Новости    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnlXRFhDQ3BSY0p5a3pwSUlpYVlDN01jdjRjNl9Nd1FIcDdYZUhrZkJqNWtVdXZyWnZWZHp1NGFkYnFyYXVEZ0FFRV9oZExFNlItREN1VjdJRTkzTlNOYndtUy04Y3pjTzI0SXlDMkpWbU15X2pWckpGTThBMjN3cFBSalFmSWtZUHR5MEdYdElDbWVGM3hxbGl3?oc=5",
@@ -198,17 +220,6 @@
    "lat": 56.905,
    "lng": 59.945,
    "cat": "дтп",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами",
-   "text": "Жуткое убийство в такси Екатеринбурга: тело жертвы везли часами    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUVfVURHTTZUU2JiNG9GMmh0TnVXQzdjU00wX2wwc0hzd2FNUTE5OGdMQlpBenpsRnRGMXNwX0JsODdwcy1XQVQyQmY4VHplZnltV3gzMnpYUTBMaS1QcFQ0UzczSlo2TmpaOU9sN3lGc0ZOWW1TaGZOc1lIZ1k2S1czeTZVbnExOEQ3MUdNTkNsUS1BeDRzWVNiNDNPdjFmaUVXR09nZW9NenpiYTMw?oc=5",
-   "date": "2027-01-01T10:30:00+05:00",
-   "lat": 56.8389,
-   "lng": 60.5975,
-   "cat": "криминал",
    "district": null
   },
   {
@@ -279,6 +290,17 @@
   },
   {
    "source": "Google:Тревоги",
+   "title": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости",
+   "text": "Режим угрозы атаки БПЛА снят в Свердловской области | ОТВ - Новости    obltv.ru",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVzaHRjSFllckFXX3ZSVVZLY1ZWTjZoWXg5Q1QxbEtOTi1fXzMwRGxJcG9Zc09ZU0dJZ1NVZmRxWWhrd0swYm43Wi15OWV0WlVXdXU1VkRONGtJRVlDcHgtd2xQRmEwM1pBVmkzMlB6YV9LR0E3VHRXSVZIOFZITW95S0ZZYVE?oc=5",
+   "date": "2027-01-01T10:30:00+05:00",
+   "lat": 56.1958,
+   "lng": 58.3484,
+   "cat": "тревога",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
    "title": "БПЛА попали в дома: что делать",
    "text": "БПЛА попали в дома: что делать    obltv.ru",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2k3d3JzNEhQUzBpN3VIRVA4NFB0b1lkd2RZNGhwbnYzcE9RcmFEYi1rekxJRUVtUUFGSTExTHNoRE1oLXRiUG10NkhjODViYU9qVEZreEVIdURLUmcyOHRtM05rZ0pKRE13Q2k0Sk9GRGpWenJTNDNvQk5tNnlwVGZpdEVOVmc?oc=5",
@@ -322,7 +344,7 @@
    "district": null
   },
   {
-   "source": "Google:ДТП",
+   "source": "Google:Пожары",
    "title": "В Свердловской области сгорел комбинат жены генерала Суровикина",
    "text": "В Свердловской области сгорел комбинат жены генерала Суровикина    Newsroom24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WQXJYZkkxWkotVkx2d3Q0cEU0OVU4c0ZLM3ZYbTJLcWlsbGpCVTNUNkZUYzFsOXlEOGpRTUZQUExwSFRvT3lEUElud0tfenNjQzhBcmtvWnR0c2xvWm5feThuVnhZaG1qaEVBaWVONnJWdWlL?oc=5",
@@ -395,17 +417,6 @@
    "date": "2026-12-31T13:34:24+05:00",
    "lat": 56.7277,
    "lng": 63.1341,
-   "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:Пожары",
-   "title": "В Ярославской области в пожаре пострадал подросток",
-   "text": "В Ярославской области в пожаре пострадал подросток    76.ru",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMk41dlNnc3R4Z0JGYTM2bjdEdHlibVNqd29GWnRFSTFTRmw4SU1uTkdnM2lhekpFZ2M2SHA4azNucVZXOUtYYmNyTVA4eU5tYkVaQjc3ek5TTzhfeXhyX3FOLW1TMUJTSlE?oc=5",
-   "date": "2026-12-31T13:17:01+05:00",
-   "lat": 57.7737,
-   "lng": 62.0755,
    "cat": "пожар",
    "district": null
   },
@@ -550,6 +561,17 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "дтп",
+   "district": null
+  },
+  {
+   "source": "Google:Тревоги",
+   "title": "Режим БПЛА в Краснодаре и районах Кубани 30 декабря",
+   "text": "Режим БПЛА в Краснодаре и районах Кубани 30 декабря    BFM Кубань",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1fS2lpbHRtWGxuYmtYWVgza3VSR1Y3cnBPSDlrMVJyb0NscllxR0dPcWhHQldRYlJsbEVwREQwZmVCazk2dXc?oc=5",
+   "date": "2026-12-30T22:15:31+05:00",
+   "lat": 57.3706,
+   "lng": 61.4043,
+   "cat": "тревога",
    "district": null
   },
   {
@@ -707,6 +729,17 @@
    "district": null
   },
   {
+   "source": "Google:Криминал",
+   "title": "У жителя Миасса изъяли тысячу сим-карт для мошенников",
+   "text": "У жителя Миасса изъяли тысячу сим-карт для мошенников    Ведомости Урал",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYm1sdWM2VXhlOVlQM1dTbENkVFhSTzJtNU9zLURRX2w2S19TMU5GTTBMTXJ4eFp4b1d1OU1TLUlFQ1JwdjgyeWU4VDJuTUdtU3ZvVWF3dDJzMEhQQzRHYk9sRW9JWW1PSW9ZdF8ySWxSOHlaRjJIMHQwSUhyaE1lWHVpYmJORFFlT0Y0SXJrQTlZbHJR?oc=5",
+   "date": "2026-12-29T21:46:10+05:00",
+   "lat": 57.6597,
+   "lng": 59.6535,
+   "cat": "криминал",
+   "district": null
+  },
+  {
    "source": "Google:Аварии",
    "title": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности",
    "text": "В Екатеринбурге авария оставила без теплоснабжения 58 жилых домов: подробности    URA.RU",
@@ -763,10 +796,10 @@
   },
   {
    "source": "Google:Криминал",
-   "title": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру",
-   "text": "Вступил в банду: екатеринбуржца задержали в Таиланде по серьезному обвинению - 29 декабря 2026 | Е1.ру    Е1.ру",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NZ3cydGh0dUdIVjg1YWcxaUpLLXBLR0RUczVvU3RZYzRDYWlqbkN6Y1MyMG1vM1RRSmNnNFhKZmcxTU9JT3FWY3Q0M2FFM3pOYzJEYzhTUmlaMm9tdjFCS3h3?oc=5",
-   "date": "2026-12-29T14:22:43+05:00",
+   "title": "В Миассе задержали мужчину за работу сим-боксов для мошенников",
+   "text": "В Миассе задержали мужчину за работу сим-боксов для мошенников    Европейско-Азиатские Новости",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGpRX0VfVm4yWGxzT05TQU5iSWliZUpSNDA3ZGc0UjJiMWJWVHUyWWVTbk9qSXZXV1BiYVNJNWNWYkNWMXVKVGY2bk9wR2xMd2JmU0ZJOHQtZ2pyamp6S2NnMlJwc05KSmtfZ0pPaEtXeUQwS2dreHp1bnFNdnEyUXJCUEFMRTZhWXZLOURFWkt0T0gtekZJZ1FfUXRvMzVCSHMyQU9NdmxyeEowNG1VeWtn?oc=5",
+   "date": "2026-12-29T14:05:57+05:00",
    "lat": null,
    "lng": null,
    "cat": "криминал",
@@ -1092,6 +1125,17 @@
    "district": "Железнодорожный"
   },
   {
+   "source": "Google:ДТП",
+   "title": "Массовое ДТП произошло в субботу на Серовском тракте",
+   "text": "Массовое ДТП произошло в субботу на Серовском тракте    nyagan.life",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzZCaFM1eklITnBhcEEwRWtkdU5qV3NXd0hKN2Q1Q3hLc3lBdE1UNXlSd2pRUUtFZDZOTXdhSHhoXzhnb1VKeHNRaTJIR3JjNlBTVmwwRVJPaGxWOTlyWUtMVkJ3MWpBN20yUjRUNjZkTXpXSE9Sa045UXg0M2d0TVhNSWJJSUNqbGc?oc=5",
+   "date": "2026-12-27T21:24:00+05:00",
+   "lat": 56.4118,
+   "lng": 60.903,
+   "cat": "дтп",
+   "district": null
+  },
+  {
    "source": "Google:Криминал",
    "title": "Свердловчан предупредили, как не попасться на новогодние уловки мошенников",
    "text": "Свердловчан предупредили, как не попасться на новогодние уловки мошенников    Вечерние ведомости",
@@ -1144,17 +1188,6 @@
    "lat": 56.1958,
    "lng": 58.3484,
    "cat": "пожар",
-   "district": null
-  },
-  {
-   "source": "Google:ДТП",
-   "title": "2 ДТП на Объездной: шесть участников | ОТВ - Новости",
-   "text": "2 ДТП на Объездной: шесть участников | ОТВ - Новости    obltv.ru",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sS01BbVEta0VvYjFHVl9KbHc3V0h1OEtkdGIxTUszdU1zcTdkVVpzUy13UHdIa0RVUEN5OTBOWlJGMm00SWZhYk9HYmxSRmVvLXpkRDM5N21GbzYxazZ1c2tpZDhpbVYwb282Rktqcw?oc=5",
-   "date": "2026-12-27T11:00:00+05:00",
-   "lat": 56.84,
-   "lng": 60.72,
-   "cat": "дтп",
    "district": null
   },
   {
